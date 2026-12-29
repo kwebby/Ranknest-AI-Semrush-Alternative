@@ -1,0 +1,562 @@
+/*
+ * The app shell: the tab strip, the update notice, the sidebar and the page, then the notification
+ * strip when there's something to show. The window never scrolls. The sidebar's list, each page's main area and its inspector each scroll on their own.
+ *
+ * Nothing here may trap a page's dialogs and menus. They use `position: fixed` and a z-index, so a
+ * box that holds a page must not get a z-index, transform, filter, `contain` or `container-type`.
+ *
+ * Layers: page content, then the toolbar (15), then the page's own menus (20 to 50) and dialogs
+ * (50 to 90), then the Dock (95), messages (96), shell menus (97), confirm dialogs (98), ⌘K (100).
+ *
+ * Sizes any page can use:
+ *   --page-h      the page area's height
+ *   --tools-room  the room to leave at the bottom so the toolbar covers nothing
+ *   --notify-h    the notification strip's height: 56px while it shows, or else 0px. --page-h already
+ *                 leaves it out. Anything placed from the window's bottom edge has to add it.
+ *
+ * Most of this is in Tailwind's components layer, so a utility class on an element wins. The rules at
+ * the end aren't in a layer, because they must win over utility classes on other files' elements.
+ */
+
+@layer components {
+  /* NotificationCenter sets this on <html> while the strip shows. */
+  :root {
+    --notify-h: 0px;
+  }
+
+  .wb-shell {
+    --shell-top: 40px;
+    --float-top: calc(var(--shell-top) + 12px);
+    --page-h: calc(100dvh - var(--shell-top) - var(--notify-h));
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: 40px auto minmax(0, 1fr) auto;
+    height: 100dvh;
+    /* clip, not hidden: a hidden box can still be scrolled by focus or scrollIntoView, with no way back. */
+    overflow: clip;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  /* A page that fills the window has a bar of its own at the top. */
+  .wb-shell:has(> [data-shell-page][data-covers]) {
+    --float-top: 100px;
+  }
+
+  /* ── page area ─────────────────────────────────────────── */
+
+  .wb-page {
+    /* The toolbar and the inspector set these as their size changes. */
+    --tools-h: 50px;
+    --insp-w: 0px;
+    --insp-h: 0px;
+    --tools-room: calc(var(--tools-h) + 34px);
+    grid-column: 2;
+    grid-row: 3;
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+  }
+  .wb-page[data-bar="corner"] {
+    --tools-room: 68px;
+  }
+  .wb-page[data-bar="none"] {
+    --tools-room: 16px;
+  }
+
+  /*
+   * `relative` makes it the box that anything absolute on a page is placed in, when that has no
+   * positioned parent of its own (the sr-only labels in row actions, for one). Otherwise those would be
+   * placed against the window and stretch it.
+   */
+  .wb-main {
+    position: relative;
+    height: 100%;
+    overflow-y: auto;
+    padding: 24px 24px max(24px, var(--tools-room));
+    scroll-padding-bottom: var(--tools-room);
+  }
+  /* <Frame> lays the page out and scrolls by itself. */
+  .wb-main:has([data-frame]) {
+    padding: 0;
+    overflow: clip;
+  }
+  /* ── frame (components/v2/Frame.tsx) ───────────────────── */
+
+  .wb-frame {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr);
+    height: var(--page-h);
+    min-width: 0;
+  }
+  .wb-frame-head {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px 16px 0;
+  }
+  .wb-frame-main {
+    grid-column: 1;
+    grid-row: 2;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 12px 16px var(--tools-room);
+    scroll-padding: 3.5rem 0 var(--tools-room);
+  }
+  .wb-frame-main > * {
+    flex-shrink: 0;
+  }
+  .wb-frame-main[data-flush] {
+    gap: 0;
+    overflow: clip;
+    padding: 0;
+  }
+  .wb-frame-main[data-flush] > * {
+    flex-shrink: 1;
+  }
+  .wb-frame-head + .wb-frame-main[data-flush] {
+    margin-top: 12px;
+  }
+  .wb-frame-insp {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    position: relative;
+    width: 280px;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    border-left: 1px solid var(--line);
+    background: var(--panel);
+  }
+
+  @media (max-width: 1060px) {
+    .wb-frame {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr) auto;
+    }
+    .wb-frame-insp {
+      grid-column: 1;
+      grid-row: 3;
+      width: auto;
+      max-height: 38vh;
+      border-top: 1px solid var(--line);
+      border-left: 0;
+    }
+  }
+
+  /* ── tab strip ─────────────────────────────────────────── */
+
+  .wb-tabs {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    display: flex;
+    align-items: stretch;
+    min-width: 0;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+    font-size: 12px;
+    user-select: none;
+  }
+  .wb-home {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    border-right: 1px solid var(--line);
+  }
+  /* `relative`, so each tab's offsetLeft is measured from the strip. */
+  .wb-tabs-in {
+    position: relative;
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: auto hidden;
+  }
+  .wb-tab {
+    position: relative;
+    display: flex;
+    flex: 0 1 auto;
+    align-items: center;
+    min-width: 126px;
+    max-width: 220px;
+    padding-right: 6px;
+    border-right: 1px solid var(--line);
+    color: var(--ink2);
+  }
+  .wb-tab:hover {
+    background: var(--raise);
+    color: var(--ink);
+  }
+  .wb-tab[data-current] {
+    background: var(--panel);
+    box-shadow: inset 0 2px 0 var(--acc);
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .wb-tab[data-dragging] {
+    z-index: 1;
+    background: var(--panel);
+    outline: 1px solid var(--line2);
+  }
+  .wb-tab-link {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    height: 100%;
+    padding: 0 4px 0 12px;
+    white-space: nowrap;
+    -webkit-user-drag: none;
+  }
+  .wb-tab-x {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    color: var(--ink2);
+    cursor: pointer;
+  }
+  .wb-tab-x:hover {
+    background: var(--line2);
+    color: var(--ink);
+  }
+  /* Stays in view when there are more tabs than fit. */
+  .wb-tab-add {
+    position: sticky;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    flex: none;
+    align-items: center;
+    padding: 0 4px;
+    background: var(--bg);
+  }
+
+  /* ── sidebar ───────────────────────────────────────────── */
+
+  .wb-side {
+    grid-column: 1;
+    grid-row: 3 / 5;
+    display: flex;
+    flex-direction: column;
+    width: 248px;
+    min-height: 0;
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    font-size: 12px;
+    line-height: 16px;
+  }
+  @media (max-width: 1060px) {
+    .wb-side {
+      width: 220px;
+    }
+  }
+  .wb-side[data-mini] {
+    width: 56px;
+  }
+  .wb-site,
+  .wb-group,
+  .wb-tool {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    border-radius: 6px;
+    color: var(--ink2);
+    text-align: left;
+    cursor: pointer;
+  }
+  .wb-site {
+    gap: 8px;
+    min-height: 44px;
+    padding: 5px 6px;
+  }
+  .wb-group {
+    min-height: 32px;
+    padding: 0 10px;
+  }
+  .wb-tool {
+    min-height: 30px;
+    padding: 0 8px;
+  }
+  :is(.wb-site, .wb-group, .wb-tool):hover {
+    background: var(--raise);
+    color: var(--ink);
+  }
+  .wb-group[data-current] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .wb-group[data-current] > svg:first-child {
+    color: var(--acc-ink);
+  }
+  .wb-branch {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    margin-left: 18px;
+    padding: 2px 0 6px 8px;
+    border-left: 1px solid var(--line);
+  }
+  .wb-tool[aria-current="page"] {
+    background: var(--tint);
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .wb-tool[aria-current="page"] svg {
+    color: var(--acc-ink);
+  }
+  .wb-side[data-mini] :is(.wb-site, .wb-group) {
+    justify-content: center;
+    padding-inline: 0;
+  }
+  .wb-side[data-mini] .wb-group[data-current] {
+    background: var(--tint);
+  }
+
+  /* ── buttons and menu items ────────────────────────────── */
+
+  .wb-ibtn {
+    position: relative;
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    color: var(--ink2);
+    cursor: pointer;
+  }
+  .wb-ibtn:hover:not(:disabled) {
+    background: var(--line);
+    color: var(--ink);
+  }
+  .wb-ibtn:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+
+  .wb-item {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 32px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+  }
+  .wb-item > svg {
+    flex: none;
+  }
+  .wb-item:is(:hover, :focus):not(:disabled) {
+    background: var(--raise);
+  }
+  .wb-item[aria-current="page"],
+  .wb-item[aria-current="page"]:is(:hover, :focus) {
+    background: var(--tint);
+    font-weight: 500;
+  }
+  .wb-item:disabled {
+    color: var(--ink3);
+    cursor: default;
+  }
+
+  :is(.wb-home, .wb-tab-link, .wb-tab-x, .wb-site, .wb-group, .wb-tool, .wb-ibtn, .wb-item, .wb-tbtn):focus-visible {
+    outline: 2px solid var(--acc);
+    outline-offset: -2px;
+  }
+  .wb-tbtn-main:focus-visible {
+    outline-offset: 2px;
+  }
+
+  /* ── floating toolbar ──────────────────────────────────── */
+
+  /* Centred on the main area: left of the inspector, or above it. Only the bar itself takes clicks. */
+  .wb-tools-row {
+    container: wb-tools / inline-size;
+    position: absolute;
+    z-index: 15;
+    right: var(--insp-w);
+    bottom: calc(var(--insp-h) + 14px);
+    left: 0;
+    display: flex;
+    justify-content: center;
+    padding: 0 12px;
+    pointer-events: none;
+  }
+  .wb-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid var(--line2);
+    border-radius: 12px;
+    background: var(--raise);
+    box-shadow: var(--shadow);
+    font-size: 12px;
+    pointer-events: auto;
+  }
+  .wb-tbtn {
+    position: relative;
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 7px;
+    color: var(--ink);
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .wb-tbtn:hover {
+    background: var(--line);
+  }
+  .wb-tbtn[aria-disabled="true"] {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .wb-tbtn-icon {
+    width: 36px;
+    padding: 0;
+  }
+  .wb-tbtn-main,
+  .wb-tbtn-main:hover {
+    background: var(--acc);
+    color: var(--on-acc);
+    font-weight: 600;
+  }
+  .wb-tbtn-main:hover {
+    filter: brightness(1.08);
+  }
+  /* With less room, the views that aren't selected keep only their icon, then all of them do. */
+  @container wb-tools (max-width: 700px) {
+    .wb-tools [role="radio"][aria-checked="false"] [data-seg-label] {
+      display: none;
+    }
+  }
+  @container wb-tools (max-width: 540px) {
+    .wb-tools :is([data-seg-label], [data-tools-key]) {
+      display: none;
+    }
+  }
+
+  /* ── notification strip ────────────────────────────────── */
+
+  .wb-notify {
+    grid-column: 2;
+    grid-row: 4;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    height: var(--notify-h);
+    padding: 0 16px;
+    border-top: 1px solid var(--line2);
+    background: var(--panel);
+    font-size: 12px;
+  }
+  /*
+   * Across the whole window on a page that fills it, over the sidebar. That page stops above the strip
+   * (see the end of this file), so this needs no z-index, and the page's menus can still open over it.
+   */
+  .wb-shell:has(> [data-shell-page][data-covers]) .wb-notify {
+    grid-column: 1 / -1;
+    position: relative;
+  }
+
+  /* ── Dock: the corner buttons, and where its panels open ─ */
+
+  .wb-corner {
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    border: 1px solid var(--line2);
+    border-radius: 9px;
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    font-size: 12px;
+  }
+}
+
+/* ── these win over utility classes ────────────────────── */
+
+/* globals.css sets scrollbar-width on everything, outside any layer. */
+.wb-tabs-in {
+  scrollbar-width: none;
+}
+
+/* A page sized to fill the area exactly, without <Frame>. */
+.wb-main:has([data-fill-main]) {
+  padding: 16px;
+}
+.wb-main [data-fill-main] {
+  height: calc(var(--page-h) - 32px);
+}
+/* A wide table scrolls in its own box, kept short enough that its sideways scrollbar stays clear of the toolbar. */
+@media screen {
+  .wb-main [data-table-scroll="scrolls"] {
+    max-height: max(260px, calc(var(--page-h) - 180px));
+  }
+}
+
+/* Under 640 px the panels are full-width sheets (components/minichat/frame.ts). */
+@media (min-width: 640px) {
+  [data-dock] [data-dock-panel] {
+    bottom: var(--panel-b);
+    /* Below the tab strip or the page's own bar. When that leaves less than 400px, the panel may go up to
+       16px from the top, so the quick note always has room to write in. */
+    max-height: max(calc(100dvh - var(--panel-b) - var(--float-top)), min(400px, calc(100dvh - var(--panel-b) - 16px)));
+  }
+}
+
+/*
+ * What's placed from the window's bottom edge makes room for the notification strip: pages that fill
+ * the window (and what they open over themselves), then the messages that sit above the toolbar and
+ * the one for AI Flow's images.
+ */
+.wb-page[data-covers] .wb-main .fixed.inset-0 {
+  bottom: var(--notify-h);
+  height: auto;
+}
+/* Planner's tools and menus are as tall as the window allows. */
+.wb-page[data-covers] .max-h-\[calc\(100dvh-76px\)\] {
+  max-height: calc(100dvh - 76px - var(--notify-h));
+}
+.wb-page[data-covers] .max-h-\[calc\(100dvh-64px\)\] {
+  max-height: calc(100dvh - 64px - var(--notify-h));
+}
+.fixed.bottom-\[100px\] {
+  bottom: calc(100px + var(--notify-h));
+}
+.fixed.inset-x-0.bottom-4 {
+  bottom: calc(1rem + var(--notify-h));
+}
+
+/* A restored backup's notice opens under the tab strip, not over it. */
+.wb-notice > * {
+  top: var(--float-top);
+}

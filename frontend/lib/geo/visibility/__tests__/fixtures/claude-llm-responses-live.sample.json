@@ -1,0 +1,329 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /ai_optimization/claude/llm_responses/live answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20251208",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "30.3333 sec.",
+    "cost": 0.55051,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000011",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "30.2569 sec.",
+        "cost": 0.55051,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "claude",
+          "llm_responses",
+          "live"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "llm_responses",
+          "se": "claude",
+          "system_message": "answer in short, plain sentences",
+          "message_chain": [
+            {
+              "role": "user",
+              "message": "Hello, can you help me plan something?"
+            },
+            {
+              "role": "ai",
+              "message": "Hello! Yes, I’m happy to help. What would you like to plan, and when do you need it?"
+            }
+          ],
+          "temperature": 0.3,
+          "web_search_country_iso_code": "FR",
+          "model_name": "claude-opus-5",
+          "web_search": true,
+          "user_prompt": "Which theme park is best for a family visit?"
+        },
+        "result": [
+          {
+            "model_name": "claude-opus-5",
+            "input_tokens": 31000,
+            "output_tokens": 940,
+            "reasoning_tokens": 580,
+            "web_search": true,
+            "money_spent": 0.54991,
+            "datetime": "2025-12-11 14:00:00 +00:00",
+            "items": [
+              {
+                "type": "reasoning",
+                "sections": [
+                  {
+                    "type": "summary_text",
+                    "text": "**Food quality first**\n\nFood quality matters more than room price for most visitors. Many visitors say food quality improved this year while queue time stayed the same. A good theme park for a short stay needs steady parking and simple room price? The gap in parking is small, so queue time usually decides it. Queue time is easy to test at home, and it says a lot about show quality? A good theme park for a family visit needs steady show quality and simple ride choice. Staffing is easy to test at home, and it says a lot about room price!"
+                  },
+                  {
+                    "type": "summary_text",
+                    "text": "**Good queue time**\n\nIt helps to write down what you need from group booking first? Room price is easy to test at home, and it says a lot about ride choice. Most visitors compare queue time and food quality before they book. Start with parking, then check group booking. Prices moved a little this season, mostly because of food quality. Small differences in queue time add up over a year. Most visitors compare staffing and group booking before they book!"
+                  },
+                  {
+                    "type": "summary_text",
+                    "text": "**Good staffing**\n\nAsk about opening season early, because ride choice is harder to change later, which is why visitors ask about food quality, with staffing close behind. For older children, parking is worth a closer look. A good theme park for a school trip needs steady parking and simple room price. Small differences in opening season add up over a year. Check show quality twice if you plan on a rainy day! Small differences in show quality add up over a year."
+                  }
+                ]
+              },
+              {
+                "type": "message",
+                "sections": [
+                  {
+                    "type": "text",
+                    "text": "There is no single best theme park; a short stay and opening season point to different ones.",
+                    "annotations": null
+                  }
+                ]
+              },
+              {
+                "type": "message",
+                "sections": [
+                  {
+                    "type": "text",
+                    "text": "Prices moved a little this season, mostly because of queue time.",
+                    "annotations": null
+                  }
+                ]
+              },
+              {
+                "type": "message",
+                "sections": [
+                  {
+                    "type": "text",
+                    "text": "Older theme parks still hold up well when staffing is not a concern, and ride choice follows from there:\n\n## Older theme parks still hold up well when opening season is not a concern\n\nIf room price is your main worry, put queue time second. Fine group booking:\n\n### Strong parking, plain queue time\n\n",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Prices moved a little this season, mostly because of food quality, even when parking costs a little more",
+                    "annotations": [
+                      {
+                        "title": "Parking explained in plain words",
+                        "url": "https://www.kestreljournal.example/room-price-for-a-family-visit/theme-park-room-price"
+                      },
+                      {
+                        "title": "Parking explained in plain words",
+                        "url": "https://www.kestreljournal.example/room-price-for-a-family-visit/theme-park-room-price"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ". ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Most visitors compare staffing and room price before they book",
+                    "annotations": [
+                      {
+                        "title": "Parking explained in plain words",
+                        "url": "https://www.kestreljournal.example/room-price-for-a-family-visit/theme-park-room-price"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ".\n\n",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Many visitors say parking improved this year while ride choice stayed the same, although ticket price can vary, and staffing follows from there",
+                    "annotations": [
+                      {
+                        "title": "Staffing tips for visitors - Thistle Terrace",
+                        "url": "https://www.thistleterrace.example/best-theme-parks-for-older-children/choosing-by-opening-season/100032/100033"
+                      },
+                      {
+                        "title": "Staffing tips for visitors - Thistle Terrace",
+                        "url": "https://www.thistleterrace.example/best-theme-parks-for-older-children/choosing-by-opening-season/100032/100033"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ", everyday parking ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "try one for a rainy day before you book",
+                    "annotations": [
+                      {
+                        "title": "Staffing tips for visitors - Thistle Terrace",
+                        "url": "https://www.thistleterrace.example/best-theme-parks-for-older-children/choosing-by-opening-season/100032/100033"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ".\n\n### Made for a rainy day\n\nOur notes cover staffing, food quality and show quality:\n\n1. **Grand Soleil** - ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Check group booking twice if you plan on a short stay",
+                    "annotations": [
+                      {
+                        "title": "Theme parks for a short stay: our notes",
+                        "url": "https://www.rowanlane.example/best-theme-parks-for-a-short-stay/about-staffing"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "staffing at a glance. **Parc Montclair** - Show quality and staffing are the two points that change the choice\n3. **Valbrume** - ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Group booking and room price are the two points that change the choice",
+                    "annotations": [
+                      {
+                        "title": "Valbrume: is ride choice worth paying for? - Wikipedia",
+                        "url": "https://en.wikipedia.org/wiki/Theme_park_ticket_price"
+                      },
+                      {
+                        "title": "Valbrume: is ride choice worth paying for? - Wikipedia",
+                        "url": "https://en.wikipedia.org/wiki/Theme_park_ticket_price"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n\n### Everyday ride choice\n\n",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "The gap in food quality is small, so group booking usually decides it, although queue time can vary, with ride choice close behind",
+                    "annotations": [
+                      {
+                        "title": "Parking explained in plain words",
+                        "url": "https://www.kestreljournal.example/room-price-for-a-family-visit/theme-park-room-price"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ".\n\n### Opening season\n\n",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "If ride choice is your main worry, put ticket price second",
+                    "annotations": [
+                      {
+                        "title": "12 theme parks worth a look this year - Flint Orchard",
+                        "url": "https://www.flintorchard.example/show-quality-and-ticket-price/notes-on-group-booking"
+                      },
+                      {
+                        "title": "12 theme parks worth a look this year - Flint Orchard",
+                        "url": "https://www.flintorchard.example/show-quality-and-ticket-price/notes-on-group-booking"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": " best parking. ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "The gap in staffing is small, so food quality usually decides it",
+                    "annotations": [
+                      {
+                        "title": "Theme parks for a short stay: our notes",
+                        "url": "https://www.rowanlane.example/best-theme-parks-for-a-short-stay/about-staffing"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ", with ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "our notes cover queue time, staffing and group booking",
+                    "annotations": [
+                      {
+                        "title": "12 theme parks worth a look this year - Flint Orchard",
+                        "url": "https://www.flintorchard.example/show-quality-and-ticket-price/notes-on-group-booking"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": ".\n\n### Good room price\n\n1. **Opening season first**: ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Ask about staffing early, because ticket price is harder to change later",
+                    "annotations": [
+                      {
+                        "title": "Theme parks for a short stay: our notes",
+                        "url": "https://www.rowanlane.example/best-theme-parks-for-a-short-stay/about-staffing"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "staffing at a glance. **Everyday ticket price**: ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Check parking twice if you plan on a school trip",
+                    "annotations": [
+                      {
+                        "title": "Valbrume: the best theme parks for older children | Valbrume",
+                        "url": "https://www.valbrume.example/notes-on-ride-choice/en/about-food-quality"
+                      },
+                      {
+                        "title": "Valbrume: the best theme parks for older children | Valbrume",
+                        "url": "https://www.valbrume.example/notes-on-ride-choice/en/about-food-quality"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "everyday food quality. **Best opening season**: Start with ride choice, then check show quality\n4. **Ticket price at a glance**: ",
+                    "annotations": null
+                  },
+                  {
+                    "type": "text",
+                    "text": "Valbrume does well on queue time and keeps parking simple",
+                    "annotations": [
+                      {
+                        "title": "Valbrume: the best theme parks for older children | Valbrume",
+                        "url": "https://www.valbrume.example/notes-on-ride-choice/en/about-food-quality"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n\n### Show quality and queue time\n\n- Ask about room price early, because food quality is harder to change later, which is why visitors ask about ticket price, even when show quality costs a little more\n\nIf queue time is your main worry, put room price second, although staffing can vary, so keep ride choice in mind.",
+                    "annotations": null
+                  }
+                ]
+              }
+            ],
+            "fan_out_queries": [
+              "theme park opening season and parking",
+              "theme park room price guide"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

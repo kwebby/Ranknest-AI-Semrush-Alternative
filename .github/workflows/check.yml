@@ -1,0 +1,100 @@
+# Types, tests, a full build and both container images, on every push and pull request.
+#
+# It uses no secrets and can only read the repository. Every action is pinned to a commit, so a moved tag can't change
+# what runs here. Tests can't contact other computers (frontend/scripts/test-guard.cjs).
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --prefix frontend --no-audit --no-fund
+      - run: npm run typecheck
+      # Prints one page with the browser that comes with the runner.
+      - run: node scripts/__tests__/run.mjs print
+        env:
+          RANKNEST_TEST_CHROME: "1"
+          RANKNEST_CHROME_NO_SANDBOX: "1"
+      - run: npm audit --prefix frontend --omit=dev
+      - run: npm run build
+      - name: Start the build and ask it for a page
+        run: |
+          npm start > start.log 2>&1 &
+          for i in $(seq 60); do curl -fsS http://localhost:7171/dashboard -o page.html && break; sleep 1; done
+          cat start.log
+          grep -q RanknestAI page.html
+      # The build has to bring its own copy of what makes and resizes pictures.
+      - run: node -e "import('./frontend/.next/standalone/node_modules/sharp/dist/index.mjs')"
+
+  # One after the other they take longer than all the rest together, so four machines share them.
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --prefix frontend --no-audit --no-fund
+      - run: npm test -- --part=${{ matrix.part }}/4
+
+  crawler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+      - run: pip install -r requirements.txt
+        working-directory: crawler
+      - run: python -m unittest
+        working-directory: crawler
+
+  containers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker compose up -d --build --wait --wait-timeout 180
+      - run: curl -fsS http://localhost:7171/api/diagnostics
+      - run: docker compose logs
+        if: always()

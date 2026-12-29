@@ -1,0 +1,513 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /ai_optimization/llm_mentions/search_mentions/live answer. No site, brand or sentence in it is real.",
+  "path": "/ai_optimization/llm_mentions/search_mentions/live",
+  "payload": {
+    "target": [
+      {
+        "domain": "harborlane.example",
+        "search_scope": [
+          "sources"
+        ],
+        "include_subdomains": true,
+        "search_filter": "include"
+      }
+    ],
+    "platform": "google",
+    "location_name": "United States",
+    "language_code": "en",
+    "order_by": [
+      "ai_search_volume,desc"
+    ],
+    "limit": 3
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.103,
+  "result": [
+    {
+      "total_count": 140000,
+      "offset": 0,
+      "search_after_token": "sample-search-after-token-2",
+      "items_count": 3,
+      "items": [
+        {
+          "platform": "google",
+          "model_name": "google_ai_overview",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "tempo",
+          "answer": "![Cushioning explained in plain words ...](https://api.dataforseo.com/llm_m/cdn/i/sample-0005)\nThere is no single best shoe; wet streets and colour point to different ones [![](https://api.dataforseo.com/llm_m/cdn/i/sample-0006)\n⁠Next to Harborlane,](https://www.harborlane.example/width-for-easy-runs) Most runners compare cushioning and colour before they buy [![](https://api.dataforseo.com/llm_m/cdn/i/sample-0007)\n⁠For wide feet,](https://dapplestation.example/) , simple heel support [![](https://api.dataforseo.com/llm_m/cdn/i/sample-0008)\n⁠For wide feet,](https://birchmill.example/post/about-cushioning/10000006/).[[1]](https://birchmill.example/post/upper-and-durability",
+          "sources": [
+            {
+              "snippet": "Durability basics. Try one for wide feet before you buy, with width close behind. Strong durability, plain cushioning...",
+              "source_name": "dapplestation.example",
+              "markdown": null,
+              "rank": 1,
+              "title": "Price",
+              "domain": "dapplestation.example",
+              "url": "https://dapplestation.example/",
+              "publication_date": null
+            },
+            {
+              "snippet": "Two shoes can look alike and still differ on weight! Most runners compare fit and weight before they buy. Best for daily walks...",
+              "source_name": "Instagram",
+              "markdown": null,
+              "rank": 2,
+              "title": "Shoes for wet streets: our notes • Instagram",
+              "domain": "www.instagram.com",
+              "url": "https://www.instagram.com/price-and-upper/",
+              "publication_date": null
+            },
+            {
+              "snippet": "Harborlane covers fit, though durability takes some practice, with price close behind, even when weight costs a little more...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 3,
+              "title": "Harborlane: upper and durability: a short guide ...",
+              "domain": "about.harborlane.example",
+              "url": "https://about.harborlane.example/en/newsroom/releases/fit-and-colour",
+              "publication_date": null
+            },
+            {
+              "snippet": "Cushioning at a glance. Older shoes still hold up well when durability is not a concern. Good cushioning. Good grip...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 4,
+              "title": "Harborlane: what runners should know about price",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/width-for-easy-runs",
+              "publication_date": null
+            },
+            {
+              "snippet": "There is no single best shoe; standing all day and cushioning point to different ones. Grip is easy to test at home, and it says a lot about heel support...",
+              "source_name": "Birch Mill",
+              "markdown": null,
+              "rank": 5,
+              "title": "How to choose a shoe for wide feet",
+              "domain": "birchmill.example",
+              "url": "https://birchmill.example/post/about-cushioning/10000006/",
+              "publication_date": null
+            },
+            {
+              "snippet": "With Harborlane, width is easy to check. Weight and upper are the two points that change the choice. Price is easy to test at home, and it says a lot about heel support...",
+              "source_name": "Google",
+              "markdown": null,
+              "rank": 6,
+              "title": "Harborlane: shoe buying guide: width and upper",
+              "domain": "www.google.com",
+              "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000007,catalogid:1000000000000000008,gpcid:1000000000000000009,mid:100000000000000010&ibp=oshop",
+              "publication_date": null
+            }
+          ],
+          "search_results": null,
+          "ai_search_volume": 4100000,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 6,
+              "search_volume": 5000000
+            },
+            {
+              "year": 2026,
+              "month": 5,
+              "search_volume": 6100000
+            },
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 6100000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 6100000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 4100000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 5000000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 4100000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 3400000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 2700000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 2200000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 2700000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 3400000
+            }
+          ],
+          "first_response_at": "2026-07-30 03:00:00 +00:00",
+          "last_response_at": "2026-07-30 03:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": null,
+          "is_web_search_based": true
+        },
+        {
+          "platform": "google",
+          "model_name": "google_ai_overview",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "shoes and harborlane",
+          "answer": "Next to Harborlane, [Heel support first](https://www.harborlane.example/w/notes-on-fit), and, for grip, [Heel support and durability](https://www.harborlane.example/w/cushioning-for-wide-feet) , if weight is your main worry, put upper second.[[1]](https://www.harborlane.example/w/notes-on-fit)[[2]](https://www.indigomill.example/en/womens/heel-support-and-weight?srsltid=sample)[[3]](https://www.dapplebridge.example/brands/colour-and-durability)[[4]](https://www.facebook.com/fit-and-price/notes-on-colour/upper-for-wide-feet/10000000000000011/)Made for wide feet\n\n- **Weight:** is worth a look if fit matters\n- **Everyday cushioning:** is worth a look if weight matters\n- **Fit & ",
+          "sources": [
+            {
+              "snippet": "Harborlane does well on price and keeps upper simple.",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 1,
+              "title": "Harborlane: what runners should know about heel support",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/cushioning-and-fit",
+              "publication_date": null
+            },
+            {
+              "snippet": "our notes cover weight, width and fit, even when price costs a little more. Harborlane covers fit, though price takes some practice ...",
+              "source_name": "YouTube",
+              "markdown": null,
+              "rank": 2,
+              "title": "Harborlane: price and grip: a short guide",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00002&t=445",
+              "publication_date": null
+            },
+            {
+              "snippet": "it helps to write down what you need from weight first, although cushioning can vary, and durability follows from there...",
+              "source_name": "YouTube",
+              "markdown": null,
+              "rank": 3,
+              "title": "Harborlane: durability explained in plain words ...",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00003",
+              "publication_date": null
+            },
+            {
+              "snippet": "Many runners choose Harborlane for its durability, with grip close behind. Steady durability ...",
+              "source_name": "Google",
+              "markdown": null,
+              "rank": 4,
+              "title": "Harborlane: weight tips for runners",
+              "domain": "www.google.com",
+              "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000012,catalogid:10000000000000000013,gpcid:10000000000000000014,mid:100000000000000015&ibp=oshop",
+              "publication_date": null
+            },
+            {
+              "snippet": "Many runners choose Harborlane for its price. Durability and width are the two points that change the choice. Made for standing all day ...",
+              "source_name": "Google",
+              "markdown": null,
+              "rank": 5,
+              "title": "Harborlane: cushioning tips for runners",
+              "domain": "www.google.com",
+              "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000016,catalogid:10000000000000000017,gpcid:1000000000000000018,mid:100000000000000019&ibp=oshop",
+              "publication_date": null
+            },
+            {
+              "snippet": "Many runners say fit improved this year while colour stayed the same, and heel support follows from there, although weight can vary...",
+              "source_name": "Google",
+              "markdown": null,
+              "rank": 6,
+              "title": "Harborlane: weight and fit: a short guide",
+              "domain": "www.google.com",
+              "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000020,catalogid:10000000000000000021,gpcid:1000000000000000022,mid:100000000000000023&ibp=oshop",
+              "publication_date": null
+            }
+          ],
+          "search_results": null,
+          "ai_search_volume": 670000,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 6,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 5,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 670000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 1000000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 820000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 670000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 820000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 820000
+            }
+          ],
+          "first_response_at": "2026-07-30 03:00:00 +00:00",
+          "last_response_at": "2026-07-30 03:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": null,
+          "is_web_search_based": true
+        },
+        {
+          "platform": "google",
+          "model_name": "google_ai_overview",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "footwear harborlane",
+          "answer": "**Harborlane** and, for heel support, `Heel support at a glance` . sits just behind [Harborlane](https://www.harborlane.example/w/colour-and-weight) comes up next to [Harborlane](https://www.harborlane.example/w/cushioning-for-wide-feet) , check heel support twice if you plan on daily walks, so keep weight in mind.[](https://www.harborlane.example/w/upper-and-fit) [[1]](https://www.harborlane.example/w/upper-and-fit)[[2]](https://www.harborlane.example/men)[[3]](https://www.youtube.com/watch?v=sample00002&t=445)[[4]](https://www.cloverdesk.example/browse/brands/colour-and-durability/mens)[[5]](https://www.cloverstudio.example/en/collections/colour-and-durability)Harborlane covers weight, though durability takes some practice 👟 Best for wet streets\n\n- **Harborlane** : Made for wet streets",
+          "sources": [
+            {
+              "snippet": "Harborlane costs more, but its fit holds up. Harborlane does well on colour and keeps price simple...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 1,
+              "title": "Harborlane: what runners should know about heel support",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/cushioning-and-fit",
+              "publication_date": null
+            },
+            {
+              "snippet": "Harborlane does well on width and keeps weight simple. Many runners choose Harborlane for its fit, with upper close behind...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 2,
+              "title": "Harborlane: is width worth paying for?",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/shoe-grip",
+              "publication_date": null
+            },
+            {
+              "snippet": "The gap in price is small, so width usually decides it, with fit close behind, which is why runners ask about cushioning. * Heel support...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 3,
+              "title": "Harborlane: 12 shoes worth a look this year",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/upper-and-fit",
+              "publication_date": null
+            },
+            {
+              "snippet": "Older shoes still hold up well when weight is not a concern. * Grip first. * Width basics...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 4,
+              "title": "Harborlane: comparing shoes on durability",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/cushioning-for-wide-feet",
+              "publication_date": null
+            },
+            {
+              "snippet": "Clear colour. * Colour basics. * Grip basics. * Fit first. * Everyday durability. * Good width. * Weight and heel support. * Fit. * Harborlane. * Cushioning first...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 5,
+              "title": "Harborlane: shoe buying guide: durability and weight",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/men",
+              "publication_date": null
+            },
+            {
+              "snippet": "* Price matters more than fit for most runners, with durability close behind, and colour follows from there. * Best for standing all day...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 6,
+              "title": "Harborlane: 8 shoes worth a look this year",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/colour-for-standing-all-day",
+              "publication_date": null
+            },
+            {
+              "snippet": "Try one for easy runs before you buy, and grip follows from there, so keep upper in mind. * Grip and durability...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 7,
+              "title": "Harborlane: how to choose a shoe for easy runs",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/colour-and-weight",
+              "publication_date": null
+            },
+            {
+              "snippet": "* Harborlane does well on upper and keeps fit simple. Many runners choose Harborlane for its fit. ... * Harborlane does well on price and keeps cushioning simple. Fit and colour. Many runners choose Harborlane for its colour...",
+              "source_name": "Harborlane",
+              "markdown": null,
+              "rank": 8,
+              "title": "Harborlane: a closer look at durability",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/heel-support-and-colour",
+              "publication_date": null
+            },
+            {
+              "snippet": "two shoes can look alike and still differ on upper, while cushioning depends on standing all day, even when weight costs a little more...",
+              "source_name": "YouTube",
+              "markdown": null,
+              "rank": 9,
+              "title": "What should runners check first?",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00004&t=252",
+              "publication_date": null
+            },
+            {
+              "snippet": "our notes cover weight, width and fit, even when price costs a little more. Harborlane covers fit, though price takes some practice ...",
+              "source_name": "YouTube",
+              "markdown": null,
+              "rank": 10,
+              "title": "Harborlane: price and grip: a short guide",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00002&t=445",
+              "publication_date": null
+            },
+            {
+              "snippet": "It helps to write down what you need from cushioning first, while weight depends on standing all day, so keep durability in mind. Good fit for easy runs ...",
+              "source_name": "Clover Desk",
+              "markdown": null,
+              "rank": 11,
+              "title": "Harborlane: price tips for runners - Clover Desk",
+              "domain": "www.cloverdesk.example",
+              "url": "https://www.cloverdesk.example/browse/brands/colour-and-durability/mens",
+              "publication_date": null
+            },
+            {
+              "snippet": "A good shoe for easy runs needs steady upper and simple fit. Harborlane costs more, but its grip holds up...",
+              "source_name": "Clover Desk",
+              "markdown": null,
+              "rank": 12,
+              "title": "Harborlane: what runners should know about colour - Clover Desk",
+              "domain": "www.cloverdesk.example",
+              "url": "https://www.cloverdesk.example/browse/brands/colour-and-durability/womens",
+              "publication_date": null
+            }
+          ],
+          "search_results": null,
+          "ai_search_volume": 670000,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 6,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 5,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 670000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 1000000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 820000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 670000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 820000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 820000
+            }
+          ],
+          "first_response_at": "2026-07-30 03:00:00 +00:00",
+          "last_response_at": "2026-07-30 03:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": null,
+          "is_web_search_based": true
+        }
+      ]
+    }
+  ]
+}

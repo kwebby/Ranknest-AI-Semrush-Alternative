@@ -1,0 +1,530 @@
+#!/usr/bin/env node
+// "Use my Claude plan" test double.
+// A stand-in for the user's `claude` binary, used by lib/ai/plans/claude/test/*.test.ts (spawned for
+// real) and any isolated e2e that points SEOFY_CLAUDE_PATH at a copy of it. It is NOT Claude Code and
+// contains none of its code: it only speaks the documented command line and stream-json shapes
+// (code.claude.com/docs/en/cli-reference, …/headless, the Agent SDK message types), so no test ever runs
+// the real `claude` or touches a real account. See README.md beside it.
+//
+//   claude --version            → "9.9.9 (Claude Code)"
+//   claude --help               → a short help whose --model line names the aliases (see _HELP_ALIASES)
+//   claude auth status --json   → {"loggedIn":…} when RANKNEST_FAKE_CLAUDE_LOGIN is set (exit 0 / 1);
+//                                 otherwise "error: unknown option '--json'" like a Claude Code without it
+//   claude -p <flags>           → checks every flag against the documented set RanknestAI uses (an unknown
+//                                 one exits 1 with the "error: unknown option" shape), refuses --bare and
+//                                 --dangerously-skip-permissions, refuses any credential variable (and any
+//                                 SEOFY_* / CLAUDECODE / CLAUDE_CODE_ENTRYPOINT) in its environment, needs
+//                                 an empty working folder, reads ONE stream-json user message on stdin and
+//                                 the system prompt file, then answers in stream-json.
+//
+// Environment (all optional; none of the names may look like a credential, or claudeEnv strips them):
+//   RANKNEST_FAKE_CLAUDE_MODE         ready (default) | signed-out | auth-retry | rate-limit | slow |
+//                                     stubborn | unknown-flag | max-tokens | garbage | model-not-found |
+//                                     overloaded | billing
+//   RANKNEST_FAKE_CLAUDE_MODE_FILE    a file whose content (trimmed) overrides the mode, read per run
+//   RANKNEST_FAKE_CLAUDE_DELAY_MS     how long 'slow' and 'stubborn' wait (default 30000)
+//   RANKNEST_FAKE_CLAUDE_RESET_EPOCH  the epoch seconds 'rate-limit' names (default now + 2 h)
+//   RANKNEST_FAKE_CLAUDE_REPLY        a literal reply for 'ready'
+//   RANKNEST_FAKE_CLAUDE_UPSTREAM     a mock OpenAI-compatible base: 'ready' asks its /chat/completions for
+//                                     the reply, naming the schema the system text names
+//   RANKNEST_FAKE_CLAUDE_LOGIN        signed-in | signed-out: what `auth status --json` says (unset = the
+//                                     command does not exist)
+//   RANKNEST_FAKE_CLAUDE_LOGIN_FILE   a file whose content (trimmed) overrides _LOGIN, read per run
+//   RANKNEST_FAKE_CLAUDE_HELP_ALIASES comma-separated aliases `--help` names (default "opus,sonnet")
+//   RANKNEST_FAKE_CLAUDE_LOG          a file to append one JSON line per -p run to: pid, argv and environment
+//                                     variable NAMES (never values), mode, what it received
+'use strict'
+
+const load = (m) =>
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  typeof process.getBuiltinModule === 'function' ? process.getBuiltinModule(m) : require(m)
+const fs = load('node:fs')
+
+const VERSION = '9.9.9 (Claude Code)'
+/** The documented flags RanknestAI passes (lib/ai/plans/claude/args.ts CLAUDE_FLAGS). */
+const FLAGS = {
+  '-p': 'bool',
+  '--print': 'bool',
+  '--output-format': 'value',
+  '--verbose': 'bool',
+  '--input-format': 'value',
+  '--include-partial-messages': 'bool',
+  '--max-turns': 'value',
+  '--model': 'value',
+  '--system-prompt-file': 'value',
+  '--disallowedTools': 'values',
+  '--disallowed-tools': 'values',
+  '--permission-mode': 'value',
+  '--strict-mcp-config': 'bool',
+  '--mcp-config': 'values',
+  '--setting-sources': 'value',
+  '--no-session-persistence': 'bool'
+}
+const FORBIDDEN_FLAGS = [
+  '--bare',
+  '--dangerously-skip-permissions',
+  '--allow-dangerously-skip-permissions'
+]
+const FORBIDDEN_ENV =
+  /^(ANTHROPIC_|CLAUDE_CODE_OAUTH|CLAUDE_CODE_USE_|AWS_BEARER_TOKEN_BEDROCK$|SEOFY_|CLAUDECODE$|CLAUDE_CODE_ENTRYPOINT$)/
+const MODELS = {
+  default: 'claude-fake-default',
+  sonnet: 'claude-fake-sonnet',
+  opus: 'claude-fake-opus',
+  haiku: 'claude-fake-haiku'
+}
+
+const env = process.env
+const argv = process.argv.slice(2)
+
+function out(obj) {
+  process.stdout.write(JSON.stringify(obj) + '\n')
+}
+/** Thrown to end the run: stdout is a pipe (asynchronous on macOS), so exit only after it flushes. */
+class Exit {
+  constructor(code) {
+    this.code = code
+  }
+}
+function fail(message, code) {
+  process.stderr.write(message + '\n')
+  throw new Exit(code)
+}
+function flushExit(code) {
+  process.exitCode = code
+  process.stdout.write('', () => process.stderr.write('', () => process.exit(code)))
+}
+function readMode() {
+  const file = env.RANKNEST_FAKE_CLAUDE_MODE_FILE
+  if (file) {
+    try {
+      const m = fs.readFileSync(file, 'utf8').trim()
+      if (m) return m
+    } catch {
+      // no file: the variable's mode
+    }
+  }
+  return (env.RANKNEST_FAKE_CLAUDE_MODE || 'ready').trim()
+}
+function log(entry) {
+  const file = env.RANKNEST_FAKE_CLAUDE_LOG
+  if (!file) return
+  try {
+    fs.appendFileSync(file, JSON.stringify({ at: new Date().toISOString(), ...entry }) + '\n')
+  } catch {
+    // logging never breaks a run
+  }
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
+// ── Stdin ─────────────────────────────────────────────────────────────────────────────────────
+function readStdin() {
+  return new Promise((resolve) => {
+    let data = ''
+    process.stdin.setEncoding('utf8')
+    process.stdin.on('data', (c) => {
+      data += c
+    })
+    process.stdin.on('end', () => resolve(data))
+  })
+}
+
+async function upstreamReply(system, message, schema, model) {
+  const parts = message.content.map((b) =>
+    b.type === 'image'
+      ? {
+          type: 'image_url',
+          image_url: { url: `data:${b.source.media_type};base64,${b.source.data}` }
+        }
+      : { type: 'text', text: b.text }
+  )
+  const body = {
+    model: `claude-code/${model}`,
+    messages: [
+      { role: 'system', content: system },
+      { role: 'user', content: parts }
+    ],
+    stream: false
+  }
+  if (schema)
+    body.response_format = {
+      type: 'json_schema',
+      json_schema: { name: schema, strict: true, schema: {} }
+    }
+  if (env.CLAUDE_CODE_MAX_OUTPUT_TOKENS) body.max_tokens = Number(env.CLAUDE_CODE_MAX_OUTPUT_TOKENS)
+  const res = await fetch(
+    env.RANKNEST_FAKE_CLAUDE_UPSTREAM.replace(/\/$/, '') + '/chat/completions',
+    {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(body)
+    }
+  )
+  const json = await res.json().catch(() => null)
+  if (!res.ok || !json) throw new Error(`upstream HTTP ${res.status}`)
+  const choice = json.choices && json.choices[0]
+  return {
+    text: (choice && choice.message && choice.message.content) || '',
+    stop: choice && choice.finish_reason === 'length' ? 'max_tokens' : 'end_turn',
+    input: (json.usage && json.usage.prompt_tokens) || 0,
+    output: (json.usage && json.usage.completion_tokens) || 0
+  }
+}
+
+function help() {
+  const aliases = (env.RANKNEST_FAKE_CLAUDE_HELP_ALIASES || 'opus,sonnet')
+    .split(',')
+    .map((a) => a.trim())
+    .filter(Boolean)
+  const named = aliases.map((a) => `'${a}'`).join(', ')
+  return [
+    'Usage: claude [options] [command] [prompt]',
+    '',
+    'Options:',
+    '  -p, --print                           Print response and exit',
+    '  --model <model>                       Model for the current session. Provide',
+    `                                        an alias for the latest model (e.g.`,
+    `                                        ${named}) or a`,
+    "                                        model's full name (e.g.",
+    "                                        'claude-fake-9').",
+    '  -v, --version                         Output the version number',
+    '',
+    'Commands:',
+    '  auth                                  Manage authentication',
+    ''
+  ].join('\n')
+}
+
+async function main() {
+  if (argv.includes('--version') || argv.includes('-v')) {
+    process.stdout.write(VERSION + '\n')
+    throw new Exit(0)
+  }
+  if (argv[0] === 'auth') {
+    let login = (env.RANKNEST_FAKE_CLAUDE_LOGIN || '').trim()
+    if (env.RANKNEST_FAKE_CLAUDE_LOGIN_FILE) {
+      try {
+        login = fs.readFileSync(env.RANKNEST_FAKE_CLAUDE_LOGIN_FILE, 'utf8').trim() || login
+      } catch {
+        // no file: the variable's answer
+      }
+    }
+    if (!login || argv[1] !== 'status') fail(`error: unknown option '${argv[argv.length - 1]}'`, 1)
+    const loggedIn = login === 'signed-in'
+    out({
+      loggedIn,
+      authMethod: loggedIn ? 'claude.ai' : 'none',
+      apiProvider: 'firstParty',
+      ...(loggedIn ? { email: 'member@example.invalid', subscriptionType: 'max' } : {})
+    })
+    throw new Exit(loggedIn ? 0 : 1)
+  }
+  if (argv.includes('--help') || argv.includes('-h')) {
+    process.stdout.write(help() + '\n')
+    throw new Exit(0)
+  }
+
+  const mode = readMode()
+  // Signal handlers first, so a stop that arrives early is still seen (the tests wait for the log).
+  if (mode === 'stubborn') {
+    process.on('SIGINT', () => log({ signal: 'SIGINT ignored' }))
+    process.on('SIGTERM', () => log({ signal: 'SIGTERM ignored' }))
+  } else if (mode === 'slow') {
+    process.on('SIGINT', () => {
+      log({ signal: 'SIGINT' })
+      process.exit(130)
+    })
+  }
+
+  // ── Flags ──────────────────────────────────────────────────────────────────────────────────────
+  const opts = { values: {}, bools: new Set(), positional: [] }
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i]
+    if (FORBIDDEN_FLAGS.includes(a)) fail(`fake-claude: forbidden flag ${a}`, 2)
+    if (a.startsWith('-')) {
+      const kind = FLAGS[a]
+      if (!kind || (mode === 'unknown-flag' && a === '--include-partial-messages'))
+        fail(`error: unknown option '${a}'`, 1)
+      if (kind === 'bool') opts.bools.add(a)
+      else if (kind === 'value') {
+        if (i + 1 >= argv.length) fail(`error: option '${a} <value>' argument missing`, 1)
+        opts.values[a] = argv[++i]
+      } else {
+        const list = []
+        while (i + 1 < argv.length && !argv[i + 1].startsWith('-')) list.push(argv[++i])
+        if (!list.length) fail(`error: option '${a} <values...>' argument missing`, 1)
+        opts.values[a] = list
+      }
+    } else opts.positional.push(a)
+  }
+  const envNames = Object.keys(env).sort()
+  log({ pid: process.pid, argv, envNames, mode, cwd: process.cwd() })
+
+  if (!opts.bools.has('-p') && !opts.bools.has('--print'))
+    fail('fake-claude: only print mode (-p) is faked; the interactive session is not.', 4)
+  const forbiddenEnv = envNames.filter((n) => FORBIDDEN_ENV.test(n))
+  if (forbiddenEnv.length) fail(`fake-claude: forbidden environment variable ${forbiddenEnv[0]}`, 3)
+  const need = (cond, what) => {
+    if (!cond) fail(`fake-claude: expected ${what}`, 5)
+  }
+  need(opts.values['--output-format'] === 'stream-json', '--output-format stream-json')
+  need(opts.values['--input-format'] === 'stream-json', '--input-format stream-json')
+  need(opts.bools.has('--verbose'), '--verbose (stream-json output in print mode needs it)')
+  const denied = opts.values['--disallowedTools'] || opts.values['--disallowed-tools'] || []
+  need(denied.includes('*'), '--disallowedTools *')
+  need(opts.values['--permission-mode'] === 'dontAsk', '--permission-mode dontAsk')
+  need(opts.values['--max-turns'] === '1', '--max-turns 1')
+  need(!opts.positional.length, 'no positional prompt (the prompt comes on stdin)')
+  let cwdEntries = -1
+  try {
+    cwdEntries = fs.readdirSync(process.cwd()).length
+  } catch {
+    cwdEntries = -1
+  }
+  need(cwdEntries === 0, 'an empty working folder')
+  let system = ''
+  try {
+    system = fs.readFileSync(opts.values['--system-prompt-file'], 'utf8')
+  } catch {
+    fail('fake-claude: expected a readable --system-prompt-file', 5)
+  }
+
+  const raw = await readStdin()
+  const lines = raw.split('\n').filter((l) => l.trim())
+  let message = null
+  for (const line of lines) {
+    let json
+    try {
+      json = JSON.parse(line)
+    } catch {
+      fail('fake-claude: stdin is not stream-json', 6)
+    }
+    if (json.type === 'user' && json.message && Array.isArray(json.message.content)) {
+      message = json.message
+      break
+    }
+  }
+  if (!message) fail('fake-claude: no stream-json user message on stdin', 6)
+
+  const texts = message.content.filter((b) => b.type === 'text').map((b) => b.text)
+  const images = message.content.filter((b) => b.type === 'image')
+  for (const img of images)
+    if (!img.source || img.source.type !== 'base64' || !img.source.data)
+      fail('fake-claude: an image block must be base64', 6)
+  const schemaMatch = /JSON Schema named ([A-Za-z0-9_-]+)/.exec(system)
+  const schema = schemaMatch ? schemaMatch[1] : null
+  const alias = opts.values['--model'] || 'default'
+  const model = MODELS[alias] || alias
+  const sid = 'fake-session'
+  log({
+    mode,
+    received: {
+      model: alias,
+      systemChars: system.length,
+      schema,
+      images: images.length,
+      textBlocks: texts.length,
+      earlier: texts[0] === 'Earlier in this conversation:',
+      maxOutputTokens: env.CLAUDE_CODE_MAX_OUTPUT_TOKENS || null
+    }
+  })
+
+  out({
+    type: 'system',
+    subtype: 'init',
+    model,
+    tools: [],
+    mcp_servers: [],
+    claude_code_version: '9.9.9',
+    session_id: sid,
+    uuid: 'init-1'
+  })
+
+  const usage = (input, output) => ({
+    input_tokens: input,
+    output_tokens: output,
+    cache_read_input_tokens: 0,
+    cache_creation_input_tokens: 0
+  })
+  const errorRun = (category, text, status) => {
+    out({
+      type: 'assistant',
+      message: {
+        role: 'assistant',
+        model,
+        content: [{ type: 'text', text }],
+        stop_reason: 'stop_sequence'
+      },
+      error: category,
+      parent_tool_use_id: null,
+      session_id: sid
+    })
+    out({
+      type: 'result',
+      subtype: 'success',
+      is_error: true,
+      api_error_status: status,
+      result: text,
+      stop_reason: null,
+      num_turns: 1,
+      total_cost_usd: 0,
+      usage: usage(0, 0),
+      permission_denials: [],
+      session_id: sid
+    })
+    throw new Exit(1)
+  }
+
+  if (mode === 'signed-out')
+    errorRun('authentication_failed', 'Not logged in · Please run /login', null)
+  if (mode === 'billing')
+    errorRun('billing_error', 'Your credit balance is too low to access the Claude API.', 400)
+  if (mode === 'model-not-found')
+    errorRun(
+      'model_not_found',
+      `There's an issue with the selected model (${alias}). It may not exist or you may not have access to it.`,
+      404
+    )
+  if (mode === 'overloaded')
+    errorRun('overloaded', 'API Error: Repeated 529 Overloaded errors', 529)
+  if (mode === 'rate-limit') {
+    const epoch =
+      Number(env.RANKNEST_FAKE_CLAUDE_RESET_EPOCH) || Math.floor(Date.now() / 1000) + 7200
+    out({
+      type: 'system',
+      subtype: 'api_retry',
+      attempt: 1,
+      max_retries: 1,
+      retry_delay_ms: 10,
+      error_status: 429,
+      error: 'rate_limit',
+      uuid: 'retry-1',
+      session_id: sid
+    })
+    await sleep(20)
+    errorRun('rate_limit', `Claude AI usage limit reached|${epoch}`, 429)
+  }
+  if (mode === 'auth-retry') {
+    out({
+      type: 'system',
+      subtype: 'api_retry',
+      attempt: 1,
+      max_retries: 10,
+      retry_delay_ms: 30000,
+      error_status: 401,
+      error: 'authentication_failed',
+      uuid: 'retry-1',
+      session_id: sid
+    })
+    await sleep(Number(env.RANKNEST_FAKE_CLAUDE_DELAY_MS) || 30000)
+    errorRun('authentication_failed', 'Login expired · Please run /login', 401)
+  }
+  if (mode === 'garbage') {
+    process.stdout.write('this is not stream-json\n')
+    throw new Exit(0)
+  }
+  if (mode === 'slow' || mode === 'stubborn')
+    await sleep(Number(env.RANKNEST_FAKE_CLAUDE_DELAY_MS) || 30000)
+
+  let reply
+  try {
+    // The "Test Claude Code" check is answered here even with an upstream (the director mock serves
+    // director calls only; integrator's fix, e2e S3).
+    if (env.RANKNEST_FAKE_CLAUDE_UPSTREAM && !/Reply with the word OK/.test(texts.join('\n')))
+      reply = await upstreamReply(system, message, schema, alias)
+    else {
+      const all = texts.join('\n')
+      const last = texts[texts.length - 1] || ''
+      const text = env.RANKNEST_FAKE_CLAUDE_REPLY
+        ? env.RANKNEST_FAKE_CLAUDE_REPLY
+        : /Reply with the word OK/.test(all)
+          ? 'OK'
+          : schema
+            ? JSON.stringify({
+                fake: 'claude',
+                schema,
+                model: alias,
+                images: images.length,
+                textBlocks: texts.length,
+                earlier: texts[0] === 'Earlier in this conversation:',
+                last: last.slice(0, 120)
+              })
+            : `fake claude (${alias}): ${last.slice(0, 80)}`
+      reply = {
+        text,
+        stop: 'end_turn',
+        input: Math.ceil((system.length + all.length) / 4) + images.length * 1000,
+        output: Math.max(1, Math.ceil(text.length / 4))
+      }
+    }
+  } catch (err) {
+    errorRun('server_error', `API Error: 500 ${String(err && err.message).slice(0, 80)}`, 500)
+  }
+  if (mode === 'max-tokens') {
+    reply.text = reply.text.slice(0, Math.max(1, Math.floor(reply.text.length / 2)))
+    reply.stop = 'max_tokens'
+  }
+
+  if (opts.bools.has('--include-partial-messages')) {
+    out({
+      type: 'stream_event',
+      event: { type: 'message_start', message: { model } },
+      parent_tool_use_id: null,
+      session_id: sid
+    })
+    const size = Math.max(1, Math.ceil(reply.text.length / 3))
+    for (let i = 0; i < reply.text.length; i += size)
+      out({
+        type: 'stream_event',
+        event: {
+          type: 'content_block_delta',
+          index: 0,
+          delta: { type: 'text_delta', text: reply.text.slice(i, i + size) }
+        },
+        parent_tool_use_id: null,
+        session_id: sid
+      })
+    out({
+      type: 'stream_event',
+      event: { type: 'message_stop' },
+      parent_tool_use_id: null,
+      session_id: sid
+    })
+  }
+  out({
+    type: 'assistant',
+    message: {
+      id: 'msg_fake',
+      role: 'assistant',
+      model,
+      content: [{ type: 'text', text: reply.text }],
+      stop_reason: reply.stop,
+      usage: usage(reply.input, reply.output)
+    },
+    parent_tool_use_id: null,
+    session_id: sid
+  })
+  out({
+    type: 'result',
+    subtype: 'success',
+    is_error: false,
+    result: reply.text,
+    stop_reason: reply.stop,
+    num_turns: 1,
+    duration_ms: 5,
+    // A notional API price: RanknestAI must ignore it (a plan call costs the app $0).
+    total_cost_usd: 0.0123,
+    usage: usage(reply.input, reply.output),
+    permission_denials: [],
+    session_id: sid
+  })
+}
+
+main().then(
+  () => flushExit(0),
+  (err) => {
+    if (err instanceof Exit) return flushExit(err.code)
+    process.stderr.write(`fake-claude: ${String(err && err.message)}\n`)
+    flushExit(7)
+  }
+)

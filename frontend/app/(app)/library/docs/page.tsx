@@ -1,0 +1,22 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { LibraryView } from "@/components/library/LibraryView";
+
+/**
+ * /library/docs — documents: Markdown, HTML, text and Office files, and AI Flow canvases.
+ *
+ * A thin page over LibraryView, which lists, searches and pages through GET /api/library
+ * client-side. force-dynamic: the list is per property and changes as files are made, so
+ * there is nothing worth prerendering. Suspense: the view reads ?q= (useSearchParams).
+ */
+
+export const metadata: Metadata = { title: "Library — Docs" };
+export const dynamic = "force-dynamic";
+
+export default function LibraryDocsPage() {
+  return (
+    <Suspense>
+      <LibraryView section="docs" />
+    </Suspense>
+  );
+}

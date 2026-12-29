@@ -1,0 +1,18 @@
+# Never in an image: settings, keys, data, and what the image makes itself.
+**/.env
+**/.env.*
+**/node_modules
+**/.next
+**/.venv
+**/__pycache__
+**/*.log
+.git
+.github
+data
+.data
+docs
+*.md
+!THIRD-PARTY-NOTICES.md
+crawler
+frontend/**/__tests__
+**/.DS_Store

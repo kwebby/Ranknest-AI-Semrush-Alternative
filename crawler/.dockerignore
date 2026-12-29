@@ -1,0 +1,7 @@
+.venv
+__pycache__
+home
+browsers
+*.md
+run.sh
+test_*.py

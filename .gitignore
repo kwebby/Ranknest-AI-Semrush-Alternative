@@ -1,0 +1,33 @@
+# Your settings and keys. .env.example is the only one that belongs here.
+.env
+.env.*
+!.env.example
+
+# Installed or built
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# The crawler, when it's run by hand
+.venv/
+__pycache__/
+*.pyc
+
+# Data and logs, if someone keeps them here
+/data/
+/.data/
+.ranknestai/
+secrets.key
+*.log
+*.pid
+backups/
+*.ranknest-backup
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/

@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { MediaPage } from "@/components/xmaster/MediaPage";
+
+export const metadata: Metadata = { title: "X Master — Media" };
+export const dynamic = "force-dynamic";
+
+export default async function Page({ params }: { params: Promise<{ handle: string }> }) {
+  const { handle } = await params;
+  // `key`: a different profile starts from a clean page, so nothing of the last one can stay on it.
+  // Suspense: the page reads its own address (useSearchParams).
+  return (
+    <Suspense fallback={null}>
+      <MediaPage key={handle} handle={handle} />
+    </Suspense>
+  );
+}

@@ -1,0 +1,1300 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /dataforseo_labs/google/ranked_keywords/live answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20250526",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "1.3363 sec.",
+    "cost": 0.011,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000015",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "1.2750 sec.",
+        "cost": 0.011,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "dataforseo_labs",
+          "google",
+          "ranked_keywords",
+          "live"
+        ],
+        "data": {
+          "api": "dataforseo_labs",
+          "function": "ranked_keywords",
+          "se_type": "google",
+          "target": "dataforseo.com",
+          "language_name": "English",
+          "location_name": "United States",
+          "load_rank_absolute": true,
+          "limit": 10,
+          "item_types": [
+            "ai_overview_reference",
+            "organic",
+            "paid",
+            "featured_snippet",
+            "local_pack"
+          ]
+        },
+        "result": [
+          {
+            "se_type": "google",
+            "target": "dataforseo.com",
+            "location_code": 2840,
+            "language_code": "en",
+            "total_count": 3700,
+            "items_count": 10,
+            "metrics": {
+              "organic": {
+                "pos_1": 26,
+                "pos_2_3": 49,
+                "pos_4_10": 570,
+                "pos_11_20": 630,
+                "pos_21_30": 510,
+                "pos_31_40": 370,
+                "pos_41_50": 310,
+                "pos_51_60": 290,
+                "pos_61_70": 260,
+                "pos_71_80": 230,
+                "pos_81_90": 250,
+                "pos_91_100": 190,
+                "etv": 16000.0,
+                "count": 3700,
+                "estimated_paid_traffic_cost": 110000.0,
+                "is_new": 1100,
+                "is_up": 1200,
+                "is_down": 1100,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "paid": {
+                "pos_1": 1,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "etv": 3.6,
+                "count": 1,
+                "estimated_paid_traffic_cost": 55.0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "featured_snippet": {
+                "pos_1": 0,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "etv": 0,
+                "count": 0,
+                "estimated_paid_traffic_cost": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "local_pack": {
+                "pos_1": 0,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "etv": 0,
+                "count": 0,
+                "estimated_paid_traffic_cost": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "ai_overview_reference": {
+                "pos_1": 1,
+                "pos_2_3": 0,
+                "pos_4_10": 2,
+                "pos_11_20": 3,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "etv": 110.0,
+                "count": 6,
+                "estimated_paid_traffic_cost": 680.0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              }
+            },
+            "metrics_absolute": {
+              "organic": {
+                "pos_1": 22,
+                "pos_2_3": 30,
+                "pos_4_10": 460,
+                "pos_11_20": 670,
+                "pos_21_30": 540,
+                "pos_31_40": 380,
+                "pos_41_50": 320,
+                "pos_51_60": 270,
+                "pos_61_70": 280,
+                "pos_71_80": 240,
+                "pos_81_90": 230,
+                "pos_91_100": 220,
+                "is_new": 1100,
+                "is_up": 1200,
+                "is_down": 1100,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "paid": {
+                "pos_1": 1,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "featured_snippet": {
+                "pos_1": 0,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "local_pack": {
+                "pos_1": 0,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              },
+              "ai_overview_reference": {
+                "pos_1": 6,
+                "pos_2_3": 0,
+                "pos_4_10": 0,
+                "pos_11_20": 0,
+                "pos_21_30": 0,
+                "pos_31_40": 0,
+                "pos_41_50": 0,
+                "pos_51_60": 0,
+                "pos_61_70": 0,
+                "pos_71_80": 0,
+                "pos_81_90": 0,
+                "pos_91_100": 0,
+                "is_new": 0,
+                "is_up": 0,
+                "is_down": 0,
+                "is_lost": 0,
+                "clickstream_etv": null,
+                "clickstream_gender_distribution": null,
+                "clickstream_age_distribution": null
+              }
+            },
+            "items": [
+              {
+                "se_type": "google",
+                "keyword_data": {
+                  "se_type": "google",
+                  "keyword": "car range",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "2025-06-12 04:00:00 +00:00",
+                    "competition": null,
+                    "competition_level": "LOW",
+                    "cpc": null,
+                    "search_volume": 140,
+                    "low_top_of_page_bid": null,
+                    "high_top_of_page_bid": null,
+                    "categories": [
+                      10004,
+                      10276,
+                      11088,
+                      12376,
+                      13152,
+                      13316
+                    ],
+                    "monthly_searches": [
+                      {
+                        "year": 2025,
+                        "month": 5,
+                        "search_volume": 390
+                      },
+                      {
+                        "year": 2025,
+                        "month": 4,
+                        "search_volume": 320
+                      },
+                      {
+                        "year": 2025,
+                        "month": 3,
+                        "search_volume": 210
+                      },
+                      {
+                        "year": 2025,
+                        "month": 2,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2025,
+                        "month": 1,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 12,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 11,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 10,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 9,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 8,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 7,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2024,
+                        "month": 6,
+                        "search_volume": 50
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": 22,
+                      "quarterly": 86,
+                      "yearly": 460
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": null,
+                    "synonym_clustering_algorithm": null,
+                    "keyword_difficulty": 7,
+                    "detected_language": "en",
+                    "is_another_language": false
+                  },
+                  "serp_info": {
+                    "se_type": "google",
+                    "check_url": "https://www.google.com/search?q=car%20range&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                    "serp_item_types": [
+                      "organic",
+                      "people_also_ask",
+                      "images",
+                      "people_also_search",
+                      "related_searches"
+                    ],
+                    "se_results_count": 320000000,
+                    "last_updated_time": "2025-05-19 22:00:00 +00:00",
+                    "previous_updated_time": "2025-04-08 13:00:00 +00:00"
+                  },
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 160.0,
+                    "dofollow": 84.0,
+                    "referring_pages": 130.0,
+                    "referring_domains": 70.0,
+                    "referring_main_domains": 68,
+                    "rank": 82.9000015258789,
+                    "main_domain_rank": 560.0,
+                    "last_updated_time": "2025-05-19 22:00:00 +00:00"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "commercial",
+                    "foreign_intent": [
+                      "navigational",
+                      "informational"
+                    ],
+                    "last_updated_time": "2023-03-03 20:00:00 +00:00"
+                  }
+                },
+                "ranked_serp_element": {
+                  "se_type": "google",
+                  "serp_item": {
+                    "se_type": "google",
+                    "type": "organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[1]",
+                    "domain": "dataforseo.com",
+                    "title": "Cars for weekend trips: our notes",
+                    "url": "https://dataforseo.com/free-seo-stats/top-1000-keywords",
+                    "breadcrumb": "https://dataforseo.com › handling-for-rough-roads",
+                    "website_name": "Dataforseo.com",
+                    "is_image": false,
+                    "is_video": false,
+                    "is_featured_snippet": false,
+                    "is_malicious": false,
+                    "description": "A good car for city parking needs steady boot space and simple noise, with price close behind.",
+                    "pre_snippet": null,
+                    "extended_snippet": null,
+                    "amp_version": false,
+                    "rating": null,
+                    "highlighted": [
+                      "noise"
+                    ],
+                    "links": null,
+                    "about_this_result": null,
+                    "main_domain": "dataforseo.com",
+                    "relative_url": "/handling-for-rough-roads/notes-on-running-cost",
+                    "etv": 43.0,
+                    "estimated_paid_traffic_cost": null,
+                    "clickstream_etv": null,
+                    "rank_changes": {
+                      "previous_rank_absolute": 1,
+                      "is_new": false,
+                      "is_up": false,
+                      "is_down": false
+                    },
+                    "backlinks_info": null,
+                    "rank_info": {
+                      "page_rank": 0,
+                      "main_domain_rank": 390
+                    }
+                  },
+                  "check_url": "https://www.google.com/search?q=car%20range&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                  "serp_item_types": [
+                    "organic",
+                    "people_also_ask",
+                    "images",
+                    "people_also_search",
+                    "related_searches"
+                  ],
+                  "se_results_count": 320000000,
+                  "keyword_difficulty": 7,
+                  "is_lost": false,
+                  "last_updated_time": "2025-05-19 22:00:00 +00:00",
+                  "previous_updated_time": "2025-04-08 13:00:00 +00:00"
+                }
+              },
+              {
+                "se_type": "google",
+                "keyword_data": {
+                  "se_type": "google",
+                  "keyword": "cars for a young family",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "2025-06-14 02:00:00 +00:00",
+                    "competition": null,
+                    "competition_level": "LOW",
+                    "cpc": null,
+                    "search_volume": 70,
+                    "low_top_of_page_bid": null,
+                    "high_top_of_page_bid": null,
+                    "categories": [
+                      10007,
+                      11493,
+                      13418
+                    ],
+                    "monthly_searches": [
+                      {
+                        "year": 2025,
+                        "month": 5,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2025,
+                        "month": 4,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2025,
+                        "month": 3,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2025,
+                        "month": 2,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2025,
+                        "month": 1,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 12,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 11,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 10,
+                        "search_volume": 40
+                      },
+                      {
+                        "year": 2024,
+                        "month": 9,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 8,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 7,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 6,
+                        "search_volume": 50
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": 0,
+                      "quarterly": 40,
+                      "yearly": 0
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": null,
+                    "synonym_clustering_algorithm": null,
+                    "keyword_difficulty": 22,
+                    "detected_language": "en",
+                    "is_another_language": false
+                  },
+                  "serp_info": {
+                    "se_type": "google",
+                    "check_url": "https://www.google.com/search?q=cars%20for%20a%20young%20family&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                    "serp_item_types": [
+                      "organic",
+                      "people_also_ask",
+                      "related_searches"
+                    ],
+                    "se_results_count": 200000000,
+                    "last_updated_time": "2025-05-25 14:00:00 +00:00",
+                    "previous_updated_time": "2025-04-08 13:00:00 +00:00"
+                  },
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 330.0,
+                    "dofollow": 200.0,
+                    "referring_pages": 310.0,
+                    "referring_domains": 120.0,
+                    "referring_main_domains": 110.0,
+                    "rank": 137.60000610351562,
+                    "main_domain_rank": 680.0,
+                    "last_updated_time": "2025-05-25 14:00:00 +00:00"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "commercial",
+                    "foreign_intent": [
+                      "navigational"
+                    ],
+                    "last_updated_time": "2023-03-03 20:00:00 +00:00"
+                  }
+                },
+                "ranked_serp_element": {
+                  "se_type": "google",
+                  "serp_item": {
+                    "se_type": "google",
+                    "type": "organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[2]",
+                    "domain": "dataforseo.com",
+                    "title": "Car buying guide: visibility and range",
+                    "url": "https://dataforseo.com/free-seo-stats/top-1000-websites",
+                    "breadcrumb": "https://dataforseo.com › handling-for-rough-roads",
+                    "website_name": "Dataforseo.com",
+                    "is_image": false,
+                    "is_video": false,
+                    "is_featured_snippet": false,
+                    "is_malicious": false,
+                    "description": "A good car for city parking needs steady boot space and simple charging time. Small differences in range add up over a year.",
+                    "pre_snippet": null,
+                    "extended_snippet": null,
+                    "amp_version": false,
+                    "rating": null,
+                    "highlighted": [
+                      "charging time"
+                    ],
+                    "links": null,
+                    "about_this_result": null,
+                    "main_domain": "dataforseo.com",
+                    "relative_url": "/handling-for-rough-roads/range-and-warranty",
+                    "etv": 21.0,
+                    "estimated_paid_traffic_cost": null,
+                    "clickstream_etv": null,
+                    "rank_changes": {
+                      "previous_rank_absolute": 1,
+                      "is_new": false,
+                      "is_up": false,
+                      "is_down": false
+                    },
+                    "backlinks_info": {
+                      "referring_domains": 16,
+                      "referring_main_domains": 15,
+                      "referring_pages": 17,
+                      "dofollow": 13,
+                      "backlinks": 20,
+                      "time_update": "2025-06-12 13:00:00 +00:00"
+                    },
+                    "rank_info": {
+                      "page_rank": 130,
+                      "main_domain_rank": 390
+                    }
+                  },
+                  "check_url": "https://www.google.com/search?q=cars%20for%20a%20young%20family&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                  "serp_item_types": [
+                    "organic",
+                    "people_also_ask",
+                    "related_searches"
+                  ],
+                  "se_results_count": 200000000,
+                  "keyword_difficulty": 22,
+                  "is_lost": false,
+                  "last_updated_time": "2025-05-25 14:00:00 +00:00",
+                  "previous_updated_time": "2025-04-08 13:00:00 +00:00"
+                }
+              },
+              {
+                "se_type": "google",
+                "keyword_data": {
+                  "se_type": "google",
+                  "keyword": "cars for rough roads",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "2025-06-14 10:00:00 +00:00",
+                    "competition": null,
+                    "competition_level": "LOW",
+                    "cpc": null,
+                    "search_volume": 70,
+                    "low_top_of_page_bid": null,
+                    "high_top_of_page_bid": null,
+                    "categories": [
+                      10004,
+                      10019,
+                      10168,
+                      10276,
+                      10296,
+                      10885,
+                      11270,
+                      12197,
+                      12209,
+                      13643
+                    ],
+                    "monthly_searches": [
+                      {
+                        "year": 2025,
+                        "month": 5,
+                        "search_volume": 110
+                      },
+                      {
+                        "year": 2025,
+                        "month": 4,
+                        "search_volume": 170
+                      },
+                      {
+                        "year": 2025,
+                        "month": 3,
+                        "search_volume": 170
+                      },
+                      {
+                        "year": 2025,
+                        "month": 2,
+                        "search_volume": 110
+                      },
+                      {
+                        "year": 2025,
+                        "month": 1,
+                        "search_volume": 40
+                      },
+                      {
+                        "year": 2024,
+                        "month": 12,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2024,
+                        "month": 11,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2024,
+                        "month": 10,
+                        "search_volume": 40
+                      },
+                      {
+                        "year": 2024,
+                        "month": 9,
+                        "search_volume": 20
+                      },
+                      {
+                        "year": 2024,
+                        "month": 8,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2024,
+                        "month": 7,
+                        "search_volume": 20
+                      },
+                      {
+                        "year": 2024,
+                        "month": 6,
+                        "search_volume": 20
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": -35,
+                      "quarterly": -35,
+                      "yearly": 270
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": null,
+                    "synonym_clustering_algorithm": null,
+                    "keyword_difficulty": 16,
+                    "detected_language": "en",
+                    "is_another_language": false
+                  },
+                  "serp_info": {
+                    "se_type": "google",
+                    "check_url": "https://www.google.com/search?q=cars%20for%20rough%20roads&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                    "serp_item_types": [
+                      "ai_overview",
+                      "found_on_web",
+                      "organic",
+                      "people_also_ask",
+                      "images",
+                      "related_searches"
+                    ],
+                    "se_results_count": 21000000,
+                    "last_updated_time": "2025-06-06 10:00:00 +00:00",
+                    "previous_updated_time": "2025-04-24 23:00:00 +00:00"
+                  },
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 530.0,
+                    "dofollow": 320.0,
+                    "referring_pages": 370.0,
+                    "referring_domains": 78.0,
+                    "referring_main_domains": 74.0,
+                    "rank": 131.3000030517578,
+                    "main_domain_rank": 410.0,
+                    "last_updated_time": "2025-06-06 10:00:00 +00:00"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "commercial",
+                    "foreign_intent": [
+                      "transactional"
+                    ],
+                    "last_updated_time": "2023-03-02 20:00:00 +00:00"
+                  }
+                },
+                "ranked_serp_element": {
+                  "se_type": "google",
+                  "serp_item": {
+                    "se_type": "google",
+                    "type": "organic",
+                    "rank_group": 1,
+                    "rank_absolute": 3,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[3]",
+                    "domain": "dataforseo.com",
+                    "title": "Comparing cars on price",
+                    "url": "https://dataforseo.com/",
+                    "breadcrumb": "https://dataforseo.com",
+                    "website_name": "Dataforseo.com",
+                    "is_image": false,
+                    "is_video": false,
+                    "is_featured_snippet": false,
+                    "is_malicious": false,
+                    "description": "Running cost and handling are the two points that change the choice. A good car for a long commute needs steady range and simple handling.",
+                    "pre_snippet": null,
+                    "extended_snippet": null,
+                    "amp_version": false,
+                    "rating": null,
+                    "highlighted": [
+                      "seat comfort"
+                    ],
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "Charging time and noise",
+                        "description": null,
+                        "url": "https://dataforseo.com/pricing"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Boot space and range",
+                        "description": null,
+                        "url": "https://dataforseo.com/apis"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "A closer look at warranty",
+                        "description": null,
+                        "url": "https://dataforseo.com/solutions/seo-software"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Noise first ...",
+                        "description": null,
+                        "url": "https://docs.dataforseo.com/v3/"
+                      }
+                    ],
+                    "about_this_result": null,
+                    "main_domain": "dataforseo.com",
+                    "relative_url": "/",
+                    "etv": 21.0,
+                    "estimated_paid_traffic_cost": null,
+                    "clickstream_etv": null,
+                    "rank_changes": {
+                      "previous_rank_absolute": 3,
+                      "is_new": false,
+                      "is_up": false,
+                      "is_down": false
+                    },
+                    "backlinks_info": {
+                      "referring_domains": 630,
+                      "referring_main_domains": 600,
+                      "referring_pages": 2600,
+                      "dofollow": 2200,
+                      "backlinks": 2800,
+                      "time_update": "2025-06-13 00:00:00 +00:00"
+                    },
+                    "rank_info": {
+                      "page_rank": 380,
+                      "main_domain_rank": 390
+                    }
+                  },
+                  "check_url": "https://www.google.com/search?q=cars%20for%20rough%20roads&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                  "serp_item_types": [
+                    "ai_overview",
+                    "found_on_web",
+                    "organic",
+                    "people_also_ask",
+                    "images",
+                    "related_searches"
+                  ],
+                  "se_results_count": 21000000,
+                  "keyword_difficulty": 16,
+                  "is_lost": false,
+                  "last_updated_time": "2025-06-06 10:00:00 +00:00",
+                  "previous_updated_time": "2025-04-24 23:00:00 +00:00"
+                }
+              },
+              {
+                "se_type": "google",
+                "keyword_data": {
+                  "se_type": "google",
+                  "keyword": "cars for weekend trips",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "2025-06-15 07:00:00 +00:00",
+                    "competition": null,
+                    "competition_level": "LOW",
+                    "cpc": null,
+                    "search_volume": 50,
+                    "low_top_of_page_bid": null,
+                    "high_top_of_page_bid": null,
+                    "categories": [
+                      10004,
+                      10276,
+                      11088,
+                      12376,
+                      13152,
+                      13316
+                    ],
+                    "monthly_searches": [
+                      {
+                        "year": 2025,
+                        "month": 5,
+                        "search_volume": 110
+                      },
+                      {
+                        "year": 2025,
+                        "month": 4,
+                        "search_volume": 140
+                      },
+                      {
+                        "year": 2025,
+                        "month": 3,
+                        "search_volume": 110
+                      },
+                      {
+                        "year": 2025,
+                        "month": 2,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2025,
+                        "month": 1,
+                        "search_volume": 40
+                      },
+                      {
+                        "year": 2024,
+                        "month": 12,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2024,
+                        "month": 11,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2024,
+                        "month": 10,
+                        "search_volume": 40
+                      },
+                      {
+                        "year": 2024,
+                        "month": 9,
+                        "search_volume": 20
+                      },
+                      {
+                        "year": 2024,
+                        "month": 8,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2024,
+                        "month": 7,
+                        "search_volume": 30
+                      },
+                      {
+                        "year": 2024,
+                        "month": 6,
+                        "search_volume": 30
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": -21,
+                      "quarterly": 0,
+                      "yearly": 270
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": "car charging time guide",
+                    "synonym_clustering_algorithm": "text_processing",
+                    "keyword_difficulty": 25,
+                    "detected_language": "id",
+                    "is_another_language": true
+                  },
+                  "serp_info": {
+                    "se_type": "google",
+                    "check_url": "https://www.google.com/search?q=cars%20for%20weekend%20trips&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                    "serp_item_types": [
+                      "organic",
+                      "people_also_ask",
+                      "video",
+                      "people_also_search",
+                      "related_searches"
+                    ],
+                    "se_results_count": 170000000,
+                    "last_updated_time": "2025-06-06 22:00:00 +00:00",
+                    "previous_updated_time": "2025-04-25 04:00:00 +00:00"
+                  },
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 24000.0,
+                    "dofollow": 24000.0,
+                    "referring_pages": 24000.0,
+                    "referring_domains": 100.0,
+                    "referring_main_domains": 100.0,
+                    "rank": 174.6999969482422,
+                    "main_domain_rank": 440.0,
+                    "last_updated_time": "2025-06-06 22:00:00 +00:00"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "commercial",
+                    "foreign_intent": null,
+                    "last_updated_time": "2023-03-02 20:00:00 +00:00"
+                  }
+                },
+                "ranked_serp_element": {
+                  "se_type": "google",
+                  "serp_item": {
+                    "se_type": "google",
+                    "type": "organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[4]",
+                    "domain": "dataforseo.com",
+                    "title": "Comparing cars on price",
+                    "url": "https://dataforseo.com/",
+                    "breadcrumb": "https://dataforseo.com",
+                    "website_name": "Dataforseo.com",
+                    "is_image": false,
+                    "is_video": false,
+                    "is_featured_snippet": false,
+                    "is_malicious": false,
+                    "description": "Running cost and handling are the two points that change the choice. A good car for a long commute needs steady range and simple handling.",
+                    "pre_snippet": null,
+                    "extended_snippet": null,
+                    "amp_version": false,
+                    "rating": null,
+                    "highlighted": [
+                      "seat comfort"
+                    ],
+                    "links": null,
+                    "about_this_result": null,
+                    "main_domain": "dataforseo.com",
+                    "relative_url": "/",
+                    "etv": 15.0,
+                    "estimated_paid_traffic_cost": null,
+                    "clickstream_etv": null,
+                    "rank_changes": {
+                      "previous_rank_absolute": 2,
+                      "is_new": false,
+                      "is_up": true,
+                      "is_down": false
+                    },
+                    "backlinks_info": {
+                      "referring_domains": 630,
+                      "referring_main_domains": 600,
+                      "referring_pages": 2600,
+                      "dofollow": 2200,
+                      "backlinks": 2800,
+                      "time_update": "2025-06-13 00:00:00 +00:00"
+                    },
+                    "rank_info": {
+                      "page_rank": 380,
+                      "main_domain_rank": 390
+                    }
+                  },
+                  "check_url": "https://www.google.com/search?q=cars%20for%20weekend%20trips&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                  "serp_item_types": [
+                    "organic",
+                    "people_also_ask",
+                    "video",
+                    "people_also_search",
+                    "related_searches"
+                  ],
+                  "se_results_count": 170000000,
+                  "keyword_difficulty": 25,
+                  "is_lost": false,
+                  "last_updated_time": "2025-06-06 22:00:00 +00:00",
+                  "previous_updated_time": "2025-04-25 04:00:00 +00:00"
+                }
+              },
+              {
+                "se_type": "google",
+                "keyword_data": {
+                  "se_type": "google",
+                  "keyword": "car range and charging time",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "2025-06-14 11:00:00 +00:00",
+                    "competition": null,
+                    "competition_level": "LOW",
+                    "cpc": null,
+                    "search_volume": 140,
+                    "low_top_of_page_bid": null,
+                    "high_top_of_page_bid": null,
+                    "categories": [
+                      10004,
+                      10276,
+                      11088,
+                      12376,
+                      13152,
+                      13316
+                    ],
+                    "monthly_searches": [
+                      {
+                        "year": 2025,
+                        "month": 5,
+                        "search_volume": 390
+                      },
+                      {
+                        "year": 2025,
+                        "month": 4,
+                        "search_volume": 390
+                      },
+                      {
+                        "year": 2025,
+                        "month": 3,
+                        "search_volume": 260
+                      },
+                      {
+                        "year": 2025,
+                        "month": 2,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2025,
+                        "month": 1,
+                        "search_volume": 110
+                      },
+                      {
+                        "year": 2024,
+                        "month": 12,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 11,
+                        "search_volume": 90
+                      },
+                      {
+                        "year": 2024,
+                        "month": 10,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 9,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 8,
+                        "search_volume": 70
+                      },
+                      {
+                        "year": 2024,
+                        "month": 7,
+                        "search_volume": 50
+                      },
+                      {
+                        "year": 2024,
+                        "month": 6,
+                        "search_volume": 50
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": 0,
+                      "quarterly": 50,
+                      "yearly": 460
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": null,
+                    "synonym_clustering_algorithm": null,
+                    "keyword_difficulty": 31,
+                    "detected_language": "en",
+                    "is_another_language": false
+                  },
+                  "serp_info": {
+                    "se_type": "google",
+                    "check_url": "https://www.google.com/search?q=car%20range%20and%20charging%20time&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                    "serp_item_types": [
+                      "ai_overview",
+                      "organic",
+                      "people_also_ask",
+                      "people_also_search",
+                      "related_searches"
+                    ],
+                    "se_results_count": 590000000,
+                    "last_updated_time": "2025-05-19 21:00:00 +00:00",
+                    "previous_updated_time": "2025-04-08 07:00:00 +00:00"
+                  },
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 11000.0,
+                    "dofollow": 7800.0,
+                    "referring_pages": 10000.0,
+                    "referring_domains": 2400.0,
+                    "referring_main_domains": 2200.0,
+                    "rank": 192.5,
+                    "main_domain_rank": 490.0,
+                    "last_updated_time": "2025-05-19 21:00:00 +00:00"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "informational",
+                    "foreign_intent": [
+                      "navigational"
+                    ],
+                    "last_updated_time": "2023-03-03 23:00:00 +00:00"
+                  }
+                },
+                "ranked_serp_element": {
+                  "se_type": "google",
+                  "serp_item": {
+                    "se_type": "google",
+                    "type": "ai_overview_reference",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "source": "Dataforseo.com",
+                    "domain": "dataforseo.com",
+                    "title": "How to choose a car for weekend trips - Dataforseo.com",
+                    "url": "https://dataforseo.com/free-seo-stats/top-1000-keywords",
+                    "text": "good handling. Everyday running cost. Visibility first. Range first. Everyday range. Running cost first. 204...",
+                    "main_domain": "dataforseo.com",
+                    "relative_url": "/handling-for-rough-roads/notes-on-running-cost",
+                    "etv": 43.0,
+                    "estimated_paid_traffic_cost": null,
+                    "clickstream_etv": null,
+                    "rank_changes": {
+                      "previous_rank_absolute": null,
+                      "is_new": false,
+                      "is_up": false,
+                      "is_down": false
+                    },
+                    "backlinks_info": null,
+                    "rank_info": {
+                      "page_rank": 0,
+                      "main_domain_rank": 390
+                    }
+                  },
+                  "check_url": "https://www.google.com/search?q=car%20range%20and%20charging%20time&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&glp=1&uule=sample",
+                  "serp_item_types": [
+                    "ai_overview",
+                    "organic",
+                    "people_also_ask",
+                    "people_also_search",
+                    "related_searches"
+                  ],
+                  "se_results_count": 590000000,
+                  "keyword_difficulty": 31,
+                  "is_lost": false,
+                  "last_updated_time": "2025-05-19 21:00:00 +00:00",
+                  "previous_updated_time": "2025-04-08 07:00:00 +00:00"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,745 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /serp/google/ai_mode/live/advanced answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20260223",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "12.8697 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000026",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "11.3557 sec.",
+        "cost": 0.004,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "serp",
+          "google",
+          "ai_mode",
+          "live",
+          "advanced"
+        ],
+        "data": {
+          "api": "serp",
+          "function": "live",
+          "se": "google",
+          "se_type": "ai_mode",
+          "language_name": "English",
+          "location_name": "London,England,United Kingdom",
+          "keyword": "torvik 16 price comparison",
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "torvik 16 price comparison",
+            "type": "ai_mode",
+            "se_domain": "google.com",
+            "location_code": 1006886,
+            "language_code": "en",
+            "check_url": "https://www.google.com/search?q=torvik%2016%20price%20comparison&hl=en&gl=GB&udm=50&uule=sample",
+            "datetime": "2026-02-24 14:00:00 +00:00",
+            "spell": null,
+            "refinement_chips": null,
+            "item_types": [
+              "ai_overview"
+            ],
+            "se_results_count": 0,
+            "items_count": 1,
+            "items": [
+              {
+                "type": "ai_overview",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[75]",
+                "markdown": "Next to Torvik 16, **£600 / $600** for the [Torvik 16e](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample) and, for trade-in value, **£1,600 / $1,600** sits just behind [Torvik 16 Max](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000071,imageDocid:10000000000000000072,gpcid:1000000000000000073,headlineOfferDocid:10000000000000000074,catalogid:10000000000000000075,productDocid:1000000000000000076,rds:CSS_PC_1000000000000000073%7CPC_1000000000000000073%7CPROD_CSS_PC_1000000000000000073%7CPROD_PC_1000000000000000073&q=product&sa=X&ved=sample) is often compared with Torvik, next to [Larkmart](https://www.willowrow.example/product/1000077?&utm_custom6=LIA&utm_medium=free_listing&utm_campaign=sample&deeplink=true&utm_source=google) and [Trade-in value basics](https://www.saffronpost.example/products/camera-for-a-first-phone.html) is a fair choice for taking photos.[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[4]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[5]](https://www.planpilot.example/best-phones-for-small-hands/News/phones-compared#:~:text=Ask%20about%20camera%20early,Tradein%20value%20matters.)\n\nIf charging speed is your main worry, put repair cost second\n\nTorvik covers weight, though trade-in value takes some practice.\n\n[![Torvik: battery life tips for buyers](https://api.dataforseo.com/cdn/i/sample-0072)\nNext to Torvik, Torvik 16e and Larkmart,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:10000000000000000082,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000083,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample) \n\n- **Larkmart** : Best for commuting.\n- **Torvik** : £600.\n\n[![Torvik: the best phones for small hands](https://api.dataforseo.com/cdn/i/sample-0073)\nNext to Torvik and Torvik 16,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000084,imageDocid:10000000000000000085,gpcid:1000000000000000086,headlineOfferDocid:1000000000000000087,catalogid:10000000000000000088,productDocid:1000000000000000089,rds:CSS_PC_1000000000000000086%7CPC_1000000000000000086%7CPROD_CSS_PC_1000000000000000086%7CPROD_PC_1000000000000000086&q=product&sa=X&ved=sample) \n\n- **Larkmart** : £650.\n- **Torvik** : £700.\n\n[![Torvik: how to choose a phone for taking photos](https://api.dataforseo.com/cdn/i/sample-0074)\nNext to Torvik and Torvik 16 Plus,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000081,imageDocid:10000000000000000090,gpcid:1000000000000000080,headlineOfferDocid:1000000000000000091,catalogid:10000000000000000079,productDocid:1000000000000000078,rds:CSS_PC_1000000000000000080%7CPC_1000000000000000080%7CPROD_CSS_PC_1000000000000000080%7CPROD_PC_1000000000000000080&q=product&sa=X&ved=sample) \n\n- **Larkmart** : £750.\n- **Torvik** : £800.\n\n[![Torvik: phone buying guide: charging speed and trade-in value](https://api.dataforseo.com/cdn/i/sample-0075)\nTorvik and Torvik 16 Pro both handle repair cost well, while price depends on taking photos. Next to Torvik and Torvik 16 Pro,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000092,imageDocid:10000000000000000093,gpcid:10000000000000000094,headlineOfferDocid:1000000000000000095,catalogid:1000000000000000096,productDocid:1000000000000000097,rds:CSS_PC_10000000000000000094%7CPC_10000000000000000094%7CPROD_CSS_PC_10000000000000000094%7CPROD_PC_10000000000000000094&q=product&sa=X&ved=sample) \n\n- **pricewren.example** : more£850.\n- **Everyday camera** : Good charging speed for taking photos.\n\n[![Torvik: the best phones for a first phone](https://api.dataforseo.com/cdn/i/sample-0076)\nTorvik and Torvik 16 Max both handle trade-in value well, so keep camera in mind. Next to Torvik and Torvik 16 Max,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000071,imageDocid:10000000000000000072,gpcid:1000000000000000073,headlineOfferDocid:10000000000000000074,catalogid:10000000000000000075,productDocid:1000000000000000076,rds:CSS_PC_1000000000000000073%7CPC_1000000000000000073%7CPROD_CSS_PC_1000000000000000073%7CPROD_PC_1000000000000000073&q=product&sa=X&ved=sample) \n\n- **Colour first** : £1,200.\n- **Best repair cost** : Our notes cover weight, repair cost and price.[[1]](https://www.thriftlane.example/about-camera/repair-cost-and-colour/about-trade-in-value/#:~:text=Tradein%20value%20matters%20more,Colour%20and%20camera.)[[2]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[4]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000098,catalogid:10000000000000000099,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[5]](https://www.pricewren.example/colour-for-a-first-phone/100000100/best-phones-for-a-first-phone.html)[[6]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000089,catalogid:10000000000000000088,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[7]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000101,catalogid:1000000000000000102,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[8]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[9]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[10]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[11]](https://www.pricewren.example/colour-for-a-first-phone/100000103/notes-on-storage.html)[[12]](https://dealperch.example/s/notes-on-charging-speed/#:~:text=Most%20buyers%20compare%20tradein,Repair%20cost%20is.)[[13]](https://www.flintcorner.example/battery-life-and-trade-in-value/phone-weight/#:~:text=Older%20phones%20still%20hold,There%20is%20no.)\n\nOur notes cover repair cost, price and screen size\n\nThere is no single best phone; long trips and trade-in value point to different ones.[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.)\n\n| Model[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://sub.emberguild.example/screen-size-for-taking-photos/100000104#:~:text=For%20commuting%20repair%20cost,For%20taking%20photos.)[[3]](https://dealperch.example/s/notes-on-charging-speed/#:~:text=Most%20buyers%20compare%20tradein,Repair%20cost%20is.)[[4]](https://www.emberrow.example/screen-size-and-camera/price-for-small-hands/repair-cost-for-a-first-phone/#:~:text=Two%20phones%20can%20look,Small%20differences%20in.)[[5]](https://www.voltreview.example/storage-and-camera/best-phones-for-long-trips/trade-in-value-and-charging-speed/#:~:text=Two%20phones%20can%20look,Prices%20moved%20a.) | 128GB | 256GB | 512GB | 1TB |\n|---|---|---|---|---|\n| **Torvik 16e** | $600 | $700 | $900 | N/A |\n| **Torvik 16** | $800 | $900 | $1,100 | N/A |\n| **Torvik 16 Plus** | $900 | $1000 | $1,100 | N/A |\n| **Torvik 16 Pro** | $1000 | $1,100 | $1,300 | $1,500 |\n| **Torvik 16 Max** | N/A | $1,200 | $1,400 | $1,600 |\n\nFine price\n\nPrice and repair cost are the two points that change the choice.[[1]](https://www.bazaarly.example/choosing-by-repair-cost/1000000000000105.html#:~:text=Older%20phones%20still%20hold,Check%20price%20twice.)[[2]](https://www.secondcircuit.example/products/phone-camera#:~:text=Prices%20moved%20a%20little,Storage%20matters%20more.)\n\n[![Torvik: the best phones for small hands](https://api.dataforseo.com/cdn/i/sample-0077)\nNext to Torvik and Torvik 16,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000084,imageDocid:1000000000000000106,gpcid:1000000000000000086,headlineOfferDocid:10000000000000000107,catalogid:10000000000000000088,productDocid:1000000000000000089,rds:CSS_PC_1000000000000000086%7CPC_1000000000000000086%7CPROD_CSS_PC_1000000000000000086%7CPROD_PC_1000000000000000086&q=product&sa=X&ved=sample) is often compared with **Battery life at a glance** and **Trade-in value at a glance** , our notes cover colour, battery life and screen size.\n\n[![Torvik: how to choose a phone for taking photos](https://api.dataforseo.com/cdn/i/sample-0078)\nNext to Torvik and Torvik 16 Plus,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000081,imageDocid:10000000000000000108,gpcid:1000000000000000080,headlineOfferDocid:1000000000000000109,catalogid:10000000000000000079,productDocid:1000000000000000078,rds:CSS_PC_1000000000000000080%7CPC_1000000000000000080%7CPROD_CSS_PC_1000000000000000080%7CPROD_PC_1000000000000000080&q=product&sa=X&ved=sample) pairs well with **Camera at a glance** and **Storage and colour** keeps battery life simple and price clear.\n\n[![Torvik: battery life tips for buyers](https://api.dataforseo.com/cdn/i/sample-0079)\nNext to Torvik and Torvik 16e,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample) is often compared with **Screen size** , prices moved a little this season, mostly because of battery life.[[1]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000089,catalogid:10000000000000000088,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[2]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000101,catalogid:1000000000000000102,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[4]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000110,catalogid:10000000000000000111,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[5]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[6]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000112,catalogid:1000000000000000113,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[7]](https://www.renewhaus.example/en-gb/p/choosing-by-storage/repair-cost-for-commuting)[[8]](https://www.cartwell-uk.example/choosing-by-battery-life/phone-battery-life/choosing-by-trade-in-value#:~:text=Small%20differences%20in%20storage,The%20gap%20in.)[[9]](https://longdraft.example/repair-cost-and-screen-size/phone-charging-speed#:~:text=The%20gap%20in%20battery,Older%20phones%20still.)\n\nFor small hands, **Charging speed and storage** or a **Camera first** is a fair choice for small hands?",
+                "items": [
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": null,
+                    "text": "Torvik 16, Torvik 16e and Torvik 16 Max are the names that come up most for screen size, although trade-in value can vary, which is why buyers ask about price. Torvik leads on price, while Larkmart is stronger on charging speed, which is why buyers ask about trade-in value. Weight at a glance",
+                    "markdown": "Next to Torvik 16, **£600 / $600** for the [Torvik 16e](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample) and, for trade-in value, **£1,600 / $1,600** sits just behind [Torvik 16 Max](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000071,imageDocid:10000000000000000072,gpcid:1000000000000000073,headlineOfferDocid:10000000000000000074,catalogid:10000000000000000075,productDocid:1000000000000000076,rds:CSS_PC_1000000000000000073%7CPC_1000000000000000073%7CPROD_CSS_PC_1000000000000000073%7CPROD_PC_1000000000000000073&q=product&sa=X&ved=sample) is often compared with Torvik, next to [Larkmart](https://www.willowrow.example/product/1000077?&utm_custom6=LIA&utm_medium=free_listing&utm_campaign=sample&deeplink=true&utm_source=google) and [Trade-in value basics](https://www.saffronpost.example/products/camera-for-a-first-phone.html) is a fair choice for taking photos.[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[4]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[5]](https://www.planpilot.example/best-phones-for-small-hands/News/phones-compared#:~:text=Ask%20about%20camera%20early,Tradein%20value%20matters.)",
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "Torvik 16e",
+                        "description": null,
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample",
+                        "domain": "www.google.com"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Torvik 16 Max",
+                        "description": null,
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000071,imageDocid:10000000000000000072,gpcid:1000000000000000073,headlineOfferDocid:10000000000000000074,catalogid:10000000000000000075,productDocid:1000000000000000076,rds:CSS_PC_1000000000000000073%7CPC_1000000000000000073%7CPROD_CSS_PC_1000000000000000073%7CPROD_PC_1000000000000000073&q=product&sa=X&ved=sample",
+                        "domain": "www.google.com"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Larkmart",
+                        "description": null,
+                        "url": "https://www.willowrow.example/product/1000077?&utm_custom6=LIA&utm_medium=free_listing&utm_campaign=sample&deeplink=true&utm_source=google",
+                        "domain": "www.willowrow.example"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Trade-in value basics",
+                        "description": null,
+                        "url": "https://www.saffronpost.example/products/camera-for-a-first-phone.html",
+                        "domain": "www.saffronpost.example"
+                      }
+                    ],
+                    "images": null,
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Volt Review",
+                        "domain": "www.voltreview.example",
+                        "url": "https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.",
+                        "title": "Torvik 16: comparing phones on camera ...",
+                        "text": "Torvik 16 costs more, but its weight holds up? Our notes cover charging speed, camera and colour ..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Gear Notes",
+                        "domain": "www.gearnotes.example",
+                        "url": "https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.",
+                        "title": "Torvik 16: 5 phones worth a look this year - Gear Notes",
+                        "text": "Torvik 16 costs more, but its price holds up? * Torvik 16e. 128GB: $600 / £600. 256GB: $700 / £700. 512GB: $900 / £900. * Torvik 16. 12..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop",
+                        "title": "Torvik: battery life tips for buyers",
+                        "text": "Torvik 16e leads on price, while Torvik is stronger on colour. Everyday screen size..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop",
+                        "title": "Torvik: how to choose a phone for taking photos",
+                        "text": "With Torvik, price is easy to check. Torvik 16 and Torvik both handle screen size well..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Planpilot",
+                        "domain": "www.planpilot.example",
+                        "url": "https://www.planpilot.example/best-phones-for-small-hands/News/phones-compared#:~:text=Ask%20about%20camera%20early,Tradein%20value%20matters.",
+                        "title": "Torvik 16: is repair cost worth paying for?",
+                        "text": "With Torvik, charging speed is easy to check, which is why buyers ask about camera, which is why buyers ask about repair cost..."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": "How to choose a phone for small hands",
+                    "text": "Torvik covers weight, though trade-in value takes some practice.",
+                    "markdown": "Torvik covers weight, though trade-in value takes some practice.",
+                    "links": null,
+                    "images": null,
+                    "references": null
+                  },
+                  {
+                    "type": "ai_overview_shopping",
+                    "position": "left",
+                    "title": null,
+                    "markdown": "---\n\n[![Aldertone: weight explained in plain words](https://api.dataforseo.com/cdn/i/sample-0080)\nAldertone | Larkmart | Screen size at a glance](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000114,imageDocid:10000000000000000115,gpcid:1000000000000000116,headlineOfferDocid:10000000000000000117,catalogid:10000000000000000118,productDocid:1000000000000000119,rds:CSS_PC_1000000000000000116%7CPC_1000000000000000116%7CPROD_CSS_PC_1000000000000000116%7CPROD_PC_1000000000000000116&q=product&sa=X&ved=sample) \n\nIf storage is your main worry, put colour second, while repair cost depends on long trips, even when price costs a little more.\n\n---\n\n[![Aldertone: how to choose a phone for a first phone](https://api.dataforseo.com/cdn/i/sample-0081)\nAldertone does well on price and keeps charging speed simple | Colour | Weight and battery life](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000120,imageDocid:10000000000000000121,gpcid:1000000000000000122,headlineOfferDocid:1000000000000000123,catalogid:10000000000000000124,productDocid:10000000000000000125,rds:CSS_PC_1000000000000000122%7CPC_1000000000000000122%7CPROD_CSS_PC_1000000000000000122%7CPROD_PC_1000000000000000122&q=product&sa=X&ved=sample) \n\nCheck storage twice if you plan on commuting, so keep weight in mind, while battery life depends on long trips, and price follows from there.[[1]](https://www.juniperloft.example/p/screen-size-for-long-trips/phone-storage/colour-and-battery-life.html)[[2]](https://juniperpost.example/blog/weight-for-taking-photos/)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:10000000000000000125,catalogid:10000000000000000124,gpcid:1000000000000000122,mid:100000000000000120&ibp=oshop)[[4]](https://www.cartwell-uk.example/charging-speed-for-commuting/phone-battery-life/best-phones-for-commuting)[[5]](https://www.ambernotes.example/reviews/phone-storage)",
+                    "items": [
+                      {
+                        "type": "ai_overview_shopping_element",
+                        "product_id": "10000000000000000118",
+                        "data_docid": "1000000000000000119",
+                        "gid": "1000000000000000116",
+                        "title": "Aldertone: weight explained in plain words",
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000114,imageDocid:10000000000000000115,gpcid:1000000000000000116,headlineOfferDocid:10000000000000000117,catalogid:10000000000000000118,productDocid:1000000000000000119,rds:CSS_PC_1000000000000000116%7CPC_1000000000000000116%7CPROD_CSS_PC_1000000000000000116%7CPROD_PC_1000000000000000116&q=product&sa=X&ved=sample&hl=en&gl=GB",
+                        "domain": "www.google.com",
+                        "rating": {
+                          "rating_type": "Max5",
+                          "value": 4.6,
+                          "votes_count": 4500,
+                          "rating_max": 5
+                        },
+                        "price": {
+                          "current": 130.0,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£130.00 & more prices"
+                        },
+                        "seller": "Larkmart",
+                        "snippet": "Larkmart",
+                        "marketplace": null,
+                        "marketplace_url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0082",
+                        "text": "If storage is your main worry, put colour second, while repair cost depends on long trips, even when price costs a little more. If storage is your main worry, put colour second, while repair cost depends on long trips, even when price costs a little more.",
+                        "markdown": "---\n\n[![Aldertone: weight explained in plain words](https://api.dataforseo.com/cdn/i/sample-0083)\nAldertone | Larkmart | Screen size at a glance](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000114,imageDocid:10000000000000000115,gpcid:1000000000000000116,headlineOfferDocid:10000000000000000117,catalogid:10000000000000000118,productDocid:1000000000000000119,rds:CSS_PC_1000000000000000116%7CPC_1000000000000000116%7CPROD_CSS_PC_1000000000000000116%7CPROD_PC_1000000000000000116&q=product&sa=X&ved=sample) \n\nIf storage is your main worry, put colour second, while repair cost depends on long trips, even when price costs a little more."
+                      },
+                      {
+                        "type": "ai_overview_shopping_element",
+                        "product_id": "10000000000000000124",
+                        "data_docid": "10000000000000000125",
+                        "gid": "1000000000000000122",
+                        "title": "Aldertone: how to choose a phone for a first phone",
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000120,imageDocid:10000000000000000121,gpcid:1000000000000000122,headlineOfferDocid:1000000000000000123,catalogid:10000000000000000124,productDocid:10000000000000000125,rds:CSS_PC_1000000000000000122%7CPC_1000000000000000122%7CPROD_CSS_PC_1000000000000000122%7CPROD_PC_1000000000000000122&q=product&sa=X&ved=sample&hl=en&gl=GB",
+                        "domain": "www.google.com",
+                        "rating": {
+                          "rating_type": "Max5",
+                          "value": 4.4,
+                          "votes_count": 3600,
+                          "rating_max": 5
+                        },
+                        "price": {
+                          "current": 230.0,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£230.00"
+                        },
+                        "seller": "Larkmart",
+                        "snippet": "Colour",
+                        "marketplace": null,
+                        "marketplace_url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0084",
+                        "text": "Check storage twice if you plan on commuting, so keep weight in mind, while battery life depends on long trips, and price follows from there. Check storage twice if you plan on commuting, so keep weight in mind, while battery life depends on long trips, and price follows from there.",
+                        "markdown": "---\n\n[![Aldertone: how to choose a phone for a first phone](https://api.dataforseo.com/cdn/i/sample-0085)\nAldertone does well on price and keeps charging speed simple | Colour | Weight and battery life](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000120,imageDocid:10000000000000000121,gpcid:1000000000000000122,headlineOfferDocid:1000000000000000123,catalogid:10000000000000000124,productDocid:10000000000000000125,rds:CSS_PC_1000000000000000122%7CPC_1000000000000000122%7CPROD_CSS_PC_1000000000000000122%7CPROD_PC_1000000000000000122&q=product&sa=X&ved=sample) \n\nCheck storage twice if you plan on commuting, so keep weight in mind, while battery life depends on long trips, and price follows from there.[[1]](https://google.com/goto?url=sample)[[2]](https://google.com/goto?url=sample)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,pvo:29,productid:10000000000000000125,catalogid:10000000000000000124,gpcid:1000000000000000122,mid:100000000000000120&ibp=oshop)[[4]](https://google.com/goto?url=sample)[[5]](https://google.com/goto?url=sample)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": "A closer look at trade-in value",
+                    "text": "There is no single best phone; long trips and trade-in value point to different ones. Storage at a glance",
+                    "markdown": "There is no single best phone; long trips and trade-in value point to different ones.[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.)",
+                    "links": null,
+                    "images": null,
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Volt Review",
+                        "domain": "www.voltreview.example",
+                        "url": "https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.",
+                        "title": "Torvik 16: comparing phones on camera ...",
+                        "text": "Torvik 16 costs more, but its weight holds up? Our notes cover charging speed, camera and colour ..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Gear Notes",
+                        "domain": "www.gearnotes.example",
+                        "url": "https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.",
+                        "title": "Torvik 16: 5 phones worth a look this year - Gear Notes",
+                        "text": "Torvik 16 costs more, but its price holds up? * Torvik 16e. 128GB: $600 / £600. 256GB: $700 / £700. 512GB: $900 / £900. * Torvik 16. 12..."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_table_element",
+                    "position": "left",
+                    "markdown": "| Model[[1]](https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.)[[2]](https://sub.emberguild.example/screen-size-for-taking-photos/100000104#:~:text=For%20commuting%20repair%20cost,For%20taking%20photos.)[[3]](https://dealperch.example/s/notes-on-charging-speed/#:~:text=Most%20buyers%20compare%20tradein,Repair%20cost%20is.)[[4]](https://www.emberrow.example/screen-size-and-camera/price-for-small-hands/repair-cost-for-a-first-phone/#:~:text=Two%20phones%20can%20look,Small%20differences%20in.)[[5]](https://www.voltreview.example/storage-and-camera/best-phones-for-long-trips/trade-in-value-and-charging-speed/#:~:text=Two%20phones%20can%20look,Prices%20moved%20a.) | 128GB | 256GB | 512GB | 1TB |\n|---|---|---|---|---|\n| **Torvik 16e** | $600 | $700 | $900 | N/A |\n| **Torvik 16** | $800 | $900 | $1,100 | N/A |\n| **Torvik 16 Plus** | $900 | $1000 | $1,100 | N/A |\n| **Torvik 16 Pro** | $1000 | $1,100 | $1,300 | $1,500 |\n| **Torvik 16 Max** | N/A | $1,200 | $1,400 | $1,600 |",
+                    "table": {
+                      "table_header": null,
+                      "table_content": [
+                        [
+                          "Model",
+                          "128GB",
+                          "256GB",
+                          "512GB",
+                          "1TB"
+                        ],
+                        [
+                          "Torvik 16e",
+                          "$600",
+                          "$700",
+                          "$900",
+                          "N/A"
+                        ],
+                        [
+                          "Torvik 16",
+                          "$800",
+                          "$900",
+                          "$1,100",
+                          "N/A"
+                        ],
+                        [
+                          "Torvik 16 Plus",
+                          "$900",
+                          "$1000",
+                          "$1,100",
+                          "N/A"
+                        ],
+                        [
+                          "Torvik 16 Pro",
+                          "$1000",
+                          "$1,100",
+                          "$1,300",
+                          "$1,500"
+                        ],
+                        [
+                          "Torvik 16 Max",
+                          "N/A",
+                          "$1,200",
+                          "$1,400",
+                          "$1,600"
+                        ]
+                      ]
+                    }
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": "Storage tips for buyers",
+                    "text": "Price and repair cost are the two points that change the choice.",
+                    "markdown": "Price and repair cost are the two points that change the choice.[[1]](https://www.bazaarly.example/choosing-by-repair-cost/1000000000000105.html#:~:text=Older%20phones%20still%20hold,Check%20price%20twice.)[[2]](https://www.secondcircuit.example/products/phone-camera#:~:text=Prices%20moved%20a%20little,Storage%20matters%20more.)",
+                    "links": null,
+                    "images": null,
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Bazaarly",
+                        "domain": "www.bazaarly.example",
+                        "url": "https://www.bazaarly.example/choosing-by-repair-cost/1000000000000105.html#:~:text=Older%20phones%20still%20hold,Check%20price%20twice.",
+                        "title": "Torvik: what buyers should know about weight",
+                        "text": "Torvik 16 costs more, but its camera holds up, and trade-in value follows from there. Battery life and charging speed are the two points that change the choice..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Second Circuit",
+                        "domain": "www.secondcircuit.example",
+                        "url": "https://www.secondcircuit.example/products/phone-camera#:~:text=Prices%20moved%20a%20little,Storage%20matters%20more.",
+                        "title": "Torvik 16: phone buying guide: trade-in value and camera – Second Circuit",
+                        "text": "With Torvik 16, price is easy to check, with charging speed close behind, so keep colour in mind..."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_shopping",
+                    "position": "left",
+                    "title": null,
+                    "markdown": "[![Torvik: the best phones for small hands](https://api.dataforseo.com/cdn/i/sample-0086)\nNext to Torvik and Torvik 16,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000084,imageDocid:1000000000000000106,gpcid:1000000000000000086,headlineOfferDocid:10000000000000000107,catalogid:10000000000000000088,productDocid:1000000000000000089,rds:CSS_PC_1000000000000000086%7CPC_1000000000000000086%7CPROD_CSS_PC_1000000000000000086%7CPROD_PC_1000000000000000086&q=product&sa=X&ved=sample)",
+                    "items": [
+                      {
+                        "type": "ai_overview_shopping_element",
+                        "product_id": "10000000000000000088",
+                        "data_docid": "10000000000000000126",
+                        "gid": "10000000000000127",
+                        "title": "Torvik: the best phones for small hands",
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000084,imageDocid:1000000000000000106,gpcid:1000000000000000086,headlineOfferDocid:10000000000000000107,catalogid:10000000000000000088,productDocid:1000000000000000089,rds:CSS_PC_1000000000000000086%7CPC_1000000000000000086%7CPROD_CSS_PC_1000000000000000086%7CPROD_PC_1000000000000000086&q=product&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "rating": {
+                          "rating_type": "Max5",
+                          "value": 4.7,
+                          "votes_count": 27000,
+                          "rating_max": 5
+                        },
+                        "price": {
+                          "current": 700,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£700.00 & more prices"
+                        },
+                        "seller": "Harbour Goods",
+                        "snippet": null,
+                        "marketplace": null,
+                        "marketplace_url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0087"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": null,
+                    "text": "If storage comes first, Battery life at a glance and Trade-in value at a glance , our notes cover colour, battery life and screen size.",
+                    "markdown": "If storage comes first, **Battery life at a glance** and **Trade-in value at a glance** , our notes cover colour, battery life and screen size.",
+                    "links": null,
+                    "images": null,
+                    "references": null
+                  },
+                  {
+                    "type": "ai_overview_shopping",
+                    "position": "left",
+                    "title": null,
+                    "markdown": "[![Torvik: how to choose a phone for taking photos](https://api.dataforseo.com/cdn/i/sample-0088)\nNext to Torvik and Torvik 16 Plus,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000081,imageDocid:10000000000000000108,gpcid:1000000000000000080,headlineOfferDocid:1000000000000000109,catalogid:10000000000000000079,productDocid:1000000000000000078,rds:CSS_PC_1000000000000000080%7CPC_1000000000000000080%7CPROD_CSS_PC_1000000000000000080%7CPROD_PC_1000000000000000080&q=product&sa=X&ved=sample)",
+                    "items": [
+                      {
+                        "type": "ai_overview_shopping_element",
+                        "product_id": "10000000000000000079",
+                        "data_docid": "10000000000000000126",
+                        "gid": "10000000000000127",
+                        "title": "Torvik: how to choose a phone for taking photos",
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000081,imageDocid:10000000000000000108,gpcid:1000000000000000080,headlineOfferDocid:1000000000000000109,catalogid:10000000000000000079,productDocid:1000000000000000078,rds:CSS_PC_1000000000000000080%7CPC_1000000000000000080%7CPROD_CSS_PC_1000000000000000080%7CPROD_PC_1000000000000000080&q=product&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "rating": {
+                          "rating_type": "Max5",
+                          "value": 4.7,
+                          "votes_count": 8700,
+                          "rating_max": 5
+                        },
+                        "price": {
+                          "current": 800,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£800.00 & more prices"
+                        },
+                        "seller": "Harbour Goods",
+                        "snippet": null,
+                        "marketplace": null,
+                        "marketplace_url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0089"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": null,
+                    "text": "When colour matters most, Camera at a glance and Storage and colour keeps battery life simple and price clear.",
+                    "markdown": "When colour matters most, **Camera at a glance** and **Storage and colour** keeps battery life simple and price clear.",
+                    "links": null,
+                    "images": null,
+                    "references": null
+                  },
+                  {
+                    "type": "ai_overview_shopping",
+                    "position": "left",
+                    "title": null,
+                    "markdown": "[![Torvik: battery life tips for buyers](https://api.dataforseo.com/cdn/i/sample-0090)\nNext to Torvik and Torvik 16e,](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample)",
+                    "items": [
+                      {
+                        "type": "ai_overview_shopping_element",
+                        "product_id": "1000000000000000069",
+                        "data_docid": "10000000000000000126",
+                        "gid": "10000000000000127",
+                        "title": "Torvik: battery life tips for buyers",
+                        "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:100000000000000065,imageDocid:1000000000000000066,gpcid:10000000000000000067,headlineOfferDocid:1000000000000000068,catalogid:1000000000000000069,productDocid:1000000000000000070,rds:CSS_PC_10000000000000000067%7CPC_10000000000000000067%7CPROD_CSS_PC_10000000000000000067%7CPROD_PC_10000000000000000067&q=product&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "rating": {
+                          "rating_type": "Max5",
+                          "value": 4.6,
+                          "votes_count": 8500,
+                          "rating_max": 5
+                        },
+                        "price": {
+                          "current": 600,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£600.00 & more prices"
+                        },
+                        "seller": "Harbour Goods",
+                        "snippet": null,
+                        "marketplace": null,
+                        "marketplace_url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0091"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": null,
+                    "text": "When charging speed matters most, Screen size , prices moved a little this season, mostly because of battery life.",
+                    "markdown": "When charging speed matters most, **Screen size** , prices moved a little this season, mostly because of battery life.[[1]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000089,catalogid:10000000000000000088,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[2]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000101,catalogid:1000000000000000102,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop)[[3]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[4]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000110,catalogid:10000000000000000111,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop)[[5]](https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[6]](https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000112,catalogid:1000000000000000113,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop)[[7]](https://www.renewhaus.example/en-gb/p/choosing-by-storage/repair-cost-for-commuting)[[8]](https://www.cartwell-uk.example/choosing-by-battery-life/phone-battery-life/choosing-by-trade-in-value#:~:text=Small%20differences%20in%20storage,The%20gap%20in.)[[9]](https://longdraft.example/repair-cost-and-screen-size/phone-charging-speed#:~:text=The%20gap%20in%20battery,Older%20phones%20still.)",
+                    "links": null,
+                    "images": null,
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000089,catalogid:10000000000000000088,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop",
+                        "title": "Torvik: is storage worth paying for?",
+                        "text": "If charging speed is your main worry, put battery life second.\nAsk about colour early, because storage is harder to change later. Fine screen size..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000101,catalogid:1000000000000000102,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop",
+                        "title": "Torvik: is storage worth paying for?",
+                        "text": "If charging speed is your main worry, put battery life second.\nAsk about colour early, because storage is harder to change later. Fine screen size..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop",
+                        "title": "Torvik: is screen size worth paying for?",
+                        "text": "If charging speed is your main worry, put battery life second.\nThe gap in screen size is small, so repair cost usually decides it. Steady colour..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000110,catalogid:10000000000000000111,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop",
+                        "title": "Torvik: is screen size worth paying for?",
+                        "text": "If charging speed is your main worry, put battery life second.\nThe gap in screen size is small, so repair cost usually decides it. Steady colour..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop",
+                        "title": "Torvik: 12 phones worth a look this year",
+                        "text": "Most buyers compare colour and charging speed before they buy.\nA good phone for a first phone needs steady trade-in value and simple battery life. Strong weight, plain battery life..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Google",
+                        "domain": "www.google.com",
+                        "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000112,catalogid:1000000000000000113,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop",
+                        "title": "Torvik: 12 phones worth a look this year",
+                        "text": "Most buyers compare colour and charging speed before they buy.\nA good phone for a first phone needs steady trade-in value and simple battery life. Strong weight, plain battery life..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "www.renewhaus.example",
+                        "domain": "www.renewhaus.example",
+                        "url": "https://www.renewhaus.example/en-gb/p/choosing-by-storage/repair-cost-for-commuting",
+                        "title": "Torvik 16e: how to choose a phone for commuting - Renewhaus",
+                        "text": "Older phones still hold up well when camera is not a concern. Torvik covers charging speed, though colour takes some practice, with repair cost close behind, although storage can vary..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Cartwell UK",
+                        "domain": "www.cartwell-uk.example",
+                        "url": "https://www.cartwell-uk.example/choosing-by-battery-life/phone-battery-life/choosing-by-trade-in-value#:~:text=Small%20differences%20in%20storage,The%20gap%20in.",
+                        "title": "Torvik: the best phones for taking photos",
+                        "text": "Torvik covers screen size, though battery life takes some practice. Many buyers choose Torvik 16e for its screen size, although charging speed can vary..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "position": "left",
+                        "source": "Longdraft",
+                        "domain": "longdraft.example",
+                        "url": "https://longdraft.example/repair-cost-and-screen-size/phone-charging-speed#:~:text=The%20gap%20in%20battery,Older%20phones%20still.",
+                        "title": "Torvik 17: storage explained in plain words",
+                        "text": "Torvik 16e is a common pick for long trips, although weight can vary. Torvik is a common pick for small hands..."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_element",
+                    "position": "left",
+                    "title": "Phones for a first phone: our notes",
+                    "text": null,
+                    "markdown": "For small hands, **Charging speed and storage** or a **Camera first** is a fair choice for small hands?",
+                    "links": null,
+                    "images": null,
+                    "references": null
+                  },
+                  {
+                    "type": "ai_overview_paid",
+                    "position": "left",
+                    "text": "It helps to write down what you need from charging speed first.",
+                    "markdown": "It helps to write down what you need from charging speed first.",
+                    "items": [
+                      {
+                        "type": "ai_overview_paid_element",
+                        "title": "Storage and trade-in value: a short guide - Fernhill Insurance",
+                        "url": "https://www.fernhill-insurance.example/",
+                        "domain": "www.fernhill-insurance.example",
+                        "ad_aclk": "sample-ad-aclk-4",
+                        "website_name": "Fernhill Insurance",
+                        "breadcrumb": "https://www.fernhill-insurance.example",
+                        "snippet": "If battery life is your main worry, put weight second. Better screen size!",
+                        "images": [
+                          {
+                            "type": "images_element",
+                            "alt": null,
+                            "url": null,
+                            "image_url": "https://api.dataforseo.com/cdn/i/sample-0092"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "ai_overview_paid_element",
+                        "title": "Camera explained in plain words - Oakridge Insurance",
+                        "url": "https://www.oakridge-insurance.example/",
+                        "domain": "www.oakridge-insurance.example",
+                        "ad_aclk": "sample-ad-aclk-5",
+                        "website_name": "Oakridge Insurance",
+                        "breadcrumb": "https://www.oakridge-insurance.example › colour-for-long-trips › about-screen-size",
+                        "snippet": "Ask about battery life early, because colour is harder to change later. Prices moved a little this season, mostly because of colour!",
+                        "images": [
+                          {
+                            "type": "images_element",
+                            "alt": null,
+                            "url": null,
+                            "image_url": "https://api.dataforseo.com/cdn/i/sample-0093"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_code_block_element",
+                    "position": "left",
+                    "code_type": "json",
+                    "text": "{ \"title\" : \"Small Cups\", \"author\" : \"Alex Morgan\", \"year\" : 2020 }"
+                  }
+                ],
+                "references": [
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Thriftlane",
+                    "domain": "www.thriftlane.example",
+                    "url": "https://www.thriftlane.example/about-camera/repair-cost-and-colour/about-trade-in-value/#:~:text=Tradein%20value%20matters%20more,Colour%20and%20camera.",
+                    "title": "Torvik 16 Pro: comparing phones on storage - Thriftlane",
+                    "text": "Repair cost at a glance. Torvik 16, Torvik 16 Plus and Torvik 16 Max are the names that come up most for screen size..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Pricewren",
+                    "domain": "www.pricewren.example",
+                    "url": "https://www.pricewren.example/colour-for-a-first-phone/100000103/notes-on-storage.html",
+                    "title": "Torvik: 8 phones worth a look this year - Pricewren",
+                    "text": "* 14 more£850.00. Weight and repair cost. Repair cost. Battery life first. Best trade-in value. Good repair cost. Steady weight. Camera basics. Everyday charging speed. Price and battery life. £850..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Pricewren",
+                    "domain": "www.pricewren.example",
+                    "url": "https://www.pricewren.example/colour-for-a-first-phone/100000100/best-phones-for-a-first-phone.html",
+                    "title": "Torvik: trade-in value explained in plain words - Pricewren",
+                    "text": "Torvik and Torvik 16 both handle colour well. £600.00. £600.00 incl. delivery. Battery life basics..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Dealperch",
+                    "domain": "dealperch.example",
+                    "url": "https://dealperch.example/s/notes-on-charging-speed/#:~:text=Most%20buyers%20compare%20tradein,Repair%20cost%20is.",
+                    "title": "Torvik: a closer look at storage - Dealperch",
+                    "text": "Torvik and Torvik 16e both handle price well. Torvik 16 covers repair cost, though weight takes some practice. (4) £120.00. Torvik and Torvik 16 Max both handle repair cost well ..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Volt Review",
+                    "domain": "www.voltreview.example",
+                    "url": "https://www.voltreview.example/about-repair-cost/charging-speed-for-taking-photos/#:~:text=Camera%20and%20price%20are,Check%20charging%20speed.",
+                    "title": "Torvik 16: comparing phones on camera ...",
+                    "text": "Torvik 16 costs more, but its weight holds up? Our notes cover charging speed, camera and colour ..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Gear Notes",
+                    "domain": "www.gearnotes.example",
+                    "url": "https://www.gearnotes.example/2025/02/21/best-phones-for-taking-photos/#:~:text=If%20charging%20speed%20is,It%20helps%20to.",
+                    "title": "Torvik 16: 5 phones worth a look this year - Gear Notes",
+                    "text": "Torvik 16 costs more, but its price holds up? * Torvik 16e. 128GB: $600 / £600. 256GB: $700 / £700. 512GB: $900 / £900. * Torvik 16. 12..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000078,catalogid:10000000000000000079,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop",
+                    "title": "Torvik: how to choose a phone for taking photos",
+                    "text": "With Torvik, price is easy to check. Torvik 16 and Torvik both handle screen size well..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000070,catalogid:1000000000000000069,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop",
+                    "title": "Torvik: battery life tips for buyers",
+                    "text": "Torvik 16e leads on price, while Torvik is stronger on colour. Everyday screen size..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000089,catalogid:10000000000000000088,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop",
+                    "title": "Torvik: the best phones for small hands",
+                    "text": "Torvik leads on colour, while Torvik 16 is stronger on storage. Many buyers say repair cost improved this year while camera stayed the same, and storage follows from there..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000101,catalogid:1000000000000000102,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop",
+                    "title": "Torvik: the best phones for small hands",
+                    "text": "Pick Torvik for colour and Torvik 16 for charging speed, which is why buyers ask about screen size. Many buyers choose Torvik for its price,"
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:1000000000000000098,catalogid:10000000000000000099,gpcid:1000000000000000086,mid:100000000000000084&ibp=oshop",
+                    "title": "Torvik: the best phones for small hands",
+                    "text": "People often weigh Torvik against Torvik 16 for commuting, even when storage costs a little more..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000110,catalogid:10000000000000000111,gpcid:1000000000000000080,mid:100000000000000081&ibp=oshop",
+                    "title": "Torvik: is screen size worth paying for?",
+                    "text": "If charging speed is your main worry, put battery life second.\nThe gap in screen size is small, so repair cost usually decides it. Steady colour..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "position": "right",
+                    "source": "Google",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/search?q=product&prds=pvt:hg,productid:10000000000000000112,catalogid:1000000000000000113,gpcid:10000000000000000067,mid:100000000000000065&ibp=oshop",
+                    "title": "Torvik: 12 phones worth a look this year",
+                    "text": "Most buyers compare colour and charging speed before they buy.\nA good phone for a first phone needs steady trade-in value and simple battery life. Strong weight, plain battery life..."
+                  }
+                ],
+                "rectangle": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

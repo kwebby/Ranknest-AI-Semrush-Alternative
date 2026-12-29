@@ -1,0 +1,524 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /ai_optimization/llm_mentions/top_mentioned_brands/live answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20251208",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "1.9150 sec.",
+    "cost": 0.101,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000007",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "1.8471 sec.",
+        "cost": 0.101,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "llm_mentions",
+          "top_mentioned_brands",
+          "live"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "top_mentioned_brands",
+          "language_code": "en",
+          "location_code": 2840,
+          "platform": "chat_gpt",
+          "target": [
+            {
+              "keyword": "velmora",
+              "search_scope": [
+                "any"
+              ]
+            },
+            {
+              "keyword": "car",
+              "search_scope": [
+                "any"
+              ],
+              "match_type": "partial_match"
+            }
+          ],
+          "initial_dataset_filters": [
+            [
+              "ai_search_volume",
+              ">",
+              10
+            ]
+          ],
+          "limit": 5,
+          "internal_list_limit": 2
+        },
+        "result": [
+          {
+            "total_count": 5,
+            "offset": 0,
+            "items_count": 5,
+            "aggregated_metrics": {
+              "location": [
+                {
+                  "key": "2840",
+                  "mentions": 2100,
+                  "ai_search_volume": 95000
+                }
+              ],
+              "language": [
+                {
+                  "key": "en",
+                  "mentions": 2100,
+                  "ai_search_volume": 95000
+                }
+              ],
+              "platform": [
+                {
+                  "key": "chat_gpt",
+                  "mentions": 2100,
+                  "ai_search_volume": 95000
+                }
+              ],
+              "sources_domain": [
+                {
+                  "key": "www.reddit.com",
+                  "mentions": 540,
+                  "ai_search_volume": 20000
+                },
+                {
+                  "key": "en.wikipedia.org",
+                  "mentions": 300,
+                  "ai_search_volume": 11000
+                }
+              ],
+              "search_results_domain": [
+                {
+                  "key": "www.dunemill.example",
+                  "mentions": 260,
+                  "ai_search_volume": 11000
+                },
+                {
+                  "key": "www.rowanbench.example",
+                  "mentions": 260,
+                  "ai_search_volume": 15000
+                }
+              ],
+              "brand_entities_title": [
+                {
+                  "key": "Velmora",
+                  "mentions": 240,
+                  "ai_search_volume": 13000
+                },
+                {
+                  "key": "Aurelia",
+                  "mentions": 46,
+                  "ai_search_volume": 1700
+                }
+              ],
+              "brand_entities_category": [
+                {
+                  "key": "car",
+                  "mentions": 920,
+                  "ai_search_volume": 44000
+                },
+                {
+                  "key": "brand",
+                  "mentions": 630,
+                  "ai_search_volume": 32000
+                }
+              ],
+              "total": {
+                "mentions": 10000,
+                "ai_search_volume": 100000
+              }
+            },
+            "items": [
+              {
+                "brand": "Velmora",
+                "location": [
+                  {
+                    "key": "2840",
+                    "mentions": 540,
+                    "ai_search_volume": 20000
+                  }
+                ],
+                "language": [
+                  {
+                    "key": "en",
+                    "mentions": 540,
+                    "ai_search_volume": 20000
+                  }
+                ],
+                "platform": [
+                  {
+                    "key": "chat_gpt",
+                    "mentions": 540,
+                    "ai_search_volume": 20000
+                  }
+                ],
+                "sources_domain": [
+                  {
+                    "key": "www.reddit.com",
+                    "mentions": 540,
+                    "ai_search_volume": 20000
+                  },
+                  {
+                    "key": "www.nettlepress.example",
+                    "mentions": 65,
+                    "ai_search_volume": 2400
+                  }
+                ],
+                "search_results_domain": [
+                  {
+                    "key": "www.rowanbench.example",
+                    "mentions": 79,
+                    "ai_search_volume": 3200
+                  },
+                  {
+                    "key": "www.nettlepress.example",
+                    "mentions": 60,
+                    "ai_search_volume": 2400
+                  }
+                ],
+                "brand_entities_title": [
+                  {
+                    "key": "Velmora",
+                    "mentions": 17,
+                    "ai_search_volume": 440
+                  },
+                  {
+                    "key": "Aurelia",
+                    "mentions": 7,
+                    "ai_search_volume": 150
+                  }
+                ],
+                "brand_entities_category": [
+                  {
+                    "key": "car",
+                    "mentions": 190,
+                    "ai_search_volume": 8000
+                  },
+                  {
+                    "key": "brand",
+                    "mentions": 140,
+                    "ai_search_volume": 5500
+                  }
+                ],
+                "total": {
+                  "mentions": 600,
+                  "ai_search_volume": 6000
+                }
+              },
+              {
+                "brand": "Haneul",
+                "location": [
+                  {
+                    "key": "2840",
+                    "mentions": 310,
+                    "ai_search_volume": 11000
+                  }
+                ],
+                "language": [
+                  {
+                    "key": "en",
+                    "mentions": 310,
+                    "ai_search_volume": 11000
+                  }
+                ],
+                "platform": [
+                  {
+                    "key": "chat_gpt",
+                    "mentions": 310,
+                    "ai_search_volume": 11000
+                  }
+                ],
+                "sources_domain": [
+                  {
+                    "key": "en.wikipedia.org",
+                    "mentions": 310,
+                    "ai_search_volume": 11000
+                  },
+                  {
+                    "key": "www.reddit.com",
+                    "mentions": 37,
+                    "ai_search_volume": 1400
+                  }
+                ],
+                "search_results_domain": [
+                  {
+                    "key": "www.dunemill.example",
+                    "mentions": 43,
+                    "ai_search_volume": 1700
+                  },
+                  {
+                    "key": "www.lindenfield.example",
+                    "mentions": 28,
+                    "ai_search_volume": 960
+                  }
+                ],
+                "brand_entities_title": [
+                  {
+                    "key": "Velmora",
+                    "mentions": 48,
+                    "ai_search_volume": 1800
+                  },
+                  {
+                    "key": "Aurelia",
+                    "mentions": 18,
+                    "ai_search_volume": 840
+                  }
+                ],
+                "brand_entities_category": [
+                  {
+                    "key": "brand",
+                    "mentions": 130,
+                    "ai_search_volume": 4600
+                  },
+                  {
+                    "key": "car",
+                    "mentions": 130,
+                    "ai_search_volume": 4700
+                  }
+                ],
+                "total": {
+                  "mentions": 600,
+                  "ai_search_volume": 6000
+                }
+              },
+              {
+                "brand": "Tanaro",
+                "location": [
+                  {
+                    "key": "2840",
+                    "mentions": 180,
+                    "ai_search_volume": 9800
+                  }
+                ],
+                "language": [
+                  {
+                    "key": "en",
+                    "mentions": 180,
+                    "ai_search_volume": 9800
+                  }
+                ],
+                "platform": [
+                  {
+                    "key": "chat_gpt",
+                    "mentions": 180,
+                    "ai_search_volume": 9800
+                  }
+                ],
+                "sources_domain": [
+                  {
+                    "key": "www.dunemill.example",
+                    "mentions": 180,
+                    "ai_search_volume": 9800
+                  },
+                  {
+                    "key": "sub.velmora.example",
+                    "mentions": 38,
+                    "ai_search_volume": 1200
+                  }
+                ],
+                "search_results_domain": [
+                  {
+                    "key": "www.dunemill.example",
+                    "mentions": 100,
+                    "ai_search_volume": 5000
+                  },
+                  {
+                    "key": "sub.velmora.example",
+                    "mentions": 25,
+                    "ai_search_volume": 1200
+                  }
+                ],
+                "brand_entities_title": [
+                  {
+                    "key": "Velmora",
+                    "mentions": 26,
+                    "ai_search_volume": 840
+                  },
+                  {
+                    "key": "Velmora 3",
+                    "mentions": 5,
+                    "ai_search_volume": 960
+                  }
+                ],
+                "brand_entities_category": [
+                  {
+                    "key": "car",
+                    "mentions": 99,
+                    "ai_search_volume": 7300
+                  },
+                  {
+                    "key": "brand",
+                    "mentions": 59,
+                    "ai_search_volume": 1700
+                  }
+                ],
+                "total": {
+                  "mentions": 600,
+                  "ai_search_volume": 6000
+                }
+              },
+              {
+                "brand": "Voltane",
+                "location": [
+                  {
+                    "key": "2840",
+                    "mentions": 210,
+                    "ai_search_volume": 8800
+                  }
+                ],
+                "language": [
+                  {
+                    "key": "en",
+                    "mentions": 210,
+                    "ai_search_volume": 8800
+                  }
+                ],
+                "platform": [
+                  {
+                    "key": "chat_gpt",
+                    "mentions": 210,
+                    "ai_search_volume": 8800
+                  }
+                ],
+                "sources_domain": [
+                  {
+                    "key": "www.nettlepress.example",
+                    "mentions": 210,
+                    "ai_search_volume": 8800
+                  },
+                  {
+                    "key": "www.reddit.com",
+                    "mentions": 69,
+                    "ai_search_volume": 2600
+                  }
+                ],
+                "search_results_domain": [
+                  {
+                    "key": "www.nettlepress.example",
+                    "mentions": 110,
+                    "ai_search_volume": 4400
+                  },
+                  {
+                    "key": "www.rowanbench.example",
+                    "mentions": 84,
+                    "ai_search_volume": 3800
+                  }
+                ],
+                "brand_entities_title": [
+                  {
+                    "key": "Velmora",
+                    "mentions": 13,
+                    "ai_search_volume": 420
+                  },
+                  {
+                    "key": "Velmora X",
+                    "mentions": 7,
+                    "ai_search_volume": 210
+                  }
+                ],
+                "brand_entities_category": [
+                  {
+                    "key": "car",
+                    "mentions": 110,
+                    "ai_search_volume": 5100
+                  },
+                  {
+                    "key": "organization",
+                    "mentions": 44,
+                    "ai_search_volume": 2300
+                  }
+                ],
+                "total": {
+                  "mentions": 600,
+                  "ai_search_volume": 6000
+                }
+              },
+              {
+                "brand": "Aurelia",
+                "location": [
+                  {
+                    "key": "2840",
+                    "mentions": 160,
+                    "ai_search_volume": 6000
+                  }
+                ],
+                "language": [
+                  {
+                    "key": "en",
+                    "mentions": 160,
+                    "ai_search_volume": 6000
+                  }
+                ],
+                "platform": [
+                  {
+                    "key": "chat_gpt",
+                    "mentions": 160,
+                    "ai_search_volume": 6000
+                  }
+                ],
+                "sources_domain": [
+                  {
+                    "key": "juniperjournal.example",
+                    "mentions": 160,
+                    "ai_search_volume": 6000
+                  },
+                  {
+                    "key": "www.reddit.com",
+                    "mentions": 44,
+                    "ai_search_volume": 1400
+                  }
+                ],
+                "search_results_domain": [
+                  {
+                    "key": "juniperjournal.example",
+                    "mentions": 95,
+                    "ai_search_volume": 3000
+                  },
+                  {
+                    "key": "www.rowanbench.example",
+                    "mentions": 29,
+                    "ai_search_volume": 690
+                  }
+                ],
+                "brand_entities_title": [
+                  {
+                    "key": "Velmora",
+                    "mentions": 7,
+                    "ai_search_volume": 1100
+                  },
+                  {
+                    "key": "Fixledger",
+                    "mentions": 3,
+                    "ai_search_volume": 110
+                  }
+                ],
+                "brand_entities_category": [
+                  {
+                    "key": "car",
+                    "mentions": 83,
+                    "ai_search_volume": 2700
+                  },
+                  {
+                    "key": "brand",
+                    "mentions": 20,
+                    "ai_search_volume": 1400
+                  }
+                ],
+                "total": {
+                  "mentions": 600,
+                  "ai_search_volume": 6000
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

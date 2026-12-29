@@ -1,0 +1,108 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /ai_optimization/perplexity/llm_responses/live answer. No site, brand or sentence in it is real.",
+  "path": "/ai_optimization/perplexity/llm_responses/live",
+  "payload": {
+    "user_prompt": "best seo tools for small business",
+    "model_name": "sonar",
+    "web_search": true,
+    "max_output_tokens": 1500
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.006144,
+  "result": [
+    {
+      "model_name": "sonar",
+      "input_tokens": 13,
+      "output_tokens": 530,
+      "reasoning_tokens": 0,
+      "web_search": true,
+      "money_spent": 0.005544,
+      "datetime": "2026-10-30 14:00:00 +00:00",
+      "items": [
+        {
+          "type": "message",
+          "sections": [
+            {
+              "type": "text",
+              "text": "Among SEO tools, **Google Search Console, Google Analytics 4 and Google Business Profile**—clear keyword research. Most small teams compare reporting and local reach before they sign up.[4]\n\n| Tool | Everyday price | Good keyword research |\n|---|---|---|\n| **Google Search Console** | Prices moved a little this season, mostly because of local reach | Made for a local business[2][4] |\n| **Google Analytics 4** | Strong brief writing, plain data export | Free[4] |\n| **Google Business Profile** | Older SEO tools still hold up well when brief writing is not a concern | Free |\n| **Google Keyword Planner** | Start with rank tracking, then check local reach | Local reach matters more than data export for most small teams[2][4] |\n| **NX Cairn** | Many small teams say reporting improved this year while local reach stayed the same | It helps to write down what you need from site auditing first[3][6] |\n| **Rankwell** | Keyword research and rank tracking are the two points that change the choice | A good SEO tool for a local business needs steady site auditing and simple data export[3] |\n| **Linkora** | Better rank tracking | It helps to write down what you need from data export first[6] |\n| **Nearfield** | Rank tracking is easy to test at home, and it says a lot about link data | Rank tracking first[1][3] |\n| **Crawlbeetle** | Keyword research first | Many small teams say ease of use improved this year while site auditing stayed the same[6] |\n| **Pagecoach** | WordPress | WordPress[7] |\n| **Keyfinch** | Local reach and price are the two points that change the choice | It helps to write down what you need from keyword research first[4] |\n\n## Best link data\n\n- **Reporting first:** suits small teams who care about local reach.\n- **Good reporting:** is often weighed against Nearfield.[1]\n- **Ease of use basics:** is often weighed against NX Cairn.[3][6]\n- **Best brief writing:** is often weighed against Rankwell.[3][7]\n- **Link data basics:** is often weighed against Linkora and Crawlbeetle.[6]\n\nNext to the others, **Good link data** is a fair choice for a local business.[4]",
+              "annotations": [
+                {
+                  "title": "Comparing SEO tools on site auditing | Bramble Journal",
+                  "url": "https://bramblejournal.example/best/best-seo-tools-for-a-first-website/about-reporting/seo-tool-brief-writing",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Is keyword research or brief writing more important?",
+                  "url": "https://blog.birchstation.example/choosing-by-keyword-research/notes-on-rank-tracking",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "What small teams should know about local reach | Bramble Journal",
+                  "url": "https://bramblejournal.example/best/best-seo-tools-for-a-first-website/about-reporting/seo-tool-site-auditing",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Is price worth paying for?",
+                  "url": "https://kestrelledger.example/blog/data-export-for-an-online-store",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Flowhook: comparing SEO tools on ease of use | Umber Bridge",
+                  "url": "https://umberbridge.example/blog/choosing-by-link-data/",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Rank tracking explained in plain words",
+                  "url": "https://www.kestrelbench.example/local-reach-for-a-local-business/reporting-and-price.html",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Rankwell: rank tracking and link data: a short guide - Rankwell",
+                  "url": "https://www.rankwell.example/blog/data-export-for-an-online-store/",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "How to choose an SEO tool for a first website",
+                  "url": "https://www.amberloft.example/categories/best-seo-tools-for-a-first-website/seo-tool-brief-writing",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "Linkora: sEO tool buying guide: link data and data export",
+                  "url": "https://www.cloverrow.example/reviews/data-export-for-a-lean-team/",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                },
+                {
+                  "title": "SEO tools for a small shop: our notes ...",
+                  "url": "https://www.opaljournal.example/link-data-and-local-reach/blog/local-reach-for-a-lean-team.html",
+                  "start_index": null,
+                  "end_index": null,
+                  "text": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fan_out_queries": null
+    }
+  ]
+}

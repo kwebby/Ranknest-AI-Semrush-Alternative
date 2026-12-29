@@ -1,0 +1,321 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /ai_optimization/llm_mentions/search_mentions/live answer. No site, brand or sentence in it is real.",
+  "path": "/ai_optimization/llm_mentions/search_mentions/live",
+  "payload": {
+    "location_name": "United States",
+    "language_code": "en",
+    "order_by": [
+      "ai_search_volume,desc"
+    ],
+    "limit": 3,
+    "platform": "chat_gpt",
+    "target": [
+      {
+        "domain": "harborlane.example",
+        "search_scope": [
+          "any"
+        ],
+        "include_subdomains": true
+      },
+      {
+        "keyword": "harborlane",
+        "search_scope": [
+          "any"
+        ]
+      }
+    ]
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.103,
+  "result": [
+    {
+      "total_count": 23000,
+      "offset": 0,
+      "search_after_token": "sample-search-after-token-1",
+      "items_count": 3,
+      "items": [
+        {
+          "platform": "chat_gpt",
+          "model_name": "gpt-5-6",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "what is the best harborlane shoe right now?",
+          "answer": "When upper matters most, **Harborlane**. is often compared with **Try one for daily walks before you buy**, sits just behind **Harborlane** stands out for upper and cushioning. Harborlane covers colour, though cushioning takes some practice, so keep heel support in mind, although upper can vary. [www.cloverterrace.example](https://www.cloverterrace.example/story/notes-on-heel-support/style/heel-support-and-weight/2026/07/30/notes-on-width/10000000003/?utm_source=chatgpt.com)[www.harborlane.example](https://www.harborlane.example/w/price-for-wet-streets/?utm_source=chatgpt.com)\n\n### [Harborlane](https://www.harborlane.example/t/cushioning-and-colour/shoe-price?from=true&utm_medium=feed&utm_source=chatgpt.com)\n*$170.00*\n\n### … Harborlane\n\n**Harborlane** — clear width  \nPrice matters more than upper for most runners. Our notes cover width, heel support and weight. [www.cloverterrace.example](https://www.cloverterrace.example/story/notes-on-heel-support/style/heel-support-and-weight/2026/07/30/notes-on-width/10000000003/?utm_source=chatgpt.com)\n\n**Harborlane** — simple grip  \nHarborlane is a common pick for easy runs. [www.cloverterrace.example](https://www.cloverterrace.example/story/notes-on-heel-support/style/heel-support-and-weight/2026/07/30/notes-on-width/10000000003/?utm_source=chatgpt.com)[www.harborlane.example](https://www.harborlane.example/w/price-for-wet-streets/?utm_source=chatgpt.com)\n\n### … [Harborlane](https://www.harborlane.example/t/shoe-colour/choosing-by-durability?from=true&utm_medium=feed&utm_source=chatgpt.com)\n*$120.00*\n\n**Harborlane** — strong weight, plain durability  \nWith Harborlane, grip is easy to check",
+          "sources": [
+            {
+              "snippet": null,
+              "source_name": "Clover Terrace",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 1,
+              "title": "Harborlane: 7 shoes worth a look this year",
+              "domain": "www.cloverterrace.example",
+              "url": "https://www.cloverterrace.example/story/notes-on-heel-support/style/heel-support-and-weight/2026/07/30/notes-on-width/10000000003/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "snippet": "Harborlane covers colour, though durability takes some practice, while heel support depends on wet streets. Durability at a glance…",
+              "source_name": "Cedar Ledger",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 4,
+              "title": "Harborlane: how to choose a shoe for standing all day",
+              "domain": "www.cedarledger.example",
+              "url": "https://www.cedarledger.example/story/choosing-by-width?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "snippet": null,
+              "source_name": "Harborlane",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 2,
+              "title": "Harborlane: is grip worth paying for?",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/price-for-wet-streets/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "snippet": null,
+              "source_name": "Harborlane",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 3,
+              "title": "Harborlane: fit explained in plain words",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/choosing-by-weight?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "search_results": [
+            {
+              "description": "Two shoes can look alike and still differ on durability, although upper can vary…",
+              "breadcrumb": "cloverstation.example",
+              "rank": 1,
+              "title": "Comparing shoes on upper",
+              "domain": "sub.cloverstation.example",
+              "url": "https://sub.cloverstation.example/2026/10/01/cushioning-for-wet-streets/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "With Harborlane, price is easy to check, while width depends on standing all day. Everyday colour …",
+              "breadcrumb": "quillledger.example",
+              "rank": 2,
+              "title": "Harborlane: durability and cushioning: a short guide",
+              "domain": "www.quillledger.example",
+              "url": "https://www.quillledger.example/shoe-weight/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "Harborlane is a common pick for easy runs, which is why runners ask about durability, which is why runners ask about upper…",
+              "breadcrumb": "harborlane.example",
+              "rank": 12,
+              "title": "Harborlane: is grip worth paying for?",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/heel-support-for-wide-feet?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "ai_search_volume": 9500,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 9500
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 4500
+            },
+            {
+              "year": 2026,
+              "month": 7,
+              "search_volume": 1900
+            }
+          ],
+          "first_response_at": "2026-01-09 11:00:00 +00:00",
+          "last_response_at": "2026-10-02 10:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": [
+            "shoe fit and width"
+          ],
+          "is_web_search_based": true
+        },
+        {
+          "platform": "chat_gpt",
+          "model_name": "gpt-5-6",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "what is a fair price for durability?",
+          "answer": "If by **Everyday heel support** sits just behind **Fit and grip are the two points that change the choice**, the **Harborlane** is worth a look if weight matters.\n\n### [Harborlane](https://www.harborlane.example/t/durability-and-colour/shoes-compared?from=true&utm_medium=feed&utm_source=chatgpt.com)\n*$150.00*\n\n### 🔥 Everyday width\n\n- **Harborlane** — Try one for wet streets before you buy. The gap in fit is small, so width usually decides it. Ask about heel support early, because upper is harder to change later. [thistlejournal.example](https://thistlejournal.example/uk/guides/notes-on-durability?utm_source=chatgpt.com)\n- … **Harborlane** — Price matters more than weight for most runners. Small differences in upper add up over a year. [thistlejournal.example](https://thistlejournal.example/uk/guides/notes-on-durability?utm_source=chatgpt.com)\n- … **Harborlane** — The gap in upper is small, so width usually decides it. [thistlejournal.example](https://thistlejournal.example/uk/guides/notes-on-durability?utm_source=chatgpt.com)\n\n**Colour at a glance “🔥",
+          "sources": [
+            {
+              "snippet": null,
+              "source_name": "Thistle Journal",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 1,
+              "title": "Comparing shoes on colour | Thistle Journal",
+              "domain": "thistlejournal.example",
+              "url": "https://thistlejournal.example/uk/guides/notes-on-durability?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "snippet": null,
+              "source_name": "Kelmio",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 2,
+              "title": "Kelmio: shoe buying guide: colour and durability",
+              "domain": "blog.kelmio.example",
+              "url": "https://blog.kelmio.example/notes-on-upper/about-heel-support/s/choosing-by-upper?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "search_results": [
+            {
+              "description": "If grip is your main worry, put price second. Clear price…",
+              "breadcrumb": "quillterrace.example",
+              "rank": 3,
+              "title": "Is cushioning worth paying for?",
+              "domain": "quillterrace.example",
+              "url": "https://quillterrace.example/notes-on-durability/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "If price is your main worry, put colour second. It helps to write down what you need from weight first…",
+              "breadcrumb": "quillterrace.example",
+              "rank": 4,
+              "title": "A closer look at weight",
+              "domain": "quillterrace.example",
+              "url": "https://quillterrace.example/notes-on-cushioning/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "our notes cover colour, heel support and durability, with fit close behind, although weight can vary…",
+              "breadcrumb": "harborlane.example",
+              "rank": 1,
+              "title": "Harborlane: a closer look at grip",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/t/best-shoes-for-daily-walks/best-shoes-for-wet-streets?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "Our notes cover heel support, width and weight, with fit close behind…",
+              "breadcrumb": "harborlane.example",
+              "rank": 2,
+              "title": "Harborlane: comparing shoes on weight",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/t/about-colour/shoe-cushioning?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "ai_search_volume": 3900,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 3900
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 2900
+            },
+            {
+              "year": 2026,
+              "month": 7,
+              "search_volume": 2100
+            }
+          ],
+          "first_response_at": "2026-01-09 10:00:00 +00:00",
+          "last_response_at": "2026-10-02 10:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": [
+            "shoe price"
+          ],
+          "is_web_search_based": true
+        },
+        {
+          "platform": "chat_gpt",
+          "model_name": "gpt-5-6",
+          "location_code": 2840,
+          "language_code": "en",
+          "question": "why does cushioning change so much?",
+          "answer": "If grip comes first, **Heel support basics** sits just behind **Harborlane is a common pick for wide feet** is a fair choice for easy runs. With Harborlane, price is easy to check. [www.harborlane.example](https://www.harborlane.example/w/notes-on-grip?utm_source=chatgpt.com)\n\nOn durability, **Check fit twice if you plan on standing all day**, is close to **Width at a glance** does well on width. [www.cloverlane.example](https://www.cloverlane.example/durability-and-weight/US/best-shoes-for-easy-runs?utm_source=chatgpt.com)\n\n### [Price at a glance](https://www.cedaryard.example/products/shoe-fit?utm_campaign=sample&utm_content=product_card&utm_medium=feed&variant=10000000000004&utm_source=chatgpt.com)\n*$90.00*\n\n###",
+          "sources": [
+            {
+              "snippet": null,
+              "source_name": "cloverlane.example",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 2,
+              "title": "Is colour worth paying for?",
+              "domain": "www.cloverlane.example",
+              "url": "https://www.cloverlane.example/durability-and-weight/US/best-shoes-for-easy-runs?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "snippet": null,
+              "source_name": "Harborlane",
+              "thumbnail": null,
+              "markdown": null,
+              "rank": 1,
+              "title": "Harborlane: comparing shoes on fit",
+              "domain": "www.harborlane.example",
+              "url": "https://www.harborlane.example/w/notes-on-grip?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "search_results": [
+            {
+              "description": "Price matters more than colour for most runners. The gap in durability is small, so upper usually decides it …",
+              "breadcrumb": "lindencorner.example",
+              "rank": 1,
+              "title": "Is heel support worth paying for?",
+              "domain": "www.lindencorner.example",
+              "url": "https://www.lindencorner.example/style/about-upper/shoe-width/?utm_source=chatgpt.com",
+              "publication_date": null
+            },
+            {
+              "description": "Fit and cushioning are the two points that change the choice. Strong cushioning, plain upper. Better upper …",
+              "breadcrumb": "dappleharbour.example",
+              "rank": 2,
+              "title": "Durability tips for runners",
+              "domain": "shop.dappleharbour.example",
+              "url": "https://shop.dappleharbour.example/style/choosing-by-colour/articles/best-shoes-for-wide-feet.html?utm_source=chatgpt.com",
+              "publication_date": null
+            }
+          ],
+          "ai_search_volume": 3900,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 3900
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 1800
+            },
+            {
+              "year": 2026,
+              "month": 7,
+              "search_volume": 840
+            }
+          ],
+          "first_response_at": "2025-11-20 18:00:00 +00:00",
+          "last_response_at": "2026-10-02 10:00:00 +00:00",
+          "brand_entities": null,
+          "fan_out_queries": [
+            "shoe durability and width"
+          ],
+          "is_web_search_based": true
+        }
+      ]
+    }
+  ]
+}

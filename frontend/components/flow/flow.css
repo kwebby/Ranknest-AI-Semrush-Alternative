@@ -1,0 +1,149 @@
+/*
+ * AI Flow: the canvas, its cards and the document editor, in the design's colours.
+ *
+ * Everything else uses Tailwind and the shared controls. This file is only for what those can't reach:
+ * React Flow's and BlockNote's own parts, and the small movements. Planner and AI Chat show the editor
+ * too, so nothing here may touch an element outside `.flow-canvas`, `.flow-card`, `.flow-editor` or `.flow-bn`.
+ */
+
+/* ── canvas ─────────────────────────────────────────────── */
+
+.flow-canvas .react-flow {
+  --xy-background-color: var(--bg);
+  --xy-background-pattern-color: var(--dots);
+  --xy-edge-stroke: var(--ink3);
+  --xy-edge-stroke-width: 1.6;
+  --xy-edge-stroke-selected: var(--acc);
+  --xy-connectionline-stroke: var(--acc);
+  --xy-connectionline-stroke-width: 2;
+  --xy-selection-background-color: color-mix(in srgb, var(--acc) 10%, transparent);
+  --xy-selection-border: 1px solid var(--acc);
+  --xy-minimap-background-color: var(--panel);
+  --xy-minimap-mask-background-color: color-mix(in srgb, var(--bg) 70%, transparent);
+  --xy-minimap-mask-stroke-color: var(--acc);
+  --xy-minimap-mask-stroke-width: 1.5;
+  --xy-minimap-node-background-color: color-mix(in srgb, var(--ref) 55%, var(--panel));
+  --xy-controls-button-background-color: transparent;
+  --xy-controls-button-background-color-hover: var(--raise);
+  --xy-controls-button-color: var(--ink2);
+  --xy-controls-button-color-hover: var(--ink);
+  --xy-controls-button-border-color: transparent;
+  --xy-controls-box-shadow: var(--shadow);
+}
+/* React Flow writes the arrowheads' grey on each one, so it takes !important to match them to their lines. */
+.flow-canvas .react-flow__arrowhead .arrowclosed { stroke: var(--ink3) !important; fill: var(--ink3) !important; }
+.flow-canvas .react-flow__edge.selected .react-flow__edge-path { stroke-width: 2.4; }
+.flow-canvas .react-flow__edge:focus-visible .react-flow__edge-path { stroke: var(--acc); stroke-width: 2.4; }
+.flow-canvas .react-flow__controls,
+.flow-canvas .react-flow__minimap {
+  margin: 12px;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.flow-canvas .react-flow__controls { padding: 2px; }
+.flow-canvas .react-flow__controls-button { width: 28px; height: 28px; border: 0; border-radius: 6px; }
+.flow-canvas .react-flow__controls-button svg { max-width: 13px; max-height: 13px; }
+.flow-canvas .react-flow__controls-button:focus-visible { outline: 2px solid var(--acc); outline-offset: -2px; }
+
+/* A card reached with the keyboard. */
+.flow-canvas .react-flow__node:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 8px; }
+
+/* The dot is small, but the area you can press around it is 24px. */
+.flow-canvas .react-flow__handle::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 24px;
+  height: 24px;
+  translate: -50% -50%;
+  border-radius: 50%;
+}
+.flow-canvas .react-flow__handle:hover,
+.flow-canvas .react-flow__handle.connectingfrom,
+.flow-canvas .react-flow__handle.clickconnecting { scale: 1.5; }
+.flow-canvas .react-flow__handle.clickconnecting { background: var(--acc) !important; }
+.flow-canvas .react-flow__handle:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+
+/* ── cards ──────────────────────────────────────────────── */
+
+.flow-run { height: 2px; overflow: hidden; background: var(--line); }
+.flow-run > i { display: block; width: 36%; height: 100%; background: var(--acc); animation: flow-run 1.3s ease-in-out infinite; }
+@keyframes flow-run {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(280%); }
+}
+
+/* ── editor ─────────────────────────────────────────────── */
+
+/* `flow-bn` is on the editor and on the element its menus are drawn in. Written twice so that it wins
+   over the editor's own dark theme, which is set on the same elements. */
+.bn-root.flow-bn.flow-bn {
+  --bn-colors-editor-text: var(--ink);
+  --bn-colors-editor-background: transparent;
+  --bn-colors-menu-text: var(--ink);
+  --bn-colors-menu-background: var(--panel);
+  --bn-colors-tooltip-text: var(--ink);
+  --bn-colors-tooltip-background: var(--raise);
+  --bn-colors-hovered-text: var(--ink);
+  --bn-colors-hovered-background: var(--raise);
+  --bn-colors-selected-text: var(--acc-ink);
+  --bn-colors-selected-background: var(--tint);
+  --bn-colors-disabled-text: var(--ink3);
+  --bn-colors-disabled-background: var(--raise);
+  --bn-colors-border: var(--line2);
+  --bn-colors-side-menu: var(--ink3);
+  --bn-colors-shadow: transparent;
+  --bn-shadow-medium: var(--shadow);
+  --bn-shadow-light: var(--shadow);
+  --bn-font-family: var(--font-body);
+  --bn-border-radius: 6px;
+}
+/* The toolbar's and menus' own element, at the end of the page: over the canvas (60) and Planner's
+   document (70), and under dialogs. As wide as the window, so a menu can be its full width, but with no
+   height, so it covers nothing. */
+body > .bn-root.flow-bn { position: fixed; top: 0; right: 0; left: 0; z-index: 80; height: 0; }
+/* The block handles line up with the first line of the block. Their usual heights are for far bigger headings. */
+.flow-bn .bn-side-menu[data-block-type="heading"] { height: 34px; }
+.flow-bn .bn-side-menu[data-block-type="heading"][data-level="1"] { height: 52px; }
+.flow-bn .bn-side-menu[data-block-type="heading"][data-level="2"] { height: 40px; }
+.flow-bn .bn-editor { background: transparent; font-family: var(--font-body); }
+.flow-bn .bn-editor a { color: var(--acc-ink); text-decoration: underline; }
+.flow-bn .bn-editor [data-content-type="table"] :is(th, td) { border-color: var(--line2); }
+.flow-bn .bn-editor [data-content-type="table"] tr:first-child :is(th, td) { background: var(--raise); }
+.flow-bn .bn-editor :is(h1, h2, h3, h4, h5, h6) { font-weight: 600; }
+
+/* In a card: small text, tight spacing, and a narrow margin where the block handles go, one above the other. */
+.flow-editor:not(.flow-editor-full) .bn-editor { padding: 8px 12px 8px 28px; font-size: 12.5px; line-height: 19px; }
+.flow-editor:not(.flow-editor-full) .bn-side-menu { flex-direction: column; gap: 0; width: 24px; height: auto !important; }
+.flow-editor:not(.flow-editor-full) .bn-side-menu :is(button, [role="button"]) { width: 22px; min-width: 22px; height: 20px; min-height: 20px; padding: 0; }
+.flow-editor:not(.flow-editor-full) .bn-block-content { padding: 2px 0; }
+.flow-editor:not(.flow-editor-full) [data-content-type="heading"] { --level: 1.1em; }
+.flow-editor:not(.flow-editor-full) [data-content-type="heading"][data-level="1"],
+.flow-editor:not(.flow-editor-full) [data-content-type="heading"]:not([data-level]) { --level: 1.5em; }
+.flow-editor:not(.flow-editor-full) [data-content-type="heading"][data-level="2"] { --level: 1.2em; }
+
+/* Small tables fit. (The editor gives each one a minimum width, 120px a column.) Bigger ones scroll sideways. */
+.flow-editor:not(.flow-editor-full) [data-content-type="table"] table:not(:has(col:nth-child(5))) { width: 100% !important; min-width: 0 !important; }
+.flow-editor:not(.flow-editor-full) [data-content-type="table"] :is(th, td) { min-width: 0; padding: 4px 8px; }
+.flow-editor-full [data-content-type="table"] table:not(:has(col:nth-child(4))) { max-width: 100%; min-width: 0 !important; }
+.flow-editor-full [data-content-type="table"] table:not(:has(col:nth-child(4))) :is(th, td) { min-width: 0; }
+
+/* Full screen: a readable page. */
+.flow-editor-full .bn-editor { padding: 4px 8px 40px 54px; font-size: 15px; line-height: 25px; }
+.flow-editor-full [data-content-type="heading"] { --level: 1.1em; }
+.flow-editor-full [data-content-type="heading"][data-level="1"],
+.flow-editor-full [data-content-type="heading"]:not([data-level]) { --level: 1.8em; }
+.flow-editor-full [data-content-type="heading"][data-level="2"] { --level: 1.28em; }
+
+@media (max-width: 1060px) {
+  .flow-editor-full .bn-editor { padding-left: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-run > i { width: 100%; animation: none; }
+  .flow-canvas .react-flow__edge.animated path { animation: none; }
+  .flow-canvas .react-flow__handle { transition: none; }
+}

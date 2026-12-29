@@ -1,0 +1,105 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /ai_optimization/gemini/llm_responses/live answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20260903",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "3.8357 sec.",
+    "cost": 0.036219,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000002",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "3.0487 sec.",
+        "cost": 0.036219,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "gemini",
+          "llm_responses",
+          "live"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "llm_responses",
+          "se": "gemini",
+          "system_message": "answer in short, plain sentences",
+          "message_chain": [
+            {
+              "role": "user",
+              "message": "Hello, can you help me plan something?"
+            },
+            {
+              "role": "ai",
+              "message": "Hello! Yes, I’m happy to help. What would you like to plan, and when do you need it?"
+            }
+          ],
+          "max_output_tokens": 200,
+          "temperature": 0.3,
+          "top_p": 0.5,
+          "model_name": "gemini-2.5-flash",
+          "web_search": true,
+          "user_prompt": "Which theme park is best for a family visit?"
+        },
+        "result": [
+          {
+            "model_name": "gemini-2.5-flash",
+            "input_tokens": 180,
+            "output_tokens": 230,
+            "reasoning_tokens": 0,
+            "web_search": true,
+            "money_spent": 0.035619,
+            "datetime": "2026-09-04 12:00:00 +00:00",
+            "items": [
+              {
+                "type": "message",
+                "sections": [
+                  {
+                    "type": "text",
+                    "text": "If queue time is your main worry, put staffing second, so keep room price in mind. Prices moved a little this season, mostly because of room price:\n\n**Queue time basics:**\n*   Start with opening season, then check ticket price, while group booking depends on a short stay.\n*   Start with staffing, then check room price, even when queue time costs a little more, with opening season close behind.\n*   If ticket price is your main worry, put ride choice second.\n*   The gap in parking is small, so show quality usually decides it, even when ticket price costs a little more",
+                    "annotations": [
+                      {
+                        "title": "northfield-research.example",
+                        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0011",
+                        "direct_url": "https://www.northfield-research.example/choosing-by-room-price/notes-on-opening-season/about-staffing/notes-on-ride-choice",
+                        "start_index": 149,
+                        "end_index": 272,
+                        "text": "**Queue time basics:**\n*   Start with opening season, then check ticket price, while group booking depends on a short stay."
+                      },
+                      {
+                        "title": "northfield-research.example",
+                        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0011",
+                        "direct_url": "https://www.northfield-research.example/choosing-by-room-price/notes-on-opening-season/about-staffing/notes-on-ride-choice",
+                        "start_index": 273,
+                        "end_index": 396,
+                        "text": "*   Start with staffing, then check room price, even when queue time costs a little more, with opening season close behind."
+                      },
+                      {
+                        "title": "northfield-research.example",
+                        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0011",
+                        "direct_url": "https://www.northfield-research.example/choosing-by-room-price/notes-on-opening-season/about-staffing/notes-on-ride-choice",
+                        "start_index": 397,
+                        "end_index": 460,
+                        "text": "*   If ticket price is your main worry, put ride choice second."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "fan_out_queries": [
+              "best theme park for a family visit",
+              "theme park food quality",
+              "theme parks with good staffing",
+              "theme parks for a school trip"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

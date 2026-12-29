@@ -1,0 +1,244 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /ai_optimization/gemini/llm_scraper/task_get/advanced/<task id> answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20260218",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "27.1013 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000013",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "27.0670 sec.",
+        "cost": 0.004,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "gemini",
+          "llm_scraper",
+          "task_get",
+          "advanced",
+          "01010000-1535-0000-0000-000000000013"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "llm_scraper",
+          "se": "gemini",
+          "language_code": "en",
+          "location_code": 2840,
+          "keyword": "pour over coffee",
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "pour over coffee",
+            "location_code": 2840,
+            "language_code": "en",
+            "model": "Fast",
+            "datetime": "2026-02-19 13:00:00 +00:00",
+            "markdown": "Most home brewers compare water temperature and filter paper before they brew, while ratio depends on a small kitchen, which is why home brewers ask about cleaning.[brewschool.example](https://brewschool.example/kids/choosing-by-bean-age/water-temperature-for-light-roasts/)\n\nA good pour-over coffee for a first try needs steady water temperature and simple bean age, although cup size can vary, with filter paper close behind.[www.pebblebench.example](https://www.pebblebench.example/research-starters/history/notes-on-cup-size)\n\n### Strong filter paper, plain brew time\n\nThe gap in grind size is small, so bean age usually decides it:[kestrelrow.example](https://kestrelrow.example/pour-over-coffee-brew-time/bloom-for-a-slow-morning/water-temperature-for-light-roasts)\n\n* **Brew time at a glance:** does well on grind size. Try one for a first try before you brew, so keep grind size in mind.[www.maplemill.example](https://www.maplemill.example/pour-over-brews-compared.html#:~:text=Prices%20moved%20a%20little,If%20kettle%20shape.)\n  * **Filter paper:** [thistlepress.example](https://thistlepress.example/bloom-for-two-cups/choosing-by-kettle-shape/best-pour-over-brews-for-two-cups/pour-over-coffee-bean-age/choosing-by-bloom#:~:text=Cup%20size%20matters%20more,A%20good%20pourover.)$r = w / c$\n* **Everyday brew time:** stands out for ratio and brew time, while cleaning depends on a first try, although cup size can vary.[www.copperstudio.example](https://www.copperstudio.example/about-ratio/cleaning-and-bean-age/ratio-for-a-first-try/cup-size-and-cleaning#:~:text=Small%20differences%20in%20water,Many%20home%20brewers.) Ask about bean age early, because cleaning is harder to change later ([www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)$m$) grind size ([www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)$E$):[www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)\n  * **Filter paper:** [www.birchstudio.example](https://www.birchstudio.example/about-cup-size/water-temperature-for-a-small-kitchen/choosing-by-ratio/filter-paper-for-light-roasts.html)$r = w / c$\n* **Filter paper first:** keeps kettle shape simple and bean age clear, although ratio can vary.[www.ferndesk.example](https://www.ferndesk.example/notes-on-brew-time/cleaning-and-bean-age/1921/grind-size-and-filter-paper/) Many home brewers say water temperature improved this year while filter paper stayed the same. For a slow morning, **Brew time and filter paper**.\n\n---\n\n### Best brew time\n\n| Aspect | Detail |\n| :--- | :--- |\n| **Bloom first** | Good grind size |\n| **Best bloom** | Older pour-over brews still hold up well when kettle shape is not a concern. |\n| **Cup size** | Ratio and filter paper are the two points that change the choice. |\n| **Cleaning first** | A good pour-over coffee for two cups needs steady water temperature and simple grind size. |\n| **Everyday bloom** | Try one for a first try before you brew. |\n\n---\n\n### Better water temperature\n\nOn water temperature, **Cup size basics** keeps water temperature simple and ratio clear.[www.velvetstation.example](https://www.velvetstation.example/brew-time-and-kettle-shape/grind-size-and-cup-size/#:~:text=Ratio%20and%20cleaning%20are,Many%20home%20brewers.) There is no single best pour-over coffee; two cups and bloom point to different ones, although kettle shape can vary, which is why home brewers ask about cleaning.[www.youtube.com](https://www.youtube.com/shorts/sample00008)\n\n> Many home brewers say brew time improved this year while grind size stayed the same. Two pour-over brews can look alike and still differ on bloom.[www.kettlenotes.example](https://www.kettlenotes.example/cup-size-and-ratio/filter-paper-and-bean-age#:~:text=Bloom%20is%20easy%20to,For%20light%20roasts.) — **Everyday filter paper**\n\n---\n\n**Our notes cover bloom, ratio and kettle shape, which is why home brewers ask about water temperature, with brew time close behind?**",
+            "sources": [
+              {
+                "type": "gemini_source",
+                "title": "Water temperature tips for home brewers - Brew School",
+                "snippet": "Try one for two cups before you brew. Older pour-over brews still hold up well when grind size is not a concern ...",
+                "domain": "brewschool.example",
+                "url": "https://brewschool.example/kids/choosing-by-bean-age/water-temperature-for-light-roasts/",
+                "thumbnail": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn:sample-0017",
+                "source_name": "Brew School",
+                "publication_date": null,
+                "markdown": "Most home brewers compare water temperature and filter paper before they brew, while ratio depends on a small kitchen, which is why home brewers ask about cleaning."
+              },
+              {
+                "type": "gemini_source",
+                "title": "A closer look at bloom",
+                "snippet": "Grind size basics. For light roasts, grind size is worth a closer look.",
+                "domain": "www.kettlenotes.example",
+                "url": "https://www.kettlenotes.example/cup-size-and-ratio/filter-paper-and-bean-age#:~:text=Bloom%20is%20easy%20to,For%20light%20roasts.",
+                "thumbnail": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn:sample-0018",
+                "source_name": "Kettle Notes",
+                "publication_date": null,
+                "markdown": "Two pour-over brews can look alike and still differ on bloom."
+              }
+            ],
+            "se_results_count": 0,
+            "item_types": [
+              "gemini_text",
+              "gemini_table",
+              "gemini_images"
+            ],
+            "items_count": 11,
+            "items": [
+              {
+                "type": "gemini_text",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "markdown": "Most home brewers compare water temperature and filter paper before they brew, while ratio depends on a small kitchen, which is why home brewers ask about cleaning.[brewschool.example](https://brewschool.example/kids/choosing-by-bean-age/water-temperature-for-light-roasts/)",
+                "original_text": "Most home brewers compare water temperature and filter paper before they brew, while ratio depends on a small kitchen, which is why home brewers ask about cleaning.",
+                "sources": [
+                  {
+                    "type": "gemini_source",
+                    "title": "Water temperature tips for home brewers - Brew School",
+                    "snippet": "Try one for two cups before you brew. Older pour-over brews still hold up well when grind size is not a concern ...",
+                    "domain": "brewschool.example",
+                    "url": "https://brewschool.example/kids/choosing-by-bean-age/water-temperature-for-light-roasts/",
+                    "thumbnail": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn:sample-0017",
+                    "source_name": "Brew School",
+                    "publication_date": null,
+                    "markdown": "Most home brewers compare water temperature and filter paper before they brew, while ratio depends on a small kitchen, which is why home brewers ask about cleaning."
+                  }
+                ]
+              },
+              {
+                "type": "gemini_text",
+                "rank_group": 2,
+                "rank_absolute": 2,
+                "markdown": "* **Brew time at a glance:** does well on grind size. Try one for a first try before you brew, so keep grind size in mind.[www.maplemill.example](https://www.maplemill.example/pour-over-brews-compared.html#:~:text=Prices%20moved%20a%20little,If%20kettle%20shape.)\n  * **Filter paper:** [thistlepress.example](https://thistlepress.example/bloom-for-two-cups/choosing-by-kettle-shape/best-pour-over-brews-for-two-cups/pour-over-coffee-bean-age/choosing-by-bloom#:~:text=Cup%20size%20matters%20more,A%20good%20pourover.)$r = w / c$\n* **Everyday brew time:** stands out for ratio and brew time, while cleaning depends on a first try, although cup size can vary.[www.copperstudio.example](https://www.copperstudio.example/about-ratio/cleaning-and-bean-age/ratio-for-a-first-try/cup-size-and-cleaning#:~:text=Small%20differences%20in%20water,Many%20home%20brewers.) Ask about bean age early, because cleaning is harder to change later ([www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)$m$) grind size ([www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)$E$):[www.birchterrace.example](https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning)\n  * **Filter paper:** [www.birchstudio.example](https://www.birchstudio.example/about-cup-size/water-temperature-for-a-small-kitchen/choosing-by-ratio/filter-paper-for-light-roasts.html)$r = w / c$\n* **Filter paper first:** keeps kettle shape simple and bean age clear, although ratio can vary.[www.ferndesk.example](https://www.ferndesk.example/notes-on-brew-time/cleaning-and-bean-age/1921/grind-size-and-filter-paper/) Many home brewers say water temperature improved this year while filter paper stayed the same. For a slow morning, **Brew time and filter paper**.",
+                "original_text": "Small differences in cup size add up over a year. Try one for a first try before you brew, so keep grind size in mind.\nAsk about brew time early, because bloom is harder to change later, and bean age follows from there, so keep kettle shape in mind, with cleaning close behind, which is why home brewers ask about filter paper. Prices moved a little this season, mostly because of grind size:\nOur notes cover kettle shape, cup size and filter paper, even when ratio costs a little more, with water temperature close behind. Bean age matters more than kettle shape for most home brewers, even when water temperature costs a little more.",
+                "sources": [
+                  {
+                    "type": "gemini_source",
+                    "title": "Pour-over coffee buying guide: bean age and grind size",
+                    "snippet": "Many home brewers say ratio improved this year while filter paper stayed the same.",
+                    "domain": "www.maplemill.example",
+                    "url": "https://www.maplemill.example/pour-over-brews-compared.html#:~:text=Prices%20moved%20a%20little,If%20kettle%20shape.",
+                    "thumbnail": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn:sample-0019",
+                    "source_name": "Maple Mill",
+                    "publication_date": null,
+                    "markdown": "Try one for a first try before you brew, so keep grind size in mind."
+                  },
+                  {
+                    "type": "gemini_source",
+                    "title": "Pour-over coffee buying guide: cup size and ratio | Thistle Press",
+                    "snippet": "Small differences in kettle shape add up over a year, while cleaning depends on light roasts, while grind size depends on two cups, and cup size follows from there ...",
+                    "domain": "thistlepress.example",
+                    "url": "https://thistlepress.example/bloom-for-two-cups/choosing-by-kettle-shape/best-pour-over-brews-for-two-cups/pour-over-coffee-bean-age/choosing-by-bloom#:~:text=Cup%20size%20matters%20more,A%20good%20pourover.",
+                    "thumbnail": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn:sample-0020",
+                    "source_name": "Thistle Press",
+                    "publication_date": null,
+                    "markdown": "* **Filter paper:** $r = w / c$"
+                  },
+                  {
+                    "type": "gemini_source",
+                    "title": "How to choose a pour-over coffee for a first try - Copper Studio",
+                    "snippet": "Older pour-over brews still hold up well when filter paper is not a concern, so keep water temperature in mind.",
+                    "domain": "www.copperstudio.example",
+                    "url": "https://www.copperstudio.example/about-ratio/cleaning-and-bean-age/ratio-for-a-first-try/cup-size-and-cleaning#:~:text=Small%20differences%20in%20water,Many%20home%20brewers.",
+                    "thumbnail": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn:sample-0021",
+                    "source_name": "Copper Studio",
+                    "publication_date": null,
+                    "markdown": "* Ratio is easy to test at home, and it says a lot about bloom, while grind size depends on two cups."
+                  },
+                  {
+                    "type": "gemini_source",
+                    "title": "5 pour-over brews worth a look this year - Birch Terrace",
+                    "snippet": "Water temperature first. Try one for a first try before you brew, which is why home brewers ask about water temperature ...",
+                    "domain": "www.birchterrace.example",
+                    "url": "https://www.birchterrace.example/best-pour-over-brews-for-a-first-try/about-water-temperature/choosing-by-grind-size/water-temperature-and-cleaning",
+                    "thumbnail": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn:sample-0022",
+                    "source_name": "Birch Terrace",
+                    "publication_date": null,
+                    "markdown": "Ask about bean age early, because cleaning is harder to change later ($m$) grind size ($E$):"
+                  },
+                  {
+                    "type": "gemini_source",
+                    "title": "Comparing pour-over brews on cleaning - Birch Studio",
+                    "snippet": "Fine ratio\n\n- Water temperature.\n- A good pour-over coffee for a slow morning needs steady water temperature and simple grind size, while bloom depends on a small kitchen ...",
+                    "domain": "www.birchstudio.example",
+                    "url": "https://www.birchstudio.example/about-cup-size/water-temperature-for-a-small-kitchen/choosing-by-ratio/filter-paper-for-light-roasts.html",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn:sample-0023",
+                    "source_name": "Birch Studio",
+                    "publication_date": null,
+                    "markdown": "    * **Filter paper:** $r = w / c$"
+                  },
+                  {
+                    "type": "gemini_source",
+                    "title": "Pour-over coffee buying guide: bloom and kettle shape - Fern Desk",
+                    "snippet": "A good pour-over coffee for a slow morning needs steady brew time and simple kettle shape, while bean age depends on a slow morning ...",
+                    "domain": "www.ferndesk.example",
+                    "url": "https://www.ferndesk.example/notes-on-brew-time/cleaning-and-bean-age/1921/grind-size-and-filter-paper/",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn:sample-0024",
+                    "source_name": "Fern Desk",
+                    "publication_date": null,
+                    "markdown": "* **Filter paper first:** keeps kettle shape simple and bean age clear, although ratio can vary."
+                  }
+                ]
+              },
+              {
+                "type": "gemini_text",
+                "rank_group": 6,
+                "rank_absolute": 6,
+                "markdown": "### Best brew time",
+                "original_text": "### Best brew time",
+                "sources": null
+              },
+              {
+                "type": "gemini_table",
+                "rank_group": 1,
+                "rank_absolute": 7,
+                "markdown": "| Aspect | Detail |\n| :--- | :--- |\n| **Bloom first** | Good grind size |\n| **Best bloom** | Older pour-over brews still hold up well when kettle shape is not a concern. |\n| **Cup size** | Ratio and filter paper are the two points that change the choice. |\n| **Cleaning first** | A good pour-over coffee for two cups needs steady water temperature and simple grind size. |\n| **Everyday bloom** | Try one for a first try before you brew. |",
+                "original_text": "Cleaning at a glance\nThere is no single best pour-over coffee; a slow morning and cup size point to different ones.\nCleaning and bloom are the two points that change the choice.\nPrices moved a little this season, mostly because of bean age.\nAsk about brew time early, because cup size is harder to change later.",
+                "table": {
+                  "table_header": [
+                    "Aspect",
+                    "Detail"
+                  ],
+                  "table_content": [
+                    [
+                      "Bloom first",
+                      "Good grind size"
+                    ],
+                    [
+                      "Best bloom",
+                      "Older pour-over brews still hold up well when kettle shape is not a concern."
+                    ],
+                    [
+                      "Cup size",
+                      "Ratio and filter paper are the two points that change the choice."
+                    ],
+                    [
+                      "Cleaning first",
+                      "A good pour-over coffee for two cups needs steady water temperature and simple grind size."
+                    ],
+                    [
+                      "Everyday bloom",
+                      "Try one for a first try before you brew."
+                    ]
+                  ]
+                }
+              },
+              {
+                "type": "gemini_images",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "markdown": "![How to choose a pour-over coffee for light roasts](https://encrypted-tbn1.gstatic.com/images?q=tbn:sample-0025)![How to choose a pour-over coffee for light roasts](https://encrypted-tbn3.gstatic.com/images?q=tbn:sample-0026)![How to choose a pour-over coffee for light roasts](https://encrypted-tbn0.gstatic.com/images?q=tbn:sample-0027)![How to choose a pour-over coffee for light roasts](https://encrypted-tbn3.gstatic.com/images?q=tbn:sample-0028)",
+                "items": [
+                  {
+                    "type": "gemini_images_element",
+                    "url": "https://www.thistlemarket.example/blog/en/2023/09/04/pour-over-coffee-cleaning/",
+                    "alt": "How to choose a pour-over coffee for light roasts",
+                    "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:sample-0025",
+                    "markdown": "![How to choose a pour-over coffee for light roasts](https://encrypted-tbn1.gstatic.com/images?q=tbn:sample-0025)"
+                  },
+                  {
+                    "type": "gemini_images_element",
+                    "url": "https://www.fernyard.example/bean-age-and-kettle-shape/",
+                    "alt": "How to choose a pour-over coffee for light roasts",
+                    "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:sample-0028",
+                    "markdown": "![How to choose a pour-over coffee for light roasts](https://encrypted-tbn3.gstatic.com/images?q=tbn:sample-0028)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

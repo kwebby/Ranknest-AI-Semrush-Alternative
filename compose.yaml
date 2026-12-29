@@ -1,0 +1,46 @@
+# RanknestAI and its crawler in containers:  docker compose up -d --build
+#
+# The app is at http://localhost:7171, from this computer only. There is no login, so never publish the port to other
+# computers. To use another port, set RANKNEST_PORT. Keys can be typed into Settings, or put in .env.local
+# (.env.example lists them).
+name: ranknestai
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${RANKNEST_PORT:-7171}:${RANKNEST_PORT:-7171}"
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      # These describe the container, so they win over .env.local.
+      RANKNEST_CONTAINER: "1"
+      RANKNEST_LISTEN: 0.0.0.0
+      RANKNEST_PORT: ${RANKNEST_PORT:-7171}
+      RANKNEST_HOME: /data
+      RANKNEST_DATA_DIR: ""
+      RANKNEST_CHROME_PATH: /usr/bin/chromium
+      RANKNEST_CHROME_NO_SANDBOX: "1"
+      CRAWL_SERVICE_URL: http://crawler:8800
+      CRAWL_SERVICE_TOKEN: ${CRAWLER_TOKEN:-only-inside-this-network}
+    volumes:
+      - data:/data
+    depends_on:
+      - crawler
+    stop_grace_period: 30s
+
+  # Reads pages with a real browser. Leave it out with:  docker compose up -d --build --no-deps app
+  crawler:
+    build: crawler
+    init: true
+    restart: unless-stopped
+    environment:
+      SIDECAR_ALLOWED_HOSTS: crawler:8800
+      SIDECAR_TOKEN: ${CRAWLER_TOKEN:-only-inside-this-network}
+    shm_size: 1gb
+
+volumes:
+  # Your data. "docker compose down" keeps it. "docker compose down --volumes" deletes it for good.
+  data:

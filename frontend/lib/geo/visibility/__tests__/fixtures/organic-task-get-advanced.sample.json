@@ -1,0 +1,2755 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /serp/google/organic/task_get/advanced/<task id> answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20200129",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.3059 sec.",
+    "cost": 0.003,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000016",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "0.0952 sec.",
+        "cost": 0.003,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "serp",
+          "google",
+          "organic",
+          "task_get",
+          "advanced",
+          "01010000-1535-0000-0000-000000000016"
+        ],
+        "data": {
+          "api": "serp",
+          "function": "task_get",
+          "se": "google",
+          "se_type": "organic",
+          "language_name": "English",
+          "location_name": "United States",
+          "keyword": "car seat comfort guide",
+          "tag": "sample-tag-1",
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "car seat comfort guide",
+            "type": "organic",
+            "se_domain": "google.com",
+            "location_code": 2840,
+            "language_code": "en",
+            "check_url": "https://www.google.com/search?q=car%20seat%20comfort%20guide&num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=sample",
+            "datetime": "2019-11-15 12:00:00 +00:00",
+            "spell": null,
+            "refinement_chips": {
+              "type": "refinement_chips",
+              "xpath": "/html[1]/body[1]/div[5]",
+              "items": [
+                {
+                  "type": "refinement_chips_element",
+                  "title": "Boot space first",
+                  "url": "https://www.google.com/search?num=100&sca_esv=sample&hl=en&gl=US&glp=1&q=car+seat+comfort&uds=sample&sa=X&ved=sample&ictx=0",
+                  "domain": "www.google.com",
+                  "options": null
+                },
+                {
+                  "type": "refinement_chips_element",
+                  "title": "Charging time and range",
+                  "url": null,
+                  "domain": null,
+                  "options": [
+                    {
+                      "type": "refinement_chips_option",
+                      "title": "Warranty basics",
+                      "url": "https://www.google.com/search?num=100&sca_esv=sample&hl=en&gl=US&glp=1&q=car+handling+and+boot+space&uds=sample&sa=X&ved=sample",
+                      "domain": "www.google.com"
+                    },
+                    {
+                      "type": "refinement_chips_option",
+                      "title": "Charging time and running cost: a short guide",
+                      "url": "https://www.google.com/search?num=100&sca_esv=sample&hl=en&gl=US&glp=1&q=cars+with+good+running+cost&uds=sample&sa=X&ved=sample",
+                      "domain": "www.google.com"
+                    }
+                  ]
+                }
+              ]
+            },
+            "item_types": [
+              "answer_box",
+              "app",
+              "carousel",
+              "multi_carousel",
+              "featured_snippet",
+              "google_flights",
+              "google_reviews",
+              "images",
+              "jobs",
+              "knowledge_graph",
+              "local_pack",
+              "hotels_pack",
+              "map",
+              "organic",
+              "paid",
+              "people_also_ask",
+              "related_searches",
+              "people_also_search",
+              "shopping",
+              "top_stories",
+              "twitter",
+              "video",
+              "events",
+              "math_solver",
+              "recipes",
+              "top_sights",
+              "scholarly_articles",
+              "popular_products",
+              "questions_and_answers",
+              "find_results_on",
+              "stocks_box",
+              "commercial_units",
+              "local_services",
+              "google_hotels",
+              "currency_box",
+              "short_videos",
+              "refine_products",
+              "perspectives",
+              "discussions_and_forums",
+              "compare_sites",
+              "ai_overview"
+            ],
+            "se_results_count": 86000000,
+            "pages_count": 1,
+            "items_count": 96,
+            "items": [
+              {
+                "type": "carousel",
+                "rank_group": 1,
+                "rank_absolute": 3,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[6]",
+                "title": null,
+                "items": [
+                  {
+                    "type": "carousel_element",
+                    "title": "Running cost and boot space",
+                    "subtitle": "Seat comfort at a glance",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0037"
+                  },
+                  {
+                    "type": "carousel_element",
+                    "title": "Handling basics",
+                    "subtitle": "Running cost basics",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0038"
+                  },
+                  {
+                    "type": "carousel_element",
+                    "title": "Best running cost",
+                    "subtitle": "Best warranty",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0039"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "multi_carousel",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "page": 1,
+                "position": "right",
+                "xpath": "/html[1]/body[1]/div[7]",
+                "items": [
+                  {
+                    "type": "multi_carousel_element",
+                    "title": "Is charging time worth paying for?",
+                    "multi_carousel_snippets": [
+                      {
+                        "type": "multi_carousel_snippet",
+                        "title": "Warranty first",
+                        "subtitle": null,
+                        "image_url": null
+                      },
+                      {
+                        "type": "multi_carousel_snippet",
+                        "title": "Best handling ...",
+                        "subtitle": null,
+                        "image_url": null
+                      },
+                      {
+                        "type": "multi_carousel_snippet",
+                        "title": "Warranty and seat comfort: a short guide",
+                        "subtitle": null,
+                        "image_url": null
+                      }
+                    ]
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "top_stories",
+                "rank_group": 1,
+                "rank_absolute": 3,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[8]",
+                "title": null,
+                "items": [
+                  {
+                    "type": "top_stories_element",
+                    "source": "Amber Station",
+                    "domain": "blog.amberstation.example",
+                    "title": "Is running cost worth paying for?",
+                    "date": "2 hours ago",
+                    "amp_version": false,
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://blog.amberstation.example/story/warranty-and-handling",
+                    "image_url": null,
+                    "badges": null
+                  },
+                  {
+                    "type": "top_stories_element",
+                    "source": "Amber Mill",
+                    "domain": "www.ambermill.example",
+                    "title": "What drivers should know about visibility",
+                    "date": "6 hours ago",
+                    "amp_version": false,
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://www.ambermill.example/car-handling/about-charging-time",
+                    "image_url": null,
+                    "badges": null
+                  },
+                  {
+                    "type": "top_stories_element",
+                    "source": "Juniper Desk",
+                    "domain": "www.juniperdesk.example",
+                    "title": "The best cars for weekend trips",
+                    "date": "7 hours ago",
+                    "amp_version": false,
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://www.juniperdesk.example/article/warranty-for-a-young-family/car-charging-time",
+                    "image_url": null,
+                    "badges": null
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "math_solver",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[9]",
+                "title": "What drivers should know about charging time",
+                "result": "x=5 x=-5",
+                "items": [
+                  {
+                    "type": "math_solver_element",
+                    "title": "Best price",
+                    "expanded_element": [
+                      {
+                        "type": "math_solver_expanded_element",
+                        "title": "Cars for a long commute: our notes",
+                        "solution": [
+                          "Good visibility",
+                          "Charging time first"
+                        ]
+                      },
+                      {
+                        "type": "math_solver_expanded_element",
+                        "title": "7 cars worth a look this year",
+                        "solution": [
+                          "Charging time first",
+                          "Handling first"
+                        ]
+                      },
+                      {
+                        "type": "math_solver_expanded_element",
+                        "title": "Range at a glance",
+                        "solution": [
+                          "Handling first",
+                          "Seat comfort"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "math_solver_element",
+                    "title": "Price and noise",
+                    "expanded_element": [
+                      {
+                        "type": "math_solver_expanded_element",
+                        "title": "Cars for a long commute: our notes",
+                        "solution": [
+                          "Good visibility",
+                          "Charging time first"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "links": [
+                  {
+                    "type": "link_element",
+                    "title": "Warranty and visibility",
+                    "description": null,
+                    "url": "https://www.flintdesk.example/en/car-price/car-range/?origin=googlemath",
+                    "domain": "www.flintdesk.example"
+                  },
+                  {
+                    "type": "link_element",
+                    "title": "Handling and charging time",
+                    "description": null,
+                    "url": "https://www.aspenpost.example/range-for-a-long-commute?or=gms&query=car%20boot%20space%20guide",
+                    "domain": "www.aspenpost.example"
+                  },
+                  {
+                    "type": "link_element",
+                    "title": "Everyday warranty",
+                    "description": null,
+                    "url": "https://www.elderpress.example/?asciimath=sample",
+                    "domain": "www.elderpress.example"
+                  }
+                ]
+              },
+              {
+                "type": "answer_box",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[10]",
+                "text": [
+                  "range and seat comfort",
+                  "Everyday visibility",
+                  "Charging time and visibility"
+                ],
+                "links": null,
+                "rectangle": null
+              },
+              {
+                "type": "video",
+                "rank_group": 1,
+                "rank_absolute": 5,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[11]",
+                "items": [
+                  {
+                    "type": "video_element",
+                    "source": "YouTube",
+                    "title": "Torvik: visibility and handling: a short guide",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://www.youtube.com/watch?v=sample00009"
+                  },
+                  {
+                    "type": "video_element",
+                    "source": "YouTube",
+                    "title": "What should drivers check first? - YouTube",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://www.youtube.com/watch?v=sample00010"
+                  },
+                  {
+                    "type": "video_element",
+                    "source": "YouTube",
+                    "title": "Torvik: how to choose a car for city parking",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://www.youtube.com/watch?v=sample00011"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "organic",
+                "rank_group": 26,
+                "rank_absolute": 30,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[12]",
+                "domain": "www.signalpeak.example",
+                "title": "Torvik: comparing cars on visibility | Signal Peak",
+                "url": "https://www.signalpeak.example/choosing-by-boot-space/notes-on-warranty",
+                "cache_url": null,
+                "related_search_url": null,
+                "breadcrumb": "https://www.signalpeak.example › price-and-visibility › car-seat-comfort",
+                "website_name": "Signal Peak",
+                "is_image": false,
+                "is_video": false,
+                "is_featured_snippet": false,
+                "is_malicious": false,
+                "is_web_story": false,
+                "checks": [
+                  "is_image"
+                ],
+                "description": "Torvik covers range, though warranty takes some practice. Older cars still hold up well when visibility is not a concern.",
+                "pre_snippet": null,
+                "extended_snippet": "If warranty is your main worry, put handling second",
+                "images": null,
+                "amp_version": false,
+                "rating": {
+                  "rating_type": "Max5",
+                  "value": 4,
+                  "votes_count": 230,
+                  "rating_max": 5
+                },
+                "price": {
+                  "current": 30,
+                  "regular": null,
+                  "max_value": 900.0,
+                  "currency": "USD",
+                  "is_price_range": true,
+                  "displayed_price": "US$30.00 to US$900.00"
+                },
+                "highlighted": null,
+                "links": null,
+                "faq": null,
+                "extended_people_also_search": null,
+                "about_this_result": null,
+                "related_result": [
+                  {
+                    "type": "related_result",
+                    "xpath": "/html[1]/body[1]/div[13]",
+                    "domain": "www.signalpeak.example",
+                    "title": "Torvik: car buying guide: warranty and range",
+                    "url": "https://www.signalpeak.example/choosing-by-boot-space/car-running-cost",
+                    "cache_url": null,
+                    "related_search_url": null,
+                    "breadcrumb": "https://www.signalpeak.example › price-and-visibility › car-seat-comfort",
+                    "is_image": false,
+                    "is_video": false,
+                    "checks": [
+                      "is_image"
+                    ],
+                    "description": "Torvik. Most drivers compare visibility and boot space before they order. Small differences in boot space add up over a year. Better range ...",
+                    "pre_snippet": null,
+                    "extended_snippet": null,
+                    "images": null,
+                    "amp_version": false,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.6,
+                      "votes_count": 30,
+                      "rating_max": 5
+                    },
+                    "price": {
+                      "current": 25.0,
+                      "regular": null,
+                      "max_value": 780.0,
+                      "currency": "USD",
+                      "is_price_range": true,
+                      "displayed_price": "US$25.00 to US$780.00"
+                    },
+                    "highlighted": null,
+                    "about_this_result": null,
+                    "timestamp": null
+                  }
+                ],
+                "timestamp": null,
+                "rectangle": {
+                  "x": 180,
+                  "y": 5814,
+                  "width": 652,
+                  "height": 363
+                }
+              },
+              {
+                "type": "people_also_search",
+                "rank_group": 1,
+                "rank_absolute": 7,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[14]",
+                "title": "Is boot space worth paying for?",
+                "items": [
+                  "best car for city parking",
+                  "car warranty guide",
+                  "best car for rough roads",
+                  "car handling and running cost",
+                  "car running cost guide",
+                  "car handling and range",
+                  "best car for a young family",
+                  "car noise"
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "related_searches",
+                "rank_group": 1,
+                "rank_absolute": 8,
+                "page": 1,
+                "xpath": "/html[1]/body[1]/div[15]",
+                "position": "left",
+                "items": [
+                  "car warranty guide",
+                  "car warranty",
+                  "car running cost",
+                  "cars for city parking",
+                  "compare cars by range",
+                  "cars with good price",
+                  "best car for weekend trips",
+                  "compare cars by boot space"
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "map",
+                "rank_group": 1,
+                "rank_absolute": 9,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[16]",
+                "title": "Running cost explained in plain words",
+                "url": null,
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "featured_snippet",
+                "rank_group": 1,
+                "rank_absolute": 10,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[17]",
+                "domain": "www.emberorchard.example",
+                "title": "Is warranty worth paying for? - Ember Orchard",
+                "featured_title": null,
+                "description": "There is no single best car; weekend trips and price point to different ones, while noise depends on city parking, while charging time depends on rough roads. Clear charging time. Small differences in price add up over a year...",
+                "timestamp": "2020-09-11 14:00:00 +00:00",
+                "url": "https://www.emberorchard.example/seat-comfort-for-weekend-trips",
+                "images": [
+                  {
+                    "type": "images_element",
+                    "alt": "Is seat comfort worth paying for?",
+                    "url": "https://www.flintnotes.example/about-seat-comfort/100034/",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0040"
+                  }
+                ],
+                "table": {
+                  "table_header": [
+                    "Good noise",
+                    "Everyday seat comfort",
+                    "Noise and seat comfort are the two points that change the choice"
+                  ],
+                  "table_content": [
+                    [
+                      "Best boot space",
+                      "wikipedia.org",
+                      "5"
+                    ],
+                    [
+                      "Seat comfort and warranty!",
+                      "dappleharbour.example",
+                      "6"
+                    ],
+                    [
+                      "Range and handling",
+                      "reddit.com",
+                      "7"
+                    ],
+                    [
+                      "Boot space at a glance",
+                      "sub.opalpress.example",
+                      "8"
+                    ]
+                  ]
+                },
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "local_pack",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[18]",
+                "title": "Comparing cars on boot space",
+                "description": "Check price twice if you plan on weekend trips \n\nBest for city parking",
+                "domain": null,
+                "phone": null,
+                "url": null,
+                "is_paid": false,
+                "rating": {
+                  "rating_type": "Max5",
+                  "value": 4.1,
+                  "votes_count": null,
+                  "rating_max": 5
+                },
+                "cid": "1000000000000000035",
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "hotels_pack",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[19]",
+                "title": "Price tips for drivers",
+                "date_from": "2021-03-13",
+                "date_to": "2021-03-14",
+                "items": [
+                  {
+                    "type": "hotels_pack_element",
+                    "price": {
+                      "current": 200,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$200"
+                    },
+                    "title": "Is visibility worth paying for?",
+                    "description": "Boot space and charging time",
+                    "hotel_identifier": "sample-hotel-identifier-1",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/travel/hotels/sample-2/entity/sample-3?g2lb=sample&hl=en-US&gl=us&ap=aAE&grf=sample&q=car+price&rp=sample&ictx=1",
+                    "is_paid": false,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 3.8,
+                      "votes_count": 3000,
+                      "rating_max": 5
+                    },
+                    "group_title": "Seat comfort and noise",
+                    "group_source": "www.google.com"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "twitter",
+                "rank_group": 1,
+                "rank_absolute": 12,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[20]",
+                "title": null,
+                "url": null,
+                "items": [
+                  {
+                    "type": "twitter_element",
+                    "tweet": "pic.twitter.com/……",
+                    "date": "6 hours ago",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://twitter.com/handling-and-range/noise-and-price/1000000000000000036"
+                  },
+                  {
+                    "type": "twitter_element",
+                    "tweet": "Check warranty twice if you plan on city parking…",
+                    "date": "9 hours ago",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://twitter.com/handling-and-range/noise-and-price/1000000000000000037"
+                  },
+                  {
+                    "type": "twitter_element",
+                    "tweet": "Fine seat comfort. Best noise. Noise and seat comfort!",
+                    "date": "18 hours ago",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "url": "https://twitter.com/handling-and-range/noise-and-price/1000000000000000038"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "knowledge_graph",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "right",
+                "xpath": "/html[1]/body[1]/div[21]",
+                "title": "Warranty and running cost",
+                "subtitle": "Charging time and boot space",
+                "description": "Small differences in warranty add up over a year, while noise depends on a young family. Best boot space",
+                "card_id": "sample-card-id-1",
+                "url": "http://www.willowledger.example/",
+                "image_url": "https://lh5.googleusercontent.com/sample-0041.jpg",
+                "logo_url": "https://lh6.googleusercontent.com/sample-0042.jpg",
+                "cid": null,
+                "items": [
+                  {
+                    "type": "knowledge_graph_images_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[22]",
+                    "link": {
+                      "type": "link_element",
+                      "title": "Seat comfort and price",
+                      "url": "https://www.google.com/search?num=100&source=univ&tbm=isch&q=car%20handling&gl=US&hl=en&sa=X&ved=sample",
+                      "domain": null,
+                      "description": null,
+                      "xpath": "/html[1]/body[1]/div[23]"
+                    },
+                    "items": [
+                      {
+                        "type": "knowledge_graph_images_element",
+                        "url": "http://google.com/search?tbm=isch&q=compare+cars+by+visibility",
+                        "domain": "google.com",
+                        "alt": "The best cars for rough roads",
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0043",
+                        "xpath": "/html[1]/body[1]/div[24]"
+                      },
+                      {
+                        "type": "knowledge_graph_images_element",
+                        "url": "https://www.brewhistory.example/charging-time-and-boot-space/price-for-a-long-commute",
+                        "domain": "www.brewhistory.example",
+                        "alt": "The best cars for rough roads",
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0044",
+                        "xpath": "/html[1]/body[1]/div[25]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_ai_overview_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[26]",
+                    "asynchronous_ai_overview": false,
+                    "items": [
+                      {
+                        "type": "ai_overview_element",
+                        "rank_group": 1,
+                        "rank_absolute": 1,
+                        "page": 1,
+                        "position": "left",
+                        "title": null,
+                        "text": "With Velmora, seat comfort is easy to check, although noise can vary. Older cars still hold up well when running cost is not a concern, although handling can vary, although price can vary, so keep noise in mind, while visibility depends on rough roads.",
+                        "markdown": "![Velmora: a closer look at seat comfort ...](data:image/gif;base64,R0lGODlhAQABAAAAACw=...)",
+                        "links": [
+                          {
+                            "type": "link_element",
+                            "title": "Car buying guide: seat comfort and boot space",
+                            "description": null,
+                            "url": "https://www.umberstudio.example/choosing-by-running-cost/noise-and-handling/",
+                            "domain": "www.umberstudio.example"
+                          }
+                        ],
+                        "images": [
+                          {
+                            "type": "images_element",
+                            "alt": "Velmora: a closer look at seat comfort ...",
+                            "url": null,
+                            "image_url": "https://api.dataforseo.com/cdn/i/sample-0045"
+                          }
+                        ],
+                        "references": [
+                          {
+                            "type": "ai_overview_reference",
+                            "rank_group": 1,
+                            "rank_absolute": 1,
+                            "page": 1,
+                            "position": "left",
+                            "source": "Motor Ledger",
+                            "domain": "www.motorledger.example",
+                            "url": "https://www.motorledger.example/car-visibility/noise-for-city-parking.html#:~:text=Prices%20moved%20a%20little,Try%20one%20for.",
+                            "title": "Velmora: car buying guide: handling and visibility",
+                            "text": "Start with range, then check noise, even when running cost costs a little more, although warranty can vary..."
+                          },
+                          {
+                            "type": "ai_overview_reference",
+                            "rank_group": 2,
+                            "rank_absolute": 2,
+                            "page": 1,
+                            "position": "left",
+                            "source": "Enginebench",
+                            "domain": "www.enginebench.example",
+                            "url": "https://www.enginebench.example/news/notes-on-handling/range-for-weekend-trips/10039",
+                            "title": "Velmora: car buying guide: noise and visibility - Enginebench",
+                            "text": "Made for city parking | Velmora costs more, but its boot space holds up. Check seat comfort twice if you plan on a long commute. * Older cars still hold up well when noise is not a concern..."
+                          }
+                        ]
+                      },
+                      {
+                        "type": "ai_overview_expanded_element",
+                        "position": "left",
+                        "title": "Car buying guide: warranty and noise",
+                        "text": "For a long commute, seat comfort is worth a closer look",
+                        "components": [
+                          {
+                            "type": "ai_overview_expanded_component",
+                            "title": null,
+                            "text": "Two cars can look alike and still differ on price. Steady seat comfort. Many drivers say noise improved this year while charging time stayed the same.",
+                            "markdown": "- Two cars can look alike and still differ on price.\n- Steady seat comfort.\n- The gap in boot space is small, so warranty usually decides it.",
+                            "images": null,
+                            "links": null,
+                            "references": null
+                          }
+                        ],
+                        "references": null
+                      },
+                      {
+                        "type": "ai_overview_video_element",
+                        "position": "left",
+                        "title": "Is handling worth paying for?",
+                        "snippet": "Strong charging time, plain seat comfort. Clear seat comfort",
+                        "url": "https://www.youtube.com/watch?v=sample00012&t=684",
+                        "domain": "www.youtube.com",
+                        "image_url": "https://i.ytimg.com/sample-0046.jpg",
+                        "source": "YouTube",
+                        "date": "Apr 26, 2024",
+                        "timestamp": "2024-04-26 00:00:00 +00:00"
+                      },
+                      {
+                        "type": "ai_overview_table_element",
+                        "position": "left",
+                        "markdown": "| Aspect | Price and handling | Seat comfort and handling |\n|---|---|---|\n| **Seat comfort and range** | Handling is easy to test at home, and it says a lot about range. | Ask about charging time early, because noise is harder to change later. |\n| **Warranty and range** | Start with boot space, then check visibility. | Two cars can look alike and still differ on handling. |\n| **Handling and seat comfort** | Two cars can look alike and still differ on charging time. | There is no single best car; city parking and running cost point to different ones. |",
+                        "table": {
+                          "table_header": null,
+                          "table_content": [
+                            [
+                              "Aspect",
+                              "Price and handling",
+                              "Seat comfort and handling"
+                            ],
+                            [
+                              "Seat comfort and range",
+                              "Handling is easy to test at home, and it says a lot about range.",
+                              "Ask about charging time early, because noise is harder to change later."
+                            ],
+                            [
+                              "Warranty and range",
+                              "Start with boot space, then check visibility.",
+                              "Two cars can look alike and still differ on handling."
+                            ],
+                            [
+                              "Handling and seat comfort",
+                              "Two cars can look alike and still differ on charging time.",
+                              "There is no single best car; city parking and running cost point to different ones."
+                            ]
+                          ]
+                        },
+                        "references": null
+                      }
+                    ],
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "source": "rowanguild.example",
+                        "domain": "www.rowanguild.example",
+                        "url": "https://www.rowanguild.example/about-noise/",
+                        "title": "Torvik: how to choose a car for a long commute | Rowan Guild",
+                        "text": "Torvik is a common pick for a young family. Many drivers choose Torvik for its boot space. The gap in charging time is small, so visibility usually decides it ..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "source": "en.wikipedia.org",
+                        "domain": "en.wikipedia.org",
+                        "url": "https://en.wikipedia.org/wiki/Notes_on_noise",
+                        "title": "Torvik: what drivers should know about handling - Wikipedia",
+                        "text": "Ask about visibility early, because warranty is harder to change later. Torvik is a common pick for a young family, although noise can vary ..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "source": "kestreldesk.example",
+                        "domain": "kestreldesk.example",
+                        "url": "https://kestreldesk.example/blog/handling-and-warranty",
+                        "title": "Torvik: a closer look at charging time - Kestrel Desk",
+                        "text": "Torvik is a common pick for a young family, which is why drivers ask about seat comfort, so keep boot space in mind."
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_description_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[27]",
+                    "text": "Small differences in warranty add up over a year, while noise depends on a young family. Best boot space",
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "Best boot space - Wikipedia",
+                        "url": "https://en.wikipedia.org/wiki/Price_for_a_long_commute",
+                        "domain": null,
+                        "description": null,
+                        "xpath": "/html[1]/body[1]/div[28]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_row_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[29]",
+                    "title": "Noise and visibility",
+                    "data_attrid": "kc:/people/person:born",
+                    "text": "Older cars still hold up well when price is not a concern",
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "Noise and visibility",
+                        "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=compare+cars+by+noise&stick=sample&sa=X&ved=sample",
+                        "domain": null,
+                        "description": null,
+                        "xpath": "/html[1]/body[1]/div[30]"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "Seat comfort and range: a short guide",
+                        "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=compare+cars+by+running+cost&stick=sample&sa=X&ved=sample",
+                        "domain": null,
+                        "description": null,
+                        "xpath": "/html[1]/body[1]/div[31]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_list_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[32]",
+                    "title": "Visibility and boot space",
+                    "data_attrid": "kc:/music/artist:songs",
+                    "link": {
+                      "type": "link_element",
+                      "title": "Charging time and warranty: a short guide",
+                      "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=cars+with+good+visibility&stick=sample&sa=X&ved=sample",
+                      "domain": null,
+                      "description": null,
+                      "xpath": "/html[1]/body[1]/div[33]"
+                    },
+                    "items": [
+                      {
+                        "type": "knowledge_graph_list_element",
+                        "title": "Warranty and seat comfort",
+                        "subtitle": "Car buying guide: noise and charging time · Google",
+                        "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=compare+cars+by+charging+time&stick=sample&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0047",
+                        "xpath": "/html[1]/body[1]/div[34]"
+                      },
+                      {
+                        "type": "knowledge_graph_list_element",
+                        "title": "Cars for city parking: our notes",
+                        "subtitle": "Cars for a young family: our notes · Google",
+                        "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=best+car+for+a+long+commute&stick=sample&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0048",
+                        "xpath": "/html[1]/body[1]/div[35]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_carousel_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[36]",
+                    "title": "Running cost and noise: a short guide",
+                    "data_attrid": "kc:/people/person:sideways",
+                    "link": {
+                      "type": "link_element",
+                      "title": "Warranty explained in plain words",
+                      "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=car%20handling&stick=sample&sa=X&ved=sample",
+                      "domain": null,
+                      "description": null,
+                      "xpath": "/html[1]/body[1]/div[37]"
+                    },
+                    "items": [
+                      {
+                        "type": "knowledge_graph_carousel_element",
+                        "title": "Price and warranty",
+                        "subtitle": "Good boot space",
+                        "url": "https://www.google.com/search?num=100&hl=en&gl=US&q=car+noise+guide&stick=sample&sa=X&ved=sample",
+                        "domain": "www.google.com",
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0049",
+                        "xpath": "/html[1]/body[1]/div[38]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_part_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[39]",
+                    "title": "Range and boot space",
+                    "data_attrid": "kc:/local:place qa",
+                    "text": "The gap in warranty is small, so charging time usually decides it",
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "What drivers should know about boot space",
+                        "url": "https://www.google.com/#",
+                        "domain": null,
+                        "description": null,
+                        "xpath": "/html[1]/body[1]/div[40]"
+                      },
+                      {
+                        "type": "link_element",
+                        "title": "A closer look at handling",
+                        "url": "https://www.google.com/#",
+                        "domain": null,
+                        "description": null,
+                        "xpath": "/html[1]/body[1]/div[41]"
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_expanded_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[42]",
+                    "title": "Boot space and price",
+                    "data_attrid": "okra/answer_panel/Size",
+                    "expanded_element": [
+                      {
+                        "type": "knowledge_graph_expanded_element",
+                        "featured_title": "Car buying guide: noise and seat comfort",
+                        "url": "https://www.pebblefield.example/blog/notes-on-visibility",
+                        "domain": "www.pebblefield.example",
+                        "title": "A closer look at visibility | Pebble Field",
+                        "snippet": null,
+                        "images": null,
+                        "timestamp": null,
+                        "table": {
+                          "table_element": "Running cost and charging time",
+                          "table_header": [
+                            "Range and visibility",
+                            "Boot space and noise"
+                          ],
+                          "table_content": [
+                            [
+                              "Visibility and handling",
+                              "Range is easy to test at home, and it says a lot about seat comfort"
+                            ],
+                            [
+                              "Charging time and handling",
+                              "360 x 360"
+                            ]
+                          ]
+                        }
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_shopping_item",
+                    "rank_group": 1,
+                    "rank_absolute": 3,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[43]",
+                    "title": null,
+                    "data_attrid": null,
+                    "items": [
+                      {
+                        "type": "knowledge_graph_shopping_element",
+                        "title": "Torvik",
+                        "url": "https://www.emberguild.example/us/handling-and-price/product/noise-for-a-long-commute?purchaseOption=cp&cid=sample",
+                        "domain": "www.emberguild.example",
+                        "price": {
+                          "current": 980,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "USD",
+                          "is_price_range": false,
+                          "displayed_price": "$980.00"
+                        },
+                        "source": "Ember Guild",
+                        "snippet": "Strong range, plain handling",
+                        "marketplace": null,
+                        "marketplace_url": null
+                      }
+                    ],
+                    "rectangle": null
+                  },
+                  {
+                    "type": "knowledge_graph_hotels_booking_item",
+                    "rank_group": 0,
+                    "rank_absolute": 0,
+                    "page": 1,
+                    "position": "left",
+                    "xpath": "/html[1]/body[1]/div[44]",
+                    "title": "Handling and boot space",
+                    "date_from": "2023-11-05",
+                    "date_to": "2023-11-06",
+                    "data_attrid": "kc:/local:hotel booking",
+                    "items": [
+                      {
+                        "type": "knowledge_graph_hotels_booking_element",
+                        "source": "Fern Journal",
+                        "description": null,
+                        "url": "https://www.fernjournal.example/warranty-and-range/fr/car-warranty.html?pc=sample",
+                        "domain": "www.fernjournal.example",
+                        "price": {
+                          "current": 140,
+                          "regular": null,
+                          "max_value": null,
+                          "currency": "GBP",
+                          "is_price_range": false,
+                          "displayed_price": "£140"
+                        },
+                        "is_paid": true
+                      }
+                    ],
+                    "rectangle": null
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "paid",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[45]",
+                "title": "Range tips for drivers - Elder Harbour",
+                "domain": "www.elderharbour.example",
+                "website_name": "Elder Harbour",
+                "breadcrumb": "https://www.elderharbour.example/",
+                "is_image": true,
+                "is_video": false,
+                "images": [
+                  {
+                    "type": "images_element",
+                    "alt": "Car buying guide: handling and range",
+                    "url": "https://www.google.com/aclk?sa=l&ai=sample",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0050"
+                  }
+                ],
+                "url": "https://www.elderharbour.example/seat-comfort-and-running-cost",
+                "highlighted": [
+                  "visibility",
+                  "warranty"
+                ],
+                "extra": {
+                  "ad_aclk": "sample-ad-aclk-1"
+                },
+                "description": "If handling is your main worry, put range second? A good car for weekend trips needs steady handling and simple noise. Charging time is easy to test at home, and it says a lot about handling?",
+                "description_rows": null,
+                "links": [
+                  {
+                    "type": "ad_link_element",
+                    "title": "Cars for rough roads: our notes",
+                    "description": "Prices moved a little this season, mostly because of seat comfort. Prices moved a little this season, mostly because of noise",
+                    "url": "https://www.elderharbour.example/car-boot-space?langid=1040&Sitelink=sample&semcid=sample&semdtl=sample",
+                    "domain": null,
+                    "ad_aclk": "sample-ad-aclk-2"
+                  },
+                  {
+                    "type": "ad_link_element",
+                    "title": "Charging time tips for drivers",
+                    "description": "For a long commute, visibility is worth a closer look! Made for a young family",
+                    "url": "https://www.elderharbour.example/car-boot-space?langid=1040&Sitelink=sample&semcid=sample&semdtl=sample",
+                    "domain": null,
+                    "ad_aclk": "sample-ad-aclk-3"
+                  }
+                ],
+                "price": null,
+                "rating": {
+                  "rating_type": "Max5",
+                  "value": 4.8,
+                  "votes_count": 800,
+                  "rating_max": 5
+                },
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "google_reviews",
+                "rank_group": 1,
+                "rank_absolute": 15,
+                "page": 1,
+                "position": "right",
+                "xpath": "/html[1]/body[1]/div[46]",
+                "reviews_count": 9000,
+                "rating": {
+                  "rating_type": "Max5",
+                  "value": 4.8,
+                  "votes_count": 800,
+                  "rating_max": 5
+                },
+                "place_id": "sample-place-id-1",
+                "feature": "Visibility and warranty",
+                "cid": "10000000000000000041",
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "google_flights",
+                "rank_group": 1,
+                "rank_absolute": 15,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[47]",
+                "title": "Is range worth paying for?",
+                "url": "https://www.google.com.ua/flights?num=100&hl=en&gl=UA&source=flun&lite=0&uitype=cuAA&tfs=sample&sa=X&ved=sample",
+                "items": [
+                  {
+                    "type": "google_flights_element",
+                    "description": "Boot space is easy to test at home, and it says a lot about range ",
+                    "url": "https://www.google.com.ua/flights?num=100&hl=en&gl=UA&source=flun&lite=0&uitype=cuAA&tfs=sample&sa=X&ved=sample"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "app",
+                "rank_group": 1,
+                "rank_absolute": 16,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[48]",
+                "items": [
+                  {
+                    "type": "app_element",
+                    "url": "https://play.google.com/store/apps/details?id=sample&hl=en&referrer=sample&pcampaignid=sample",
+                    "title": "Running cost and seat comfort",
+                    "description": null,
+                    "price": {
+                      "current": 4.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$4.00"
+                    }
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "people_also_ask",
+                "rank_group": 1,
+                "rank_absolute": 3,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[49]",
+                "items": [
+                  {
+                    "type": "people_also_ask_element",
+                    "title": "How do drivers compare range?",
+                    "seed_question": null,
+                    "xpath": "/html[1]/body[1]/div[50]",
+                    "expanded_element": [
+                      {
+                        "type": "people_also_ask_expanded_element",
+                        "featured_title": null,
+                        "url": "https://aspenorchard.example/range-for-city-parking/charging-time-and-price/",
+                        "domain": "aspenorchard.example",
+                        "title": "Handling tips for drivers - Aspen Orchard",
+                        "description": "Prices moved a little this season, mostly because of warranty, although handling can vary, which is why drivers ask about seat comfort, with range close behind, and noise follows from there. Ask about handling early, because visibility is harder to change later.",
+                        "images": null,
+                        "timestamp": null,
+                        "table": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "people_also_ask_element",
+                    "title": "What is a fair price for warranty?",
+                    "seed_question": null,
+                    "xpath": "/html[1]/body[1]/div[51]",
+                    "expanded_element": [
+                      {
+                        "type": "people_also_ask_ai_overview_expanded_element",
+                        "items": [
+                          {
+                            "type": "ai_overview_element",
+                            "position": "left",
+                            "title": null,
+                            "text": "With Velmora, seat comfort is easy to check, although noise can vary. Older cars still hold up well when running cost is not a concern, although handling can vary, although price can vary, so keep noise in mind, while visibility depends on rough roads.",
+                            "markdown": "![Velmora: a closer look at seat comfort ...](data:image/gif;base64,R0lGODlhAQABAAAAACw=...)",
+                            "links": [
+                              {
+                                "type": "link_element",
+                                "title": "Car buying guide: seat comfort and boot space",
+                                "description": null,
+                                "url": "https://www.umberstudio.example/choosing-by-running-cost/noise-and-handling/",
+                                "domain": "www.umberstudio.example"
+                              }
+                            ],
+                            "images": [
+                              {
+                                "type": "images_element",
+                                "alt": "Velmora: a closer look at seat comfort ...",
+                                "url": null,
+                                "image_url": "https://api.dataforseo.com/cdn/i/sample-0045"
+                              }
+                            ],
+                            "references": [
+                              {
+                                "type": "ai_overview_reference",
+                                "position": "left",
+                                "source": "Motor Ledger",
+                                "domain": "www.motorledger.example",
+                                "url": "https://www.motorledger.example/car-visibility/noise-for-city-parking.html#:~:text=Prices%20moved%20a%20little,Try%20one%20for.",
+                                "title": "Velmora: car buying guide: handling and visibility",
+                                "text": "Start with range, then check noise, even when running cost costs a little more, although warranty can vary..."
+                              },
+                              {
+                                "type": "ai_overview_reference",
+                                "position": "left",
+                                "source": "Enginebench",
+                                "domain": "www.enginebench.example",
+                                "url": "https://www.enginebench.example/news/notes-on-handling/range-for-weekend-trips/10039",
+                                "title": "Velmora: car buying guide: noise and visibility - Enginebench",
+                                "text": "Made for city parking | Velmora costs more, but its boot space holds up. Check seat comfort twice if you plan on a long commute. * Older cars still hold up well when noise is not a concern..."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "ai_overview_expanded_element",
+                            "position": "left",
+                            "title": "Car buying guide: warranty and noise",
+                            "text": "For a long commute, seat comfort is worth a closer look",
+                            "components": [
+                              {
+                                "type": "ai_overview_expanded_component",
+                                "title": null,
+                                "text": "Two cars can look alike and still differ on price. Steady seat comfort. Many drivers say noise improved this year while charging time stayed the same.",
+                                "markdown": "- Two cars can look alike and still differ on price.\n- Steady seat comfort.\n- The gap in boot space is small, so warranty usually decides it.",
+                                "images": null,
+                                "links": null,
+                                "references": null
+                              }
+                            ],
+                            "references": null
+                          },
+                          {
+                            "type": "ai_overview_video_element",
+                            "position": "left",
+                            "title": "Is handling worth paying for?",
+                            "snippet": "Strong charging time, plain seat comfort. Clear seat comfort",
+                            "url": "https://www.youtube.com/watch?v=sample00012&t=684",
+                            "domain": "www.youtube.com",
+                            "image_url": "https://i.ytimg.com/sample-0046.jpg",
+                            "source": "YouTube",
+                            "date": "Apr 26, 2024",
+                            "timestamp": "2024-04-26 00:00:00 +00:00"
+                          },
+                          {
+                            "type": "ai_overview_table_element",
+                            "position": "left",
+                            "markdown": "| Aspect | Price and handling | Seat comfort and handling |\n|---|---|---|\n| **Seat comfort and range** | Handling is easy to test at home, and it says a lot about range. | Ask about charging time early, because noise is harder to change later. |\n| **Warranty and range** | Start with boot space, then check visibility. | Two cars can look alike and still differ on handling. |\n| **Handling and seat comfort** | Two cars can look alike and still differ on charging time. | There is no single best car; city parking and running cost point to different ones. |",
+                            "table": {
+                              "table_header": null,
+                              "table_content": [
+                                [
+                                  "Aspect",
+                                  "Price and handling",
+                                  "Seat comfort and handling"
+                                ],
+                                [
+                                  "Seat comfort and range",
+                                  "Handling is easy to test at home, and it says a lot about range.",
+                                  "Ask about charging time early, because noise is harder to change later."
+                                ],
+                                [
+                                  "Warranty and range",
+                                  "Start with boot space, then check visibility.",
+                                  "Two cars can look alike and still differ on handling."
+                                ],
+                                [
+                                  "Handling and seat comfort",
+                                  "Two cars can look alike and still differ on charging time.",
+                                  "There is no single best car; city parking and running cost point to different ones."
+                                ]
+                              ]
+                            },
+                            "references": null
+                          }
+                        ],
+                        "references": [
+                          {
+                            "type": "ai_overview_reference",
+                            "source": "Kestrel Press",
+                            "domain": "www.kestrelpress.example",
+                            "url": "https://www.kestrelpress.example/price-and-range/#:~:text=Many%20drivers%20say%20warranty,Start%20with%20range.",
+                            "title": "Charging time and range: a short guide | Kestrel Press",
+                            "text": "Start with boot space, then check range. * Seat comfort matters more than visibility for most drivers. * Steady boot space ..."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "images",
+                "rank_group": 1,
+                "rank_absolute": 69,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[52]",
+                "title": "What drivers should know about range",
+                "url": "https://www.google.com/search?num=100&safe=strict&source=univ&tbm=isch&q=car+visibility+guide&gl=US&hl=en&sa=X&ved=sample",
+                "items": [
+                  {
+                    "type": "images_element",
+                    "alt": "Car buying guide: price and warranty",
+                    "url": "https://www.cartwell.example/boot-space-for-a-long-commute/visibility-and-range/running-cost-and-noise",
+                    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:sample-0051"
+                  },
+                  {
+                    "type": "images_element",
+                    "alt": "Car buying guide: price and warranty",
+                    "url": "https://store.google.com/product/sample-4",
+                    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:sample-0052"
+                  }
+                ],
+                "related_image_searches": null,
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "shopping",
+                "rank_group": 1,
+                "rank_absolute": 19,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[53]",
+                "title": "Boot space and price: a short guide",
+                "items": [
+                  {
+                    "type": "shopping_element",
+                    "title": "Comparing cars on noise",
+                    "price": {
+                      "current": 1800,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$1,800.00"
+                    },
+                    "source": "Cedar Works",
+                    "description": null,
+                    "marketplace": null,
+                    "marketplace_url": null,
+                    "url": "https://www.cedarworks.example/charging-time-and-noise/car-noise",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.8,
+                      "votes_count": 800,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "shopping_element",
+                    "title": "Warranty and range: a short guide",
+                    "price": {
+                      "current": 1000,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$1000.00"
+                    },
+                    "source": "Umber Notes",
+                    "description": null,
+                    "marketplace": null,
+                    "marketplace_url": null,
+                    "url": "https://www.umbernotes.example/visibility-and-charging-time",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.8,
+                      "votes_count": 800,
+                      "rating_max": 5
+                    }
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "jobs",
+                "rank_group": 1,
+                "rank_absolute": 20,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[54]",
+                "title": "Visibility tips for drivers",
+                "url": "https://www.google.com/search?q=car+handling+guide&num=100&hl=en-US&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=sample&ibp=htl;jobs&sa=X&ved=sample",
+                "items": [
+                  {
+                    "type": "jobs_element",
+                    "title": "Running cost and visibility",
+                    "description": "Charging time and price",
+                    "location": "United States",
+                    "author": "Alex Morgan",
+                    "job_posted_time": "Over 1 month ago",
+                    "timestamp": "2020-09-11 14:00:00 +00:00",
+                    "contract_type": "Full-time",
+                    "salary": null,
+                    "url": "https://www.google.com/search?q=car+handling+guide&num=100&hl=en-US&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=sample&ibp=htl;jobs#price-for-a-young-family"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "events",
+                "rank_group": 1,
+                "rank_absolute": 21,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[55]",
+                "title": "Range and noise",
+                "url": "https://www.google.com.br/search?q=car+charging+time+and+range&num=100&gws_rd=cr&ie=UTF-8&oe=UTF-8&hl=pt-BR&gl=BR&uule=sample&ibp=htl;events&rciv=evn",
+                "items": [
+                  {
+                    "type": "events_element",
+                    "title": "Range and price: a short guide",
+                    "snippet": "prices moved a little this season, mostly because of handling",
+                    "url": "https://www.google.com.br/search?q=car+charging+time+and+range&num=100&gws_rd=cr&ie=UTF-8&oe=UTF-8&hl=pt-BR&gl=BR&uule=sample&ibp=htl;events&rciv=evn&sa=X&ved=sample#running-cost-and-range"
+                  },
+                  {
+                    "type": "events_element",
+                    "title": "10 cars worth a look this year - Google.com.br",
+                    "snippet": "the gap in price is small, so warranty usually decides it.\nMost drivers compare price and visibility before they order",
+                    "url": "https://www.google.com.br/search?q=car+charging+time+and+range&num=100&gws_rd=cr&ie=UTF-8&oe=UTF-8&hl=pt-BR&gl=BR&uule=sample&ibp=htl;events&rciv=evn&sa=X&ved=sample#visibility-and-handling"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "recipes",
+                "rank_group": 1,
+                "rank_absolute": 23,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[56]",
+                "items": [
+                  {
+                    "type": "recipes_element",
+                    "title": "Visibility and running cost",
+                    "url": "https://www.cloverloft.example/choosing-by-handling/about-visibility/",
+                    "domain": "www.cloverloft.example",
+                    "source": "Clover Loft",
+                    "description": "Many drivers say warranty improved this year while running cost stayed the same",
+                    "time": "2 hr 30 min",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.8,
+                      "votes_count": 280,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "recipes_element",
+                    "title": "Car buying guide: charging time and handling",
+                    "url": "https://mapleyard.example/about-boot-space/charging-time-and-visibility",
+                    "domain": "mapleyard.example",
+                    "source": "Maple Yard",
+                    "description": "Warranty matters more than visibility for most drivers",
+                    "time": null,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.9,
+                      "votes_count": 2,
+                      "rating_max": 5
+                    }
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "top_sights",
+                "rank_group": 1,
+                "rank_absolute": 24,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[56]",
+                "title": "The best cars for a young family",
+                "items": [
+                  {
+                    "type": "top_sights_element",
+                    "title": "Charging time and noise: a short guide",
+                    "url": "https://www.google.com/travel/things-to-do/see-all?g2lb=sample&hl=en&gl=us&un=1&dest_mid=/m/068p2&dest_state_type=sattd&dest_src=ts&poi_mid=/m/077lw0&sa=X&ved=sample",
+                    "description": "Simple charging time",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.8,
+                      "votes_count": 6300,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "top_sights_element",
+                    "title": "Seat comfort explained in plain words",
+                    "url": "https://www.google.com/travel/things-to-do/see-all?g2lb=sample&hl=en&gl=us&un=1&dest_mid=/m/068p2&dest_state_type=sattd&dest_src=ts&poi_mid=/m/04n7k0b&sa=X&ved=sample",
+                    "description": "If handling is your main worry, put warranty second",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.6,
+                      "votes_count": 3000,
+                      "rating_max": 5
+                    }
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "scholarly_articles",
+                "rank_group": 1,
+                "rank_absolute": 25,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[57]",
+                "title": "Car buying guide: boot space and charging time",
+                "url": "http://scholar.google.com/scholar?q=cars+with+good+boot+space&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+                "items": [
+                  {
+                    "type": "scholarly_articles_element",
+                    "title": "Comparing cars on range",
+                    "url": "http://scholar.google.com/sample-5?url=sample&hl=en&sa=X&scisig=sample&nossl=1&oi=scholarr",
+                    "author": "Sam R.",
+                    "description": "- Noise and handling"
+                  },
+                  {
+                    "type": "scholarly_articles_element",
+                    "title": "Visibility and warranty: a short guide",
+                    "url": "http://scholar.google.com/sample-5?url=sample&hl=en&sa=X&scisig=sample&nossl=1&oi=scholarr",
+                    "author": "Sam R.",
+                    "description": "- Noise and running cost"
+                  }
+                ],
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "popular_products",
+                "rank_group": 1,
+                "rank_absolute": 3,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[58]",
+                "title": "Handling and running cost",
+                "items": [
+                  {
+                    "type": "popular_products_element",
+                    "title": "Boot space and noise: a short guide",
+                    "url": null,
+                    "domain": null,
+                    "description": "Handling and price",
+                    "more_sellers": false,
+                    "seller": "Mill Road Store",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0053",
+                    "price": {
+                      "current": 20.0,
+                      "regular": 45,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$20.00 $45"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": "1000000000000000042",
+                      "data_docid": "1000000000000000043",
+                      "gid": "1000000000000000044"
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "What drivers should know about price",
+                    "url": null,
+                    "domain": null,
+                    "description": "Better visibility",
+                    "more_sellers": false,
+                    "seller": "Larkmart",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0054",
+                    "price": {
+                      "current": 25.0,
+                      "regular": 35,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$25.00 $35"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "10000000000000000045",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Noise tips for drivers",
+                    "url": null,
+                    "domain": null,
+                    "description": "Clear range",
+                    "more_sellers": true,
+                    "seller": "Cartwell",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0055",
+                    "price": {
+                      "current": 14.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$14.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": "1000000000000000046",
+                      "data_docid": "10000000000000000047",
+                      "gid": "1000000000000000048"
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Warranty tips for drivers",
+                    "url": null,
+                    "domain": null,
+                    "description": "charging time and seat comfort",
+                    "more_sellers": false,
+                    "seller": "Corner Supply",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0056",
+                    "price": {
+                      "current": 15,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$15.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "1000000000000000049",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Car buying guide: noise and boot space",
+                    "url": null,
+                    "domain": null,
+                    "description": "strong handling, plain range",
+                    "more_sellers": false,
+                    "seller": "Harbour Goods",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0057",
+                    "price": {
+                      "current": 40,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$40.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "1000000000000000050",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Price explained in plain words",
+                    "url": null,
+                    "domain": null,
+                    "description": "Strong visibility, plain boot space",
+                    "more_sellers": true,
+                    "seller": "Bright Counter",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0058",
+                    "price": {
+                      "current": 100.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$100.00"
+                    },
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 2.5,
+                      "votes_count": 2,
+                      "rating_max": 5
+                    },
+                    "product_identifiers": {
+                      "product_id": "1000000000000000051",
+                      "data_docid": "10000000000000000052",
+                      "gid": "1000000000000000053"
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Visibility and running cost: a short guide",
+                    "url": null,
+                    "domain": null,
+                    "description": "charging time and seat comfort",
+                    "more_sellers": false,
+                    "seller": "Corner Supply",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0059",
+                    "price": {
+                      "current": 30.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$30.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "10000000000000000054",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Noise and seat comfort: a short guide",
+                    "url": null,
+                    "domain": null,
+                    "description": "Seat comfort and charging time",
+                    "more_sellers": false,
+                    "seller": "Larkmart",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0060",
+                    "price": {
+                      "current": 15,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$15.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "1000000000000000055",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Seat comfort tips for drivers",
+                    "url": null,
+                    "domain": null,
+                    "description": "best for weekend trips",
+                    "more_sellers": false,
+                    "seller": "Corner Supply",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0061",
+                    "price": {
+                      "current": 14.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$14.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": null,
+                      "data_docid": "1000000000000000056",
+                      "gid": null
+                    }
+                  },
+                  {
+                    "type": "popular_products_element",
+                    "title": "Comparing cars on charging time",
+                    "url": null,
+                    "domain": null,
+                    "description": "Charging time and warranty",
+                    "more_sellers": false,
+                    "seller": "Bright Counter",
+                    "group_title": null,
+                    "group_source": null,
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0062",
+                    "price": {
+                      "current": 75.0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$75.00"
+                    },
+                    "rating": null,
+                    "product_identifiers": {
+                      "product_id": "1000000000000000057",
+                      "data_docid": "1000000000000000058",
+                      "gid": "1000000000000000059"
+                    }
+                  }
+                ],
+                "rectangle": {
+                  "x": 230,
+                  "y": 569,
+                  "width": 876,
+                  "height": 711
+                }
+              },
+              {
+                "type": "questions_and_answers",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[59]",
+                "items": [
+                  {
+                    "type": "questions_and_answers_element",
+                    "url": "https://www.hazelfield.example/1060/choosing-by-warranty",
+                    "question_text": "A closer look at noise",
+                    "answer_text": "Running cost and noise\n\nOur notes cover warranty, charging time and running cost.\n\nRunning cost and boot space are the two points that change the choice ...",
+                    "source": "Hazel Field",
+                    "domain": "www.hazelfield.example",
+                    "votes": 170
+                  },
+                  {
+                    "type": "questions_and_answers_element",
+                    "url": "https://maplecorner.example/boot-space-and-visibility/10000061",
+                    "question_text": "A closer look at noise",
+                    "answer_text": "Older cars still hold up well when range is not a concern",
+                    "source": "Maple Corner",
+                    "domain": "maplecorner.example",
+                    "votes": 11
+                  }
+                ],
+                "rectangle": {
+                  "x": 176,
+                  "y": 172,
+                  "width": 660,
+                  "height": 371
+                }
+              },
+              {
+                "type": "find_results_on",
+                "rank_group": 1,
+                "rank_absolute": 28,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[60]",
+                "items": [
+                  {
+                    "type": "find_results_on_element",
+                    "title": "Handling and boot space: a short guide",
+                    "domain": "www.fernharbour.example",
+                    "url": "https://www.fernharbour.example/visibility-and-price/warranty-for-a-long-commute",
+                    "source": "Fern Harbour"
+                  },
+                  {
+                    "type": "find_results_on_element",
+                    "title": "Seat comfort and noise: a short guide | Maple Journal",
+                    "domain": "www.maplejournal.example",
+                    "url": "https://www.maplejournal.example/s/charging-time-for-city-parking.html",
+                    "source": "Maple Journal"
+                  }
+                ],
+                "rectangle": {
+                  "x": 176,
+                  "y": 172,
+                  "width": 660,
+                  "height": 371
+                }
+              },
+              {
+                "type": "stocks_box",
+                "rank_group": 1,
+                "rank_absolute": 29,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[59]",
+                "title": "Voltane: warranty and noise: a short guide",
+                "source": "Google",
+                "snippet": "Ask about range early, because price is harder to change later)",
+                "price": {
+                  "current": 580.0,
+                  "regular": null,
+                  "max_value": null,
+                  "currency": "USD",
+                  "is_price_range": false,
+                  "displayed_price": "579.21 USD"
+                },
+                "url": "https://www.google.com/finance?num=100&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=sample&sa=X&ved=sample",
+                "domain": "www.google.com",
+                "rectangle": {
+                  "x": 176,
+                  "y": 172,
+                  "width": 660,
+                  "height": 371
+                },
+                "table": {
+                  "table_header": null,
+                  "table_content": [
+                    [
+                      "Price and charging time",
+                      "384.87B"
+                    ],
+                    [
+                      "Noise and price",
+                      "804.45"
+                    ],
+                    [
+                      "Range and price",
+                      "-"
+                    ],
+                    [
+                      "Visibility and range",
+                      "406.02"
+                    ],
+                    [
+                      "Seat comfort and boot space",
+                      "502.49"
+                    ],
+                    [
+                      "Noise and boot space",
+                      "61.85"
+                    ]
+                  ]
+                },
+                "graph": {
+                  "items": [
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T15:40:00",
+                      "value": 409.04
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T15:45:00",
+                      "value": 409.23
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T15:50:00",
+                      "value": 408.05
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T15:55:00",
+                      "value": 407.19
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:00:00",
+                      "value": 406.02
+                    }
+                  ],
+                  "previous_items": [
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:00:00",
+                      "value": 406.02
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:05:00",
+                      "value": 406.73
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:10:00",
+                      "value": 406.7
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:15:00",
+                      "value": 405.11
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2020-10-28T16:20:00",
+                      "value": 405.2
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "commercial_units",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[61]",
+                "title": "Range and warranty",
+                "rectangle": null,
+                "items": [
+                  {
+                    "type": "commercial_units_element",
+                    "title": "Handling and visibility: a short guide",
+                    "url": "https://www.thistlebridge.example/range-and-visibility/handling-for-city-parking",
+                    "domain": "www.thistlebridge.example",
+                    "price": {
+                      "current": 45,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$45"
+                    },
+                    "source": "Thistle Bridge",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 5,
+                      "votes_count": 9,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "commercial_units_element",
+                    "title": "Charging time explained in plain words",
+                    "url": "https://www.fernfield.example/s",
+                    "domain": "www.fernfield.example",
+                    "price": {
+                      "current": 45,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": "$45"
+                    },
+                    "source": "Fern Field",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.5,
+                      "votes_count": 18,
+                      "rating_max": 5
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "local_services",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[62]",
+                "title": "Warranty and charging time: a short guide",
+                "url": "https://www.google.com/search?q=car+range+and+price&num=100&hl=en&gl=US&sabvi=sample&sab=sample",
+                "domain": "www.google.com",
+                "items": [
+                  {
+                    "type": "local_services_element",
+                    "title": "Price and range: a short guide",
+                    "url": "https://www.google.com/search?gsas=1&sabplaceid=sample&q=car+range+and+price&cs=0&sabpi=sample",
+                    "domain": "www.google.com",
+                    "description": "Good seat comfort for a young family",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 5,
+                      "votes_count": 300,
+                      "rating_max": 5
+                    },
+                    "profile_image_url": "https://lh3.googleusercontent.com/sample-0063.jpg"
+                  },
+                  {
+                    "type": "local_services_element",
+                    "title": "Car buying guide: range and running cost",
+                    "url": "https://www.google.com/search?gsas=1&sabplaceid=sample&q=car+range+and+price&cs=0&sabpi=sample",
+                    "domain": "www.google.com",
+                    "description": "Good visibility for a long commute",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 5,
+                      "votes_count": 62,
+                      "rating_max": 5
+                    },
+                    "profile_image_url": "https://lh3.googleusercontent.com/sample-0064.jpg"
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "google_hotels",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "right",
+                "xpath": "/html[1]/body[1]/div[63]",
+                "hotel_identifier": "sample-hotel-identifier-2",
+                "url": "https://google.com/travel/hotels/entity/sample-6",
+                "cid": "10000000000000000062",
+                "rectangle": null
+              },
+              {
+                "type": "currency_box",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[64]",
+                "value": 1,
+                "converted_value": 1.0,
+                "currency": "Euro",
+                "converted_currency": "United States Dollar",
+                "timestamp": "2022-05-11 11:00:00 +00:00",
+                "table": {
+                  "table_header": null,
+                  "table_content": [
+                    [
+                      "1",
+                      "Running cost and handling"
+                    ],
+                    [
+                      "1.06",
+                      "Visibility and price"
+                    ]
+                  ]
+                },
+                "graph": {
+                  "items": [
+                    {
+                      "type": "graph_element",
+                      "date": "2022-04-11T23:58:00Z",
+                      "value": 1.08776
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2022-04-12T23:58:00Z",
+                      "value": 1.08257
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2022-04-13T23:58:00Z",
+                      "value": 1.089625
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2022-04-14T23:58:00Z",
+                      "value": 1.082065
+                    },
+                    {
+                      "type": "graph_element",
+                      "date": "2022-04-15T23:58:00Z",
+                      "value": 1.08119
+                    }
+                  ],
+                  "previous_items": null
+                },
+                "rectangle": {
+                  "x": 181,
+                  "y": 360,
+                  "width": 652,
+                  "height": 176
+                }
+              },
+              {
+                "type": "product_considerations",
+                "rank_group": 1,
+                "rank_absolute": 14,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[65]",
+                "title": "Noise and charging time: a short guide",
+                "items": [
+                  {
+                    "type": "product_considerations_element",
+                    "title": "Is running cost or charging time more important?",
+                    "consideration_category": "price",
+                    "expanded_element": {
+                      "type": "product_considerations_expanded_element",
+                      "title": "Range explained in plain words - Pebble Ledger",
+                      "featured_title": null,
+                      "breadcrumb": "https://www.pebbleledger.example › visibility-for-a-young-family",
+                      "snippet": "Visibility is easy to test at home, and it says a lot about warranty. Check range twice if you plan on city parking, and charging time follows from there.",
+                      "domain": "www.pebbleledger.example",
+                      "url": "https://www.pebbleledger.example/about-range/",
+                      "timestamp": null,
+                      "related_searches": [
+                        "cars with good seat comfort"
+                      ],
+                      "about_this_result": null
+                    }
+                  },
+                  {
+                    "type": "product_considerations_ai_overview_expanded_element",
+                    "items": [
+                      {
+                        "type": "ai_overview_element",
+                        "title": null,
+                        "text": "For rough roads, charging time is worth a closer look. If visibility is your main worry, put charging time second, so keep noise in mind, while price depends on a young family.",
+                        "images": [
+                          {
+                            "type": "images_element",
+                            "alt": "Car buying guide: charging time and noise",
+                            "url": null,
+                            "image_url": "https://api.dataforseo.com/cdn/i/sample-0065"
+                          }
+                        ],
+                        "references": [
+                          {
+                            "type": "ai_overview_reference",
+                            "source": "Amber Terrace",
+                            "domain": "www.amberterrace.example",
+                            "url": "https://www.amberterrace.example/range-for-a-young-family/#:~:text=Our%20notes%20cover%20warranty,Two%20cars%20can.",
+                            "title": "Visibility explained in plain words - Amber Terrace",
+                            "text": "Prices moved a little this season, mostly because of handling, and seat comfort follows from there..."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rectangle": {
+                  "x": 0,
+                  "y": 4296,
+                  "width": 360,
+                  "height": 374
+                }
+              },
+              {
+                "type": "short_videos",
+                "rank_group": 1,
+                "rank_absolute": 72,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[66]",
+                "title": "Boot space and seat comfort",
+                "items": [
+                  {
+                    "type": "short_videos_element",
+                    "title": "Car buying guide: visibility and warranty",
+                    "url": "https://www.youtube.com/shorts/sample00013",
+                    "domain": "www.youtube.com",
+                    "source": "YouTube"
+                  },
+                  {
+                    "type": "short_videos_element",
+                    "title": "Comparing cars on warranty | Facebook",
+                    "url": "https://m.facebook.com/choosing-by-visibility/handling-and-charging-time/visibility-and-boot-space/1000000000000063/",
+                    "domain": "m.facebook.com",
+                    "source": "Facebook"
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "refine_products",
+                "rank_group": 1,
+                "rank_absolute": 53,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[67]",
+                "title": "Handling and warranty",
+                "items": [
+                  {
+                    "type": "refine_products_element",
+                    "title": "Noise and charging time",
+                    "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:sample-0066",
+                    "keyword": "car price and visibility",
+                    "refine_type": "By brand",
+                    "xpath": "/html[1]/body[1]/div[68]"
+                  },
+                  {
+                    "type": "refine_products_element",
+                    "title": "Noise and warranty",
+                    "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:sample-0067",
+                    "keyword": "car warranty and noise",
+                    "refine_type": "By brand",
+                    "xpath": "/html[1]/body[1]/div[69]"
+                  },
+                  {
+                    "type": "refine_products_element",
+                    "title": "Boot space and visibility",
+                    "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:sample-0068",
+                    "keyword": "cars with good noise",
+                    "refine_type": "By brand",
+                    "xpath": "/html[1]/body[1]/div[70]"
+                  }
+                ],
+                "rectangle": {
+                  "x": 230,
+                  "y": 10036,
+                  "width": 652,
+                  "height": 470
+                }
+              },
+              {
+                "type": "perspectives",
+                "rank_group": 1,
+                "rank_absolute": 4,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[71]",
+                "title": "Range and running cost",
+                "items": [
+                  {
+                    "type": "perspectives_element",
+                    "title": "What drivers should know about warranty",
+                    "description": "Try one for a long commute before you order, with handling close behind. A good car for a young family needs steady noise and simple seat comfort...",
+                    "url": "https://www.willowcabin.example/10000064/running-cost-for-rough-roads",
+                    "domain": "www.willowcabin.example",
+                    "date": "13 hours ago",
+                    "source": "Willow Cabin",
+                    "timestamp": "2023-10-12 00:00:00 +00:00"
+                  },
+                  {
+                    "type": "perspectives_element",
+                    "title": "Seat comfort and warranty: a short guide",
+                    "description": "Most drivers compare warranty and seat comfort before they order. For city parking, running cost is worth a closer look...",
+                    "url": "https://www.mapleworks.example/noise-for-rough-roads/seat-comfort-for-a-young-family",
+                    "domain": "www.mapleworks.example",
+                    "date": "1 day ago",
+                    "source": "Maple Works",
+                    "timestamp": "2023-10-11 13:00:00 +00:00"
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "discussions_and_forums",
+                "rank_group": 1,
+                "rank_absolute": 5,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[72]",
+                "title": "Car buying guide: visibility and handling",
+                "items": [
+                  {
+                    "type": "discussions_and_forums_element",
+                    "title": "Charging time and handling: a short guide - Reddit",
+                    "url": "https://www.reddit.com/r/cars/comments/sample2/range-and-boot-space/",
+                    "domain": "www.reddit.com",
+                    "source": "www.reddit.com",
+                    "description": null,
+                    "timestamp": "2022-08-14T00:00:00Z",
+                    "posts_count": 64
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "compare_sites",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[73]",
+                "title": "Price and boot space",
+                "items": [
+                  {
+                    "type": "compare_sites_element",
+                    "title": "Car buying guide: charging time and warranty - Saffron Press",
+                    "url": "https://www.saffronpress.example/visibility-and-seat-comfort.html",
+                    "domain": "www.saffronpress.example",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0069",
+                    "source": "Saffron Press"
+                  },
+                  {
+                    "type": "compare_sites_element",
+                    "title": "Car buying guide: warranty and charging time | Fern Journal",
+                    "url": "https://www.fernjournal.example/seat-comfort-and-price/handling-and-noise/fr/charging-time-and-range.html",
+                    "domain": "www.fernjournal.example",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0070",
+                    "source": "Fern Journal"
+                  },
+                  {
+                    "type": "compare_sites_element",
+                    "title": "Range and handling: a short guide",
+                    "url": "https://www.juniperpress.example/noise-for-weekend-trips/seat-comfort-for-rough-roads",
+                    "domain": "www.juniperpress.example",
+                    "image_url": "https://api.dataforseo.com/cdn/i/sample-0071",
+                    "source": "Juniper Press"
+                  }
+                ],
+                "rectangle": null
+              },
+              {
+                "type": "ai_overview",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "page": 1,
+                "position": "left",
+                "xpath": "/html[1]/body[1]/div[74]",
+                "asynchronous_ai_overview": false,
+                "markdown": "![Velmora: a closer look at seat comfort ...]Velmora costs more, but its visibility holds up, with warranty close behind, and running cost follows from there, even when noise costs a little more. Next to Velmora, `The gap in price is small, so range usually decides it, although running cost can vary, with handling close behind, although warranty can vary, with boot space close behind`.[[1]](https://www.motorledger.example/car-visibility/noise-for-city-parking.html#:~:text=Prices%20moved%20a%20little,Try%20one%20for.)[[2]](https://www.enginebench.example/news/notes-on-handling/range-for-weekend-trips/10039)[[3]](https://www.emberharbour.example/en/topics/noise-and-charging-time/handling-and-running-cost.html#:~:text=There%20is%20no%20single,If%20handling%20is.)[[4]](https://www.garnetpost.example/handling-for-a-young-family/range-for-rough-roads/#:~:text=Charging%20time%20is%20easy,It%20helps%20to.)",
+                "items": [
+                  {
+                    "type": "ai_overview_element",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "page": 1,
+                    "position": "left",
+                    "title": null,
+                    "text": "With Velmora, seat comfort is easy to check, although noise can vary. Older cars still hold up well when running cost is not a concern, although handling can vary, although price can vary, so keep noise in mind, while visibility depends on rough roads.",
+                    "markdown": "![Velmora: a closer look at seat comfort ...](data:image/gif;base64,R0lGODlhAQABAAAAACw=.)",
+                    "links": [
+                      {
+                        "type": "link_element",
+                        "title": "Car buying guide: seat comfort and boot space",
+                        "description": null,
+                        "url": "https://www.umberstudio.example/choosing-by-running-cost/noise-and-handling/",
+                        "domain": "www.umberstudio.example"
+                      }
+                    ],
+                    "images": [
+                      {
+                        "type": "images_element",
+                        "alt": "Velmora: a closer look at seat comfort ...",
+                        "url": null,
+                        "image_url": "https://api.dataforseo.com/cdn/i/sample-0045"
+                      }
+                    ],
+                    "references": [
+                      {
+                        "type": "ai_overview_reference",
+                        "rank_group": 1,
+                        "rank_absolute": 1,
+                        "page": 1,
+                        "position": "left",
+                        "source": "Motor Ledger",
+                        "domain": "www.motorledger.example",
+                        "url": "https://www.motorledger.example/car-visibility/noise-for-city-parking.html#:~:text=Prices%20moved%20a%20little,Try%20one%20for.",
+                        "title": "Velmora: car buying guide: handling and visibility",
+                        "text": "Start with range, then check noise, even when running cost costs a little more, although warranty can vary..."
+                      },
+                      {
+                        "type": "ai_overview_reference",
+                        "rank_group": 2,
+                        "rank_absolute": 2,
+                        "page": 1,
+                        "position": "left",
+                        "source": "Enginebench",
+                        "domain": "www.enginebench.example",
+                        "url": "https://www.enginebench.example/news/notes-on-handling/range-for-weekend-trips/10039",
+                        "title": "Velmora: car buying guide: noise and visibility - Enginebench",
+                        "text": "Made for city parking | Velmora costs more, but its boot space holds up. Check seat comfort twice if you plan on a long commute. * Older cars still hold up well when noise is not a concern..."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ai_overview_expanded_element",
+                    "position": "left",
+                    "title": "Car buying guide: warranty and noise",
+                    "text": "For a long commute, seat comfort is worth a closer look",
+                    "components": [
+                      {
+                        "type": "ai_overview_expanded_component",
+                        "title": null,
+                        "text": "Charging time matters more than price for most drivers, which is why drivers ask about handling, although visibility can vary, even when warranty costs a little more, so keep boot space in mind, with noise close behind, and range follows from there, although noise can vary, and warranty follows from there, and price follows from there, while warranty depends on weekend trips, although handling can vary, with seat comfort close behind, which is why drivers ask about visibility.",
+                        "markdown": "- Two cars can look alike and still differ on price.\n- Steady seat comfort.\n- The gap in boot space is small, so warranty usually decides it.",
+                        "images": null,
+                        "links": null,
+                        "references": null
+                      }
+                    ],
+                    "references": null
+                  },
+                  {
+                    "type": "ai_overview_video_element",
+                    "position": "left",
+                    "title": "Is handling worth paying for?",
+                    "snippet": "Strong charging time, plain seat comfort. Clear seat comfort",
+                    "url": "https://www.youtube.com/watch?v=sample00012&t=684",
+                    "domain": "www.youtube.com",
+                    "image_url": "https://i.ytimg.com/sample-0046.jpg",
+                    "source": "YouTube",
+                    "date": "Apr 26, 2024",
+                    "timestamp": "2024-04-26 00:00:00 +00:00"
+                  },
+                  {
+                    "type": "ai_overview_table_element",
+                    "position": "left",
+                    "markdown": "| Aspect | Price and handling | Seat comfort and handling |\n|---|---|---|\n| **Seat comfort and range** | Handling is easy to test at home, and it says a lot about range. | Ask about charging time early, because noise is harder to change later. |\n| **Warranty and range** | Start with boot space, then check visibility. | Two cars can look alike and still differ on handling. |\n| **Handling and seat comfort** | Two cars can look alike and still differ on charging time. | There is no single best car; city parking and running cost point to different ones. |",
+                    "table": {
+                      "table_header": null,
+                      "table_content": [
+                        [
+                          "Aspect",
+                          "Price and handling",
+                          "Seat comfort and handling"
+                        ],
+                        [
+                          "Seat comfort and range",
+                          "Handling is easy to test at home, and it says a lot about range.",
+                          "Ask about charging time early, because noise is harder to change later."
+                        ],
+                        [
+                          "Warranty and range",
+                          "Start with boot space, then check visibility.",
+                          "Two cars can look alike and still differ on handling."
+                        ],
+                        [
+                          "Handling and seat comfort",
+                          "Two cars can look alike and still differ on charging time.",
+                          "There is no single best car; city parking and running cost point to different ones."
+                        ]
+                      ]
+                    },
+                    "references": null
+                  }
+                ],
+                "references": [
+                  {
+                    "type": "ai_overview_reference",
+                    "rank_group": 1,
+                    "rank_absolute": 21,
+                    "page": 1,
+                    "position": "right",
+                    "source": "Motor Ledger",
+                    "domain": "www.motorledger.example",
+                    "url": "https://www.motorledger.example/car-visibility/noise-for-city-parking.html#:~:text=Prices%20moved%20a%20little,Try%20one%20for.",
+                    "title": "Velmora: car buying guide: handling and visibility",
+                    "text": "Start with range, then check noise, even when running cost costs a little more, although warranty can vary..."
+                  },
+                  {
+                    "type": "ai_overview_reference",
+                    "rank_group": 2,
+                    "rank_absolute": 22,
+                    "page": 1,
+                    "position": "right",
+                    "source": "Enginebench",
+                    "domain": "www.enginebench.example",
+                    "url": "https://www.enginebench.example/news/notes-on-handling/range-for-weekend-trips/10039",
+                    "title": "Velmora: car buying guide: noise and visibility - Enginebench",
+                    "text": "Made for city parking | Velmora costs more, but its boot space holds up. Check seat comfort twice if you plan on a long commute. * Older cars still hold up well when noise is not a concern..."
+                  }
+                ],
+                "rectangle": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

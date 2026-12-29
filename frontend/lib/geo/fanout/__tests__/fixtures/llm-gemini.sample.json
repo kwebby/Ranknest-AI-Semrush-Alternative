@@ -1,0 +1,274 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /ai_optimization/gemini/llm_responses/live answer. No site, brand or sentence in it is real.",
+  "path": "/ai_optimization/gemini/llm_responses/live",
+  "payload": {
+    "user_prompt": "best seo tools for small business",
+    "model_name": "gemini-2.5-flash-lite",
+    "web_search": true,
+    "max_output_tokens": 1500
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.035778,
+  "result": [
+    {
+      "model_name": "gemini-2.5-flash-lite",
+      "input_tokens": 63,
+      "output_tokens": 430,
+      "reasoning_tokens": 0,
+      "web_search": true,
+      "money_spent": 0.0351779,
+      "datetime": "2026-10-30 14:00:00 +00:00",
+      "items": [
+        {
+          "type": "message",
+          "sections": [
+            {
+              "type": "text",
+              "text": "Ask about price early, because rank tracking is harder to change later, and brief writing follows from there. The gap in local reach is small, so ease of use usually decides it.\n\nRank tracking and site auditing are the two points that change the choice:\n\n*   **Google Search Console:** stands out for rank tracking and local reach.\n*   **Google Keyword Planner:** stands out for rank tracking and data export.\n*   **Google Analytics:** is worth a look if site auditing matters.\n*   **Linkora:** does well on site auditing, while ease of use depends on a lean team.\n*   **Crawlbeetle:** does well on ease of use.\n*   **Askbench:** stands out for brief writing and ease of use, although price can vary, with data export close behind.\n*   **Keyfinch:** does well on local reach, so keep price in mind.\n*   **Nearfield:** is worth a look if rank tracking matters.\n*   **Rankwell:** is worth a look if brief writing matters, although ease of use can vary, with keyword research close behind. Site auditing and price are the two points that change the choice.\n\nWhen local reach matters most, **Google Business Profile** and **Bing Places for Business** suits small teams who care about data export. Start with ease of use, then check data export, which is why small teams ask about reporting, although local reach can vary.",
+              "annotations": [
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 0,
+                  "end_index": 108,
+                  "text": "Ask about price early, because rank tracking is harder to change later, and brief writing follows from there"
+                },
+                {
+                  "title": "reddit.com",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0002",
+                  "direct_url": "https://www.reddit.com/r/SEO/comments/sample1/ease-of-use-for-a-lean-team/",
+                  "start_index": 0,
+                  "end_index": 108,
+                  "text": "Ask about price early, because rank tracking is harder to change later, and brief writing follows from there"
+                },
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 110,
+                  "end_index": 176,
+                  "text": "The gap in local reach is small, so ease of use usually decides it"
+                },
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 255,
+                  "end_index": 330,
+                  "text": "*   **Google Search Console:** stands out for rank tracking and local reach"
+                },
+                {
+                  "title": "dunecorner.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0003",
+                  "direct_url": "https://dunecorner.example/rank-tracking-for-a-first-website/",
+                  "start_index": 255,
+                  "end_index": 330,
+                  "text": "*   **Google Search Console:** stands out for rank tracking and local reach"
+                },
+                {
+                  "title": "quillstudio.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0004",
+                  "direct_url": "https://quillstudio.example/rank-tracking-for-a-first-website/",
+                  "start_index": 255,
+                  "end_index": 330,
+                  "text": "*   **Google Search Console:** stands out for rank tracking and local reach"
+                },
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 332,
+                  "end_index": 408,
+                  "text": "*   **Google Keyword Planner:** stands out for rank tracking and data export"
+                },
+                {
+                  "title": "kestrelharbour.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0005",
+                  "direct_url": "https://kestrelharbour.example/blog/rank-tracking-for-a-first-website/",
+                  "start_index": 332,
+                  "end_index": 408,
+                  "text": "*   **Google Keyword Planner:** stands out for rank tracking and data export"
+                },
+                {
+                  "title": "dunecorner.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0003",
+                  "direct_url": "https://dunecorner.example/rank-tracking-for-a-first-website/",
+                  "start_index": 332,
+                  "end_index": 408,
+                  "text": "*   **Google Keyword Planner:** stands out for rank tracking and data export"
+                },
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 410,
+                  "end_index": 476,
+                  "text": "*   **Google Analytics:** is worth a look if site auditing matters"
+                },
+                {
+                  "title": "kestrelharbour.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0005",
+                  "direct_url": "https://kestrelharbour.example/blog/rank-tracking-for-a-first-website/",
+                  "start_index": 410,
+                  "end_index": 476,
+                  "text": "*   **Google Analytics:** is worth a look if site auditing matters"
+                },
+                {
+                  "title": "velvetbench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0006",
+                  "direct_url": "https://www.velvetbench.example/co/start/strategy/notes-on-data-export",
+                  "start_index": 478,
+                  "end_index": 563,
+                  "text": "*   **Linkora:** does well on site auditing, while ease of use depends on a lean team"
+                },
+                {
+                  "title": "linkora.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0007",
+                  "direct_url": "https://linkora.example/rank-tracking-and-local-reach",
+                  "start_index": 478,
+                  "end_index": 563,
+                  "text": "*   **Linkora:** does well on site auditing, while ease of use depends on a lean team"
+                },
+                {
+                  "title": "velvetbench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0006",
+                  "direct_url": "https://www.velvetbench.example/co/start/strategy/notes-on-data-export",
+                  "start_index": 565,
+                  "end_index": 610,
+                  "text": "*   **Crawlbeetle:** does well on ease of use"
+                },
+                {
+                  "title": "kestrelharbour.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0005",
+                  "direct_url": "https://kestrelharbour.example/blog/rank-tracking-for-a-first-website/",
+                  "start_index": 565,
+                  "end_index": 610,
+                  "text": "*   **Crawlbeetle:** does well on ease of use"
+                },
+                {
+                  "title": "dunecorner.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0003",
+                  "direct_url": "https://dunecorner.example/rank-tracking-for-a-first-website/",
+                  "start_index": 565,
+                  "end_index": 610,
+                  "text": "*   **Crawlbeetle:** does well on ease of use"
+                },
+                {
+                  "title": "velvetbench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0006",
+                  "direct_url": "https://www.velvetbench.example/co/start/strategy/notes-on-data-export",
+                  "start_index": 612,
+                  "end_index": 730,
+                  "text": "*   **Askbench:** stands out for brief writing and ease of use, although price can vary, with data export close behind"
+                },
+                {
+                  "title": "alderpoint.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0001",
+                  "direct_url": "https://alderpoint.example/notes-on-site-auditing/",
+                  "start_index": 732,
+                  "end_index": 797,
+                  "text": "*   **Keyfinch:** does well on local reach, so keep price in mind"
+                },
+                {
+                  "title": "thistlebench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0008",
+                  "direct_url": "https://www.thistlebench.example/blog/local-reach-and-brief-writing",
+                  "start_index": 732,
+                  "end_index": 797,
+                  "text": "*   **Keyfinch:** does well on local reach, so keep price in mind"
+                },
+                {
+                  "title": "dunecorner.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0003",
+                  "direct_url": "https://dunecorner.example/rank-tracking-for-a-first-website/",
+                  "start_index": 732,
+                  "end_index": 797,
+                  "text": "*   **Keyfinch:** does well on local reach, so keep price in mind"
+                },
+                {
+                  "title": "reddit.com",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0002",
+                  "direct_url": "https://www.reddit.com/r/SEO/comments/sample1/ease-of-use-for-a-lean-team/",
+                  "start_index": 732,
+                  "end_index": 797,
+                  "text": "*   **Keyfinch:** does well on local reach, so keep price in mind"
+                },
+                {
+                  "title": "velvetbench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0006",
+                  "direct_url": "https://www.velvetbench.example/co/start/strategy/notes-on-data-export",
+                  "start_index": 799,
+                  "end_index": 858,
+                  "text": "*   **Nearfield:** is worth a look if rank tracking matters"
+                },
+                {
+                  "title": "maplebench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0009",
+                  "direct_url": "https://www.maplebench.example/blog/best-seo-tools-for-a-first-website/",
+                  "start_index": 860,
+                  "end_index": 985,
+                  "text": "*   **Rankwell:** is worth a look if brief writing matters, although ease of use can vary, with keyword research close behind"
+                },
+                {
+                  "title": "thistlebench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0008",
+                  "direct_url": "https://www.thistlebench.example/blog/local-reach-and-brief-writing",
+                  "start_index": 860,
+                  "end_index": 985,
+                  "text": "*   **Rankwell:** is worth a look if brief writing matters, although ease of use can vary, with keyword research close behind"
+                },
+                {
+                  "title": "birchdesk.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0010",
+                  "direct_url": "https://www.birchdesk.example/blog/choosing-by-link-data",
+                  "start_index": 860,
+                  "end_index": 985,
+                  "text": "*   **Rankwell:** is worth a look if brief writing matters, although ease of use can vary, with keyword research close behind"
+                },
+                {
+                  "title": "maplebench.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0009",
+                  "direct_url": "https://www.maplebench.example/blog/best-seo-tools-for-a-first-website/",
+                  "start_index": 987,
+                  "end_index": 1052,
+                  "text": "Site auditing and price are the two points that change the choice"
+                },
+                {
+                  "title": "quillstudio.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0004",
+                  "direct_url": "https://quillstudio.example/rank-tracking-for-a-first-website/",
+                  "start_index": 1055,
+                  "end_index": 1191,
+                  "text": "When local reach matters most, **Google Business Profile** and **Bing Places for Business** suits small teams who care about data export"
+                },
+                {
+                  "title": "reddit.com",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0002",
+                  "direct_url": "https://www.reddit.com/r/SEO/comments/sample1/ease-of-use-for-a-lean-team/",
+                  "start_index": 1055,
+                  "end_index": 1191,
+                  "text": "When local reach matters most, **Google Business Profile** and **Bing Places for Business** suits small teams who care about data export"
+                },
+                {
+                  "title": "kestrelharbour.example",
+                  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/sample-0005",
+                  "direct_url": "https://kestrelharbour.example/blog/rank-tracking-for-a-first-website/",
+                  "start_index": 1193,
+                  "end_index": 1316,
+                  "text": "Start with ease of use, then check data export, which is why small teams ask about reporting, although local reach can vary"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fan_out_queries": [
+        "best seo tools for small business",
+        "free seo tools for small business",
+        "affordable seo tools for small business"
+      ]
+    }
+  ]
+}

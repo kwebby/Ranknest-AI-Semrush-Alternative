@@ -1,0 +1,49 @@
+name: Something doesn't work
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please leave out keys, passwords and other people's data. **Security problem?** Report it privately instead: see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else see it?
+      placeholder: |
+        1. Open Site Audit
+        2. …
+      description: Can you see it in demo mode (npm run demo) too? That makes it much easier to find.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: At the bottom of the sidebar.
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you run it?
+      options: [npm start, npm run demo, npm run dev, Docker]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system, browser and Node version
+      placeholder: macOS 15, Firefox 140, Node 22.12
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: Settings → System status → View debug log. Keys are left out of it, but read it before you post it.
+      render: text

@@ -1,0 +1,47 @@
+{
+  "name": "ranknestai-app",
+  "version": "0.8.1",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "next build --webpack",
+    "typecheck": "node --max-old-space-size=4096 node_modules/typescript/bin/tsc --noEmit -p .",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@blocknote/core": "^0.51.4",
+    "@blocknote/mantine": "^0.51.4",
+    "@blocknote/react": "^0.51.4",
+    "@electric-sql/pglite": "^0.5.3",
+    "@electric-sql/pglite-pgvector": "^0.0.4",
+    "@xyflow/react": "^12.11.0",
+    "chart.js": "^4.5.1",
+    "d3-force": "^3.0.0",
+    "fflate": "^0.8.3",
+    "lucide-react": "^1.17.0",
+    "next": "16.5.3",
+    "pg": "^8.21.0",
+    "react": "19.2.4",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "19.2.4",
+    "rss-parser": "^3.13.0",
+    "unpdf": "^1.6.2"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^20",
+    "@types/pg": "^8.20.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "jiti": "^2.7.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

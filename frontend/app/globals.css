@@ -1,0 +1,562 @@
+@import "tailwindcss";
+
+/* The palette, typography and animations every page uses. */
+
+/* Dark mode is class-based (the theme toggle puts `.dark` on <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * ── The design ────────────────────────────────────────────────────────────────────
+ *
+ * A neutral, dense, tool-like interface. Grey surfaces, one green accent, 1px lines instead of
+ * shadows, and small type with tabular figures. The design's own names (--bg, --panel, --ink …) are
+ * below, for new layouts. The app's older token names (brand-*, primary …) point at the same
+ * values, so a page that uses them follows the design too.
+ */
+@theme {
+  /* accent and status. Status colours always sit beside a text label. */
+  --color-primary: #0f7a43;
+  --color-secondary: #0b6b3a;
+  --color-danger: #b3166b;
+  --color-accent: #8f6100;
+  --color-warning: #8f6100;
+
+  /* light surfaces. brand-bg is also the text colour on dark surfaces (dark:text-brand-bg). */
+  --color-brand-bg: #e9ebee;
+  --color-brand-fg: #17191c;
+  --color-brand-text: #2b3037;
+  --color-brand-muted: #dadde2;
+
+  /* dark surfaces */
+  --color-brand-dark: #1b1c1e;
+  --color-brand-dark-card: #242527;
+  --color-brand-dark-border: #3a3c40;
+  --color-brand-dark-bg: #1f2022;
+  --color-brand-ink: #0f1011;
+
+  /* Tailwind's own greens, where pages use them directly, follow the accent. */
+  --color-green-50: #f0f9f4;
+  --color-green-100: #dff3e7;
+  --color-green-200: #c5e8d3;
+  --color-green-300: #8fd0ab;
+  --color-green-400: #3ecf7a;
+  --color-green-500: #1f9d5b;
+  --color-green-600: #12864c;
+  --color-green-700: #0b6b3a;
+  --color-green-800: #0a5c31;
+  --color-emerald-400: #3ecf7a;
+  --color-emerald-500: #1f9d5b;
+  --color-emerald-600: #12864c;
+  --color-emerald-700: #0b6b3a;
+
+  /* type: Inter throughout, in small sizes, with 600 as the heaviest weight */
+  --font-heading: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 600;
+  --font-weight-black: 600;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 19px;
+  --text-base: 13px;
+  --text-base--line-height: 20px;
+  --text-lg: 14px;
+  --text-lg--line-height: 20px;
+  --text-xl: 16px;
+  --text-xl--line-height: 22px;
+  --text-2xl: 20px;
+  --text-2xl--line-height: 26px;
+  --text-3xl: 22px;
+  --text-3xl--line-height: 28px;
+  --text-4xl: 26px;
+  --text-4xl--line-height: 32px;
+  --tracking-widest: 0.01em;
+  --tracking-wider: 0.01em;
+  --tracking-wide: 0;
+
+  /* corners and depth */
+  --radius-md: 5px;
+  --radius-lg: 6px;
+  --radius-xl: 7px;
+  --radius-2xl: 9px;
+  --radius-3xl: 12px;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: 0 2px 8px rgb(23 25 28 / 0.08);
+  --shadow-lg: 0 8px 24px rgb(23 25 28 / 0.14);
+  --shadow-xl: 0 8px 24px rgb(23 25 28 / 0.16);
+  --shadow-2xl: 0 12px 36px rgb(23 25 28 / 0.2);
+
+  /* app animations */
+  --animate-fade: fade 0.2s ease-out;
+  --animate-rise: rise 0.22s ease-out;
+}
+
+/* The design's own tokens. Use them as bg-panel, text-ink2, border-line and so on. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raise: var(--raise);
+  --color-sunk: var(--sunk);
+  --color-line: var(--line);
+  --color-line2: var(--line2);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-ink3: var(--ink3);
+  --color-acc: var(--acc);
+  --color-acc-ink: var(--acc-ink);
+  --color-on-acc: var(--on-acc);
+  --color-tint: var(--tint);
+  --color-ok: var(--ok);
+  --color-mid: var(--mid);
+  --color-bad: var(--bad);
+  --color-s1: var(--s1);
+  --color-s2: var(--s2);
+  --color-s3: var(--s3);
+  --color-s4: var(--s4);
+  --color-s5: var(--s5);
+}
+
+:root {
+  color-scheme: light;
+  --bg: #e9ebee; --panel: #ffffff; --raise: #f0f1f3; --sunk: #f7f8f9;
+  --line: #dadde2; --line2: #c3c8cf; --dots: #cdd1d7;
+  --ink: #17191c; --ink2: #474d55; --ink3: #5c636d;
+  --acc: #0f7a43; --on-acc: #ffffff; --acc-ink: #0b6b3a; --tint: #dff3e7;
+  --ok: #2456e6; --mid: #b07800; --bad: #b3166b;
+  /* chart series, in this order, at most five */
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4;
+  --ref: #6f7782;
+  /* heatmaps: one hue, low to high */
+  --h0: #eef0f2; --h1: #c5e8d3; --h2: #8fd0ab; --h3: #1f8450; --h4: #0a5c31;
+  --shadow: 0 8px 24px rgb(23 25 28 / 0.16);
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes rise {
+  0% { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
+}
+
+:focus-visible {
+  outline-color: var(--acc);
+}
+
+/*
+ * ── Dark mode ────────────────────────────────────────────────────────────────────────
+ *
+ * Most components pair a light class with a dark one (`text-brand-text/50
+ * dark:text-brand-bg/60`), but well over a thousand only set the light one. Those kept
+ * the light theme's dark-green ink and pale-green fills in dark mode — dark text on a
+ * dark card, pale chips glaring out of it. Rather than chase every call site, the two
+ * tokens that only make sense on a light page are re-pointed here:
+ *
+ *   brand-text  — secondary ink. Light in dark mode.
+ *   brand-muted — pale chip / hairline fill. The dark border colour in dark mode, so an
+ *                 unpaired `bg-brand-muted` or `border-brand-muted` matches its paired
+ *                 neighbours exactly.
+ *
+ * brand-fg and brand-bg are NOT re-pointed: dark classes already use brand-bg as their
+ * ink, and brand-fg fills tooltips that flip themselves.
+ */
+.dark {
+  color-scheme: dark;
+  --bg: #1b1c1e; --panel: #242527; --raise: #303235; --sunk: #1f2022;
+  --line: #3a3c40; --line2: #4a4d52; --dots: #34363a;
+  --ink: #f2f3f4; --ink2: #b6babf; --ink3: #9a9fa6;
+  --acc: #3ecf7a; --on-acc: #06150c; --acc-ink: #3ecf7a; --tint: #1f3a2b;
+  --ok: #3a8bdc; --mid: #b88000; --bad: #d63f86;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181;
+  --ref: #9a9fa6;
+  --h0: #2a2c2f; --h1: #1f4a34; --h2: #22704a; --h3: #2c9d62; --h4: #3ecf7a;
+  --shadow: 0 8px 24px rgb(0 0 0 / 0.4);
+
+  --color-primary: #3ecf7a;
+  --color-secondary: #57d98c;
+  --color-danger: #f07fb4;
+  --color-accent: #e0aa3e;
+  --color-warning: #e0aa3e;
+  --color-brand-text: #e4e7ea;
+  --color-brand-muted: #3a3c40;
+
+  /* Status hexes used as text, via ink() in lib/ui/ink.ts: one lighter step of the same hue,
+     so a red score or a blue notice clears 4.5:1 on the dark card and on its own tint. */
+  --ink-10b981: #34d399;
+  --ink-22c55e: #4ade80;
+  --ink-16a34a: #4ade80;
+  --ink-ef4444: #fca5a5;
+  --ink-dc2626: #fca5a5;
+  --ink-f59e0b: #fbbf24;
+  --ink-eab308: #facc15;
+  --ink-f97316: #fdba74;
+  --ink-3b82f6: #93c5fd;
+  --ink-0ea5e9: #38bdf8;
+  --ink-8b5cf6: #c4b5fd;
+  --ink-94a3b8: #cbd5e1;
+  --ink-64748b: #cbd5e1;
+}
+
+/*
+ * ── Shared controls ─────────────────────────────────────────────────────────────────
+ *
+ * One look for every button, field, menu and table. Use these instead of styling a new one.
+ * Tailwind classes still win over them, for spacing, width and so on.
+ */
+@layer components {
+  .rn-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex-shrink: 0;
+    height: 32px; padding: 0 12px; border: 1px solid var(--line2); border-radius: 6px;
+    background: transparent; color: var(--ink);
+    font-size: 12px; line-height: 16px; font-weight: 500; white-space: nowrap; cursor: pointer;
+    transition: background-color 0.12s, border-color 0.12s, color 0.12s;
+  }
+  .rn-btn:hover { background: var(--raise); }
+  .rn-btn:disabled, .rn-btn[aria-disabled="true"], .rn-chip:disabled { opacity: 0.5; cursor: not-allowed; }
+  .rn-btn svg, .rn-chip svg { width: 14px; height: 14px; flex: none; }
+  .rn-btn-pri { border-color: var(--acc); background: var(--acc); color: var(--on-acc); font-weight: 600; }
+  .rn-btn-pri:hover { background: color-mix(in oklab, var(--acc) 88%, var(--ink)); }
+  .rn-btn-danger { border-color: transparent; background: #c5221f; color: #fff; font-weight: 600; }
+  .rn-btn-danger:hover { background: #a81b18; }
+  .rn-btn-quiet { border-color: transparent; color: var(--ink2); }
+  .rn-btn-quiet:hover { color: var(--ink); }
+  .rn-btn-sm { height: 28px; padding: 0 10px; }
+  .rn-btn-lg { height: 36px; padding: 0 16px; border-radius: 7px; }
+  .rn-btn-icon { width: 32px; padding: 0; }
+  .rn-btn-icon.rn-btn-sm { width: 28px; }
+
+  /* a choice that's on or off: set aria-pressed */
+  .rn-chip {
+    display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px;
+    border: 1px solid var(--line2); border-radius: 6px; background: transparent; color: var(--ink2);
+    font-size: 12px; line-height: 16px; white-space: nowrap; cursor: pointer;
+  }
+  .rn-chip:hover { background: var(--raise); color: var(--ink); }
+  .rn-chip[aria-pressed="true"], .rn-chip[aria-selected="true"] { border-color: var(--acc); background: var(--tint); color: var(--ink); }
+
+  /* text fields, selects and text areas */
+  .rn-in {
+    width: 100%; min-height: 32px; padding: 7px 10px; border: 1px solid transparent; border-radius: 6px;
+    background: var(--raise); color: var(--ink); font-size: 12px; line-height: 16px;
+  }
+  .rn-in::placeholder { color: var(--ink3); opacity: 1; }
+  .rn-in:hover { border-color: var(--line2); }
+  .rn-in:focus { outline: none; border-color: var(--acc); }
+  .rn-label { display: flex; flex-direction: column; gap: 6px; color: var(--ink2); font-size: 11px; line-height: 16px; }
+
+  /* a small label: a count, a type, a status in words */
+  .rn-tag {
+    display: inline-flex; align-items: center; gap: 5px; padding: 0 6px; border: 1px solid var(--line2);
+    border-radius: 4px; color: var(--ink2); font-size: 11px; line-height: 18px; white-space: nowrap;
+  }
+
+  /* menus and floating panels: add your own position and width */
+  .rn-pop {
+    display: flex; flex-direction: column; padding: 6px; border: 1px solid var(--line2); border-radius: 10px;
+    background: var(--panel); color: var(--ink); box-shadow: var(--shadow);
+  }
+  .rn-pop-item {
+    display: flex; align-items: center; gap: 8px; width: 100%; min-height: 32px; padding: 6px 10px;
+    border-radius: 6px; color: var(--ink); font-size: 12px; line-height: 16px; text-align: left; cursor: pointer;
+  }
+  .rn-pop-item:hover, .rn-pop-item:focus-visible, .rn-pop-item[data-active="true"] { background: var(--raise); }
+  .rn-pop-item svg { width: 14px; height: 14px; flex: none; }
+
+  .rn-scrim { position: fixed; inset: 0; background: rgb(0 0 0 / 0.5); }
+  .rn-dialog { border: 1px solid var(--line2); border-radius: 12px; background: var(--panel); color: var(--ink); box-shadow: var(--shadow); }
+
+  /* tables. Wide ones go in a box that scrolls sideways. */
+  .rn-tbl { width: 100%; border-collapse: collapse; text-align: left; font-size: 12px; line-height: 16px; color: var(--ink); }
+  .rn-tbl thead { background: var(--panel); }
+  .rn-tbl th { height: 32px; padding: 0 12px; border-bottom: 1px solid var(--line); color: var(--ink2); font-size: 11px; font-weight: 500; white-space: nowrap; }
+  .rn-tbl td { height: 34px; padding: 4px 12px; }
+  .rn-tbl tbody tr + tr > td { border-top: 1px solid var(--line); }
+  .rn-tbl tbody tr:hover > td { background: var(--sunk); }
+  .rn-tbl :is(th, td):first-child { padding-left: 16px; }
+  .rn-tbl :is(th, td):last-child { padding-right: 16px; }
+}
+/* Above the rules for rows, and not in a layer, so it works whatever classes the table has. */
+.rn-tbl thead[class*="sticky"] th { box-shadow: inset 0 -1px 0 var(--line); border-bottom: 0; }
+
+@layer utilities {
+  /*
+   * Labels are in sentence case. Some pages use Tailwind's all-caps class, so it only
+   * makes the first letter a capital now. The smallest text is 11px.
+   */
+  .uppercase { text-transform: none; }
+  .uppercase::first-letter { text-transform: uppercase; }
+  :is([class~="text-[8px]"], [class~="text-[9px]"], [class~="text-[10px]"], [class~="text-[10.5px]"]) { font-size: 11px; }
+
+  /*
+   * A readable floor for faded secondary text in light mode, like the dark one below. Pages fade the
+   * text colour down to 20%, which is hard to read in small sizes on white.
+   */
+  :is([class~="text-brand-text/20"], [class~="text-brand-text/25"], [class~="text-brand-text/30"], [class~="text-brand-text/35"]):where(html:not(.dark) *) {
+    color: color-mix(in oklab, var(--color-brand-text) 66%, transparent);
+  }
+  :is([class~="text-brand-text/40"], [class~="text-brand-text/45"], [class~="text-brand-text/50"], [class~="text-brand-text/55"]):where(html:not(.dark) *) {
+    color: color-mix(in oklab, var(--color-brand-text) 78%, transparent);
+  }
+  :is([class~="text-brand-text/60"], [class~="text-brand-text/65"], [class~="text-brand-text/70"]):where(html:not(.dark) *) {
+    color: color-mix(in oklab, var(--color-brand-text) 86%, transparent);
+  }
+
+  /*
+   * A readable floor for faded secondary text in dark mode. Light ink at 40% on white is
+   * legible; light ink at 40% on a dark green card is not (about 3:1). Where a component
+   * already chose its own dark colour, it is left alone.
+   *
+   * Specificity is held to a single attribute selector, and these rules come after the
+   * generated utilities, so they beat the plain class but still lose to hover:, focus:
+   * and group-hover: states.
+   */
+  :is([class~="text-brand-text/20"], [class~="text-brand-text/25"]):where(.dark *):where(:not([class*="dark:text-"])) {
+    color: color-mix(in oklab, var(--color-brand-text) 45%, transparent);
+  }
+  :is([class~="text-brand-text/30"], [class~="text-brand-text/35"]):where(.dark *):where(:not([class*="dark:text-"])) {
+    color: color-mix(in oklab, var(--color-brand-text) 64%, transparent);
+  }
+  :is([class~="text-brand-text/40"], [class~="text-brand-text/45"], [class~="text-brand-text/50"], [class~="text-brand-text/55"]):where(.dark *):where(:not([class*="dark:text-"])) {
+    color: color-mix(in oklab, var(--color-brand-text) 70%, transparent);
+  }
+  :is([class~="text-brand-text/60"], [class~="text-brand-text/65"]):where(.dark *):where(:not([class*="dark:text-"])) {
+    color: color-mix(in oklab, var(--color-brand-text) 72%, transparent);
+  }
+  :is([class~="fill-brand-text/40"], [class~="fill-brand-text/45"], [class~="fill-brand-text/55"]):where(.dark *):where(:not([class*="dark:fill-"])) {
+    fill: color-mix(in oklab, var(--color-brand-text) 70%, transparent);
+  }
+  [class~="fill-brand-text/60"]:where(.dark *):where(:not([class*="dark:fill-"])) {
+    fill: color-mix(in oklab, var(--color-brand-text) 70%, transparent);
+  }
+
+  /*
+   * Primary buttons: white on #22c55e is 2.3:1. In dark mode the bright fill stays (it is
+   * the brand) and the label turns deep green — 7:1, and 6.3:1 on the hover fill.
+   */
+  /*
+   * Green text. The brand greens are 5–5.6:1 on the bare dark card but under 4:1 on their
+   * own 10–15% tints (the "Improved" and score pills). One step lighter in dark mode.
+   */
+  .text-primary:where(.dark *):where(:not([class*="dark:text-"])) {
+    color: #4ade80;
+  }
+  .text-secondary:where(.dark *):where(:not([class*="dark:text-"])) {
+    color: #34d399;
+  }
+
+  .bg-primary:where([class~="text-white"]):where(.dark *):where(:not([class*="dark:bg-"], [class*="dark:text-"])) {
+    color: var(--color-brand-dark);
+  }
+}
+
+/* Headings use the same face as the text. */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/*
+ * Entrance animations. Components apply the bare `.rise` / `.fade` classes (NOT the
+ * Tailwind `animate-*` utilities) — these are defined by hand, with a
+ * longer duration and a different easing than the --animate-* tokens above.
+ */
+.rise {
+  animation: rise 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.fade {
+  animation: fade 0.24s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade,
+  .rise {
+    animation: none;
+  }
+}
+
+/*
+ * ── Mascot ───────────────────────────────────────────────────────────────────────────
+ *
+ * Motion for components/ui/Mascot.tsx (the brand mark), keyed on the SVG's data-state. Lengths
+ * are in its 64-unit viewBox (that is what px means inside an SVG), so the moves scale with it.
+ *
+ * Still poses come first and apply everywhere, reduced motion included. Animations run only under
+ * no-preference, and only while the component reports data-motion="on" (it turns that off when
+ * scrolled away or when the caller asks for a still mark). Only transform and opacity animate.
+ */
+.rn-mascot path {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* listening: the blocks move slightly apart */
+.rn-mascot[data-state="listening"] [data-part="topLeft"] {
+  transform: translate(-1.6px, -1.6px);
+}
+.rn-mascot[data-state="listening"] [data-part="bowl"] {
+  transform: translate(1.6px, -1.6px);
+}
+.rn-mascot[data-state="listening"] [data-part="bottomLeft"] {
+  transform: translate(-1.6px, 1.6px);
+}
+.rn-mascot[data-state="listening"] [data-part="leg"] {
+  transform: translate(1.6px, 1.6px);
+}
+/* thinking, held still: the two white blocks are dimmed */
+.rn-mascot[data-state="thinking"] :is([data-part="topLeft"], [data-part="bottomLeft"]) {
+  opacity: 0.5;
+}
+/* error: everything dims and the gold leg slips out of place */
+.rn-mascot[data-state="error"] path {
+  opacity: 0.6;
+}
+.rn-mascot[data-state="error"] [data-part="leg"] {
+  opacity: 1;
+  transform: translate(2.4px, 2.6px) rotate(14deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rn-mascot[data-motion="on"] path {
+    transition:
+      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.25s ease-out;
+  }
+
+  /* thinking: one block after another lights up, clockwise from the top left */
+  .rn-mascot[data-motion="on"][data-state="thinking"] path {
+    animation: rn-m-turn 1.6s ease-in-out infinite;
+  }
+  .rn-mascot[data-motion="on"][data-state="thinking"] [data-part="bowl"] {
+    animation-delay: -1.2s;
+  }
+  .rn-mascot[data-motion="on"][data-state="thinking"] [data-part="leg"] {
+    animation-delay: -0.8s;
+  }
+  .rn-mascot[data-motion="on"][data-state="thinking"] [data-part="bottomLeft"] {
+    animation-delay: -0.4s;
+  }
+
+  /* done: each block pops back into place, once */
+  .rn-mascot[data-motion="on"][data-state="done"] path {
+    animation: rn-m-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .rn-mascot[data-motion="on"][data-state="done"] [data-part="bowl"] {
+    animation-delay: 0.07s;
+  }
+  .rn-mascot[data-motion="on"][data-state="done"] [data-part="leg"] {
+    animation-delay: 0.14s;
+  }
+  .rn-mascot[data-motion="on"][data-state="done"] [data-part="bottomLeft"] {
+    animation-delay: 0.21s;
+  }
+}
+
+@keyframes rn-m-turn {
+  0%,
+  60%,
+  100% { opacity: 0.4; transform: scale(0.94); }
+  20% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes rn-m-pop {
+  0% { transform: scale(0.7); }
+  55% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* Thin green scrollbars to match the palette (Chromium only). */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-primary) 35%, transparent);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--color-primary) 55%, transparent);
+}
+
+/*
+ * Every table's header row stays in view while scrolling. components/ui/StickyTableHeaders decides what
+ * each wrapper does (why: components/ui/stickyTables.ts). Outside any @layer, so these win over the
+ * utilities on the wrappers and the header tints: a see-through header would show rows passing under it.
+ */
+:root {
+  --table-head-bg: var(--panel);
+  --table-head-line: var(--line);
+}
+
+@media screen {
+  /* --thead-top is set per table by StickyTableHeaders (it cancels the scroller's padding). */
+  main thead:not([data-sticky="off"]) {
+    position: sticky;
+    top: var(--thead-top, 0);
+    z-index: 5;
+  }
+
+  main thead:not([data-sticky="off"]) > tr > * {
+    background-color: var(--table-head-bg);
+    /* A row's border scrolls away from a stuck header: this line stays with it. */
+    box-shadow: inset 0 -1px 0 var(--table-head-line);
+  }
+
+  /* So a control reached by keyboard or scrollIntoView stops clear of a stuck header, not under it. */
+  main,
+  main [data-table-scroll="scrolls"],
+  main .overflow-auto:has(thead),
+  main .overflow-y-auto:has(thead) {
+    scroll-padding-top: 3.5rem;
+  }
+
+  /* clip, not visible: it keeps the wrapper's rounded corners over the header's square background. */
+  main [data-table-scroll="fits"] {
+    overflow: clip;
+  }
+
+  main [data-table-scroll="scrolls"] {
+    overflow: auto;
+    /* The window less the top bar and some air, so the box and its sideways scrollbar are in view together. */
+    max-height: calc(100dvh - 7rem);
+  }
+
+  main [data-table-clip] {
+    overflow: clip;
+  }
+}
+
+/* A scroll container may shrink below its content in a flex or grid row; these no longer are one. In a
+ * layer, so a wrapper's own min-w-* still wins. */
+@layer base {
+  main [data-table-scroll="fits"],
+  main [data-table-clip] {
+    min-width: 0;
+    min-height: 0;
+  }
+}

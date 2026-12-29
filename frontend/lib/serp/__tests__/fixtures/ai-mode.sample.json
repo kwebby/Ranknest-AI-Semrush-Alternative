@@ -1,0 +1,192 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /serp/google/ai_mode/live/advanced answer. No site, brand or sentence in it is real.",
+  "path": "/serp/google/ai_mode/live/advanced",
+  "payload": {
+    "keyword": "best seo tools for small business",
+    "location_name": "United States",
+    "language_code": "en",
+    "device": "desktop"
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.004,
+  "result": [
+    {
+      "keyword": "best seo tools for small business",
+      "type": "ai_mode",
+      "se_domain": "google.com",
+      "location_code": 2840,
+      "language_code": "en",
+      "check_url": "https://www.google.com/search?q=SEO%20tool%20price%20guide",
+      "datetime": "2026-10-30 14:00:00 +00:00",
+      "spell": null,
+      "refinement_chips": null,
+      "item_types": [
+        "ai_overview"
+      ],
+      "se_results_count": 0,
+      "items_count": 1,
+      "items": [
+        {
+          "type": "ai_overview",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "position": "left",
+          "xpath": "/html[1]/body[1]/div[76]",
+          "markdown": "If reporting comes first, **Link data first** keeps local reach simple and keyword research clear.\n\n### Simple link data\n\nEase of use and data export are the two points that change the choice, although price can vary.\n\n- **Linkora** : sits just behind **Rank tracking and brief writing** . is close to **$30/more** keeps site auditing simple and reporting clear.[[1]](https://tidewater-media.example/best-seo-tools-for-a-local-business/link-data-and-site-auditing)[[2]](https://www.youtube.com/watch?v=sample00014&t=192)\n- **Rankwell** : sits just behind **Local reach and rank tracking** . Older SEO tools still hold up well when reporting is not a concern. If keyword research is your main worry, put brief writing second, and site auditing follows from there.[[1]](https://www.youtube.com/watch?v=sample00015)\n\n### Better link data\n\nA good SEO tool for a first website needs steady rank tracking and simple ease of use.\n\n- **NX Cairn** : sits just behind **Link data at a glance** . A good SEO tool for a local business needs steady link data and simple brief writing, and rank tracking follows from there, while price depends on a first website.\n- **Serpio** : sits just behind **Keyword research at a glance** . Ask about site auditing early, because rank tracking is harder to change later, so keep ease of use in mind.\n\n### Local reach is easy to test at home, and it says a lot about reporting\n\nSite auditing and reporting are the two points that change the choice. Try one for a local business before you sign up:\n\n- **Google Search Console:** keeps site auditing simple and rank tracking clear. Two SEO tools can look alike and still differ on link data, so keep price in mind.\n- **Google Analytics 4:** is a fair choice for an online store. There is no single best SEO tool; a lean team and data export point to different ones.\n- **Google Business Profile:** is worth a look if price matters. Many small teams say brief writing improved this year while price stayed the same.\n\nTry one for a local business before you sign up, while ease of use depends on a small shop:\n\n- On link data, **Everyday keyword research** keeps link data simple and site auditing clear?\n- When brief writing matters most, **Rank tracking and data export** is often compared with **Everyday brief writing**?\n- Strong link data, plain brief writing? (**Data export first**, **Local reach and price** , or **Data export at a glance**?)",
+          "items": [
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "If reporting comes first, Link data first keeps local reach simple and keyword research clear.",
+              "markdown": "If reporting comes first, **Link data first** keeps local reach simple and keyword research clear.",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": "12 SEO tools worth a look this year",
+              "text": "Ease of use and data export are the two points that change the choice, although price can vary.",
+              "markdown": "Ease of use and data export are the two points that change the choice, although price can vary.",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "- Linkora : sits just behind Rank tracking and brief writing . is close to $30/more keeps site auditing simple and reporting clear.\n- Rankwell : sits just behind Local reach and rank tracking . Older SEO tools still hold up well when reporting is not a concern. If keyword research is your main worry, put brief writing second, and site auditing follows from there.",
+              "markdown": "- **Linkora** : sits just behind **Rank tracking and brief writing** . is close to **$30/more** keeps site auditing simple and reporting clear.[[1]](https://tidewater-media.example/best-seo-tools-for-a-local-business/link-data-and-site-auditing)[[2]](https://www.youtube.com/watch?v=sample00014&t=192)\n- **Rankwell** : sits just behind **Local reach and rank tracking** . Older SEO tools still hold up well when reporting is not a concern. If keyword research is your main worry, put brief writing second, and site auditing follows from there.[[1]](https://www.youtube.com/watch?v=sample00015)",
+              "links": null,
+              "images": null,
+              "references": [
+                {
+                  "type": "ai_overview_reference",
+                  "position": "left",
+                  "source": "Tidewater Media",
+                  "domain": "tidewater-media.example",
+                  "url": "https://tidewater-media.example/best-seo-tools-for-a-local-business/link-data-and-site-auditing",
+                  "title": "Linkora: 7 SEO tools worth a look this year",
+                  "text": "Linkora covers local reach, though price takes some practice. Two SEO tools can look alike and still differ on keyword research..."
+                },
+                {
+                  "type": "ai_overview_reference",
+                  "position": "left",
+                  "source": "YouTube",
+                  "domain": "www.youtube.com",
+                  "url": "https://www.youtube.com/watch?v=sample00014&t=192",
+                  "title": "Linkora: is local reach worth paying for?",
+                  "text": "Linkora covers ease of use, though link data takes some practice, even when brief writing costs a little more..."
+                },
+                {
+                  "type": "ai_overview_reference",
+                  "position": "left",
+                  "source": "YouTube",
+                  "domain": "www.youtube.com",
+                  "url": "https://www.youtube.com/watch?v=sample00015",
+                  "title": "Linkora: reporting tips for small teams",
+                  "text": "keyword research matters more than local reach for most small teams, and ease of use follows from there … two SEO tools can look alike and still differ on link data..."
+                }
+              ]
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": "Reporting and keyword research: a short guide",
+              "text": "A good SEO tool for a first website needs steady rank tracking and simple ease of use.",
+              "markdown": "A good SEO tool for a first website needs steady rank tracking and simple ease of use.",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "- NX Cairn : sits just behind Link data at a glance . A good SEO tool for a local business needs steady link data and simple brief writing, and rank tracking follows from there, while price depends on a first website.\n- Serpio : sits just behind Keyword research at a glance . Ask about site auditing early, because rank tracking is harder to change later, so keep ease of use in mind.",
+              "markdown": "- **NX Cairn** : sits just behind **Link data at a glance** . A good SEO tool for a local business needs steady link data and simple brief writing, and rank tracking follows from there, while price depends on a first website.\n- **Serpio** : sits just behind **Keyword research at a glance** . Ask about site auditing early, because rank tracking is harder to change later, so keep ease of use in mind.",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": "5 SEO tools worth a look this year",
+              "text": "Site auditing and reporting are the two points that change the choice. Try one for a local business before you sign up:",
+              "markdown": "Site auditing and reporting are the two points that change the choice. Try one for a local business before you sign up:",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "- Google Search Console: keeps site auditing simple and rank tracking clear. Two SEO tools can look alike and still differ on link data, so keep price in mind.\n- Google Analytics 4: is a fair choice for an online store. There is no single best SEO tool; a lean team and data export point to different ones.\n- Google Business Profile: is worth a look if price matters. Many small teams say brief writing improved this year while price stayed the same.",
+              "markdown": "- **Google Search Console:** keeps site auditing simple and rank tracking clear. Two SEO tools can look alike and still differ on link data, so keep price in mind.\n- **Google Analytics 4:** is a fair choice for an online store. There is no single best SEO tool; a lean team and data export point to different ones.\n- **Google Business Profile:** is worth a look if price matters. Many small teams say brief writing improved this year while price stayed the same.",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "Try one for a local business before you sign up, while ease of use depends on a small shop:",
+              "markdown": "Try one for a local business before you sign up, while ease of use depends on a small shop:",
+              "links": null,
+              "images": null,
+              "references": null
+            },
+            {
+              "type": "ai_overview_element",
+              "position": "left",
+              "title": null,
+              "text": "- On link data, Everyday keyword research keeps link data simple and site auditing clear?\n- When brief writing matters most, Rank tracking and data export is often compared with Everyday brief writing?\n- Strong link data, plain brief writing? (Data export first, Local reach and price , or Data export at a glance?)",
+              "markdown": "- On link data, **Everyday keyword research** keeps link data simple and site auditing clear?\n- When brief writing matters most, **Rank tracking and data export** is often compared with **Everyday brief writing**?\n- Strong link data, plain brief writing? (**Data export first**, **Local reach and price** , or **Data export at a glance**?)",
+              "links": null,
+              "images": null,
+              "references": null
+            }
+          ],
+          "references": [
+            {
+              "type": "ai_overview_reference",
+              "position": "right",
+              "source": "Tidewater Media",
+              "domain": "tidewater-media.example",
+              "url": "https://tidewater-media.example/best-seo-tools-for-a-local-business/link-data-and-site-auditing",
+              "title": "Linkora: 7 SEO tools worth a look this year",
+              "text": "Linkora covers local reach, though price takes some practice. Our notes cover keyword research, local reach and brief writing…"
+            },
+            {
+              "type": "ai_overview_reference",
+              "position": "right",
+              "source": "YouTube",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00015",
+              "title": "Linkora: reporting tips for small teams",
+              "text": "keyword research matters more than local reach for most small teams, and ease of use follows from there … brief writing and rank tracking…"
+            },
+            {
+              "type": "ai_overview_reference",
+              "position": "right",
+              "source": "YouTube",
+              "domain": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=sample00014&t=192",
+              "title": "Linkora: is local reach worth paying for?",
+              "text": "Linkora does well on data export and keeps link data simple, although keyword research can vary…"
+            }
+          ],
+          "rectangle": null
+        }
+      ]
+    }
+  ]
+}

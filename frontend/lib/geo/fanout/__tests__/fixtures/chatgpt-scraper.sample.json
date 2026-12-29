@@ -1,0 +1,364 @@
+{
+  "note": "Made-up sample in the shape of DataForSEO's /ai_optimization/chat_gpt/llm_scraper/live/advanced answer. No site, brand or sentence in it is real.",
+  "path": "/ai_optimization/chat_gpt/llm_scraper/live/advanced",
+  "payload": {
+    "keyword": "best seo tools for small business",
+    "location_name": "United States",
+    "language_code": "en",
+    "force_web_search": true
+  },
+  "statusCode": 20000,
+  "statusMessage": "Ok.",
+  "cost": 0.004,
+  "result": [
+    {
+      "keyword": "best seo tools for small business",
+      "location_code": 2840,
+      "language_code": "en",
+      "model": "gpt-6",
+      "check_url": "https://chatgpt.com/?prompt=sample",
+      "datetime": "2026-10-30 14:00:00 +00:00",
+      "markdown": "# A good SEO tool for a local business needs steady rank tracking and simple link data\n\nFor a first website, **Google Search Console does well on local reach and keeps site auditing simple** is worth a look if link data matters.\n\nIf local reach is your main worry, put brief writing second, while rank tracking depends on a first website.\n\n## Clear ease of use\n\nStrong price, plain reporting\n\n![Rankwell: how to choose an SEO tool for a lean team](https://images.openai.com/sample-0001.jpg)\n\n**Rankwell**\n\nBest local reach\n\nmore\\$140/month\n\n- Steady brief writing\n- Link data and data export\n- Site auditing first … [fernbridge.example](https://fernbridge.example/best-seo-tools-for-a-lean-team/?utm_source=chatgpt.com)[www.briskrank.example](https://www.briskrank.example/blog/data-export-for-an-online-store?utm_source=chatgpt.com)[thistlestation.example](https://thistlestation.example/blog/seo-tools-compared/choosing-by-link-data/?utm_source=chatgpt.com)[www.indigoworks.example](https://www.indigoworks.example/blog/best-seo-tools-for-a-lean-team?utm_source=chatgpt.com)\n\n##",
+      "search_results": [
+        {
+          "type": "chatgpt_search_result",
+          "url": "https://fernbridge.example/best-seo-tools-for-a-lean-team/?utm_source=chatgpt.com",
+          "domain": "fernbridge.example",
+          "title": "Price tips for small teams",
+          "description": "Check keyword research twice if you plan on a lean team…",
+          "breadcrumb": "fernbridge.example"
+        },
+        {
+          "type": "chatgpt_search_result",
+          "url": "https://pebblebridge.example/posts/best-seo-tools-for-a-lean-team/?utm_source=chatgpt.com",
+          "domain": "pebblebridge.example",
+          "title": "What small teams should know about ease of use …",
+          "description": "Try one for a lean team before you sign up, so keep ease of use in mind …",
+          "breadcrumb": "pebblebridge.example"
+        },
+        {
+          "type": "chatgpt_search_result",
+          "url": "https://thistlestation.example/blog/seo-tools-compared/choosing-by-link-data/?utm_source=chatgpt.com",
+          "domain": "thistlestation.example",
+          "title": "SEO tools for a local business: our notes",
+          "description": "Data export matters more than keyword research for most small teams…",
+          "breadcrumb": "thistlestation.example"
+        },
+        {
+          "type": "chatgpt_search_result",
+          "url": "https://www.briskrank.example/blog/data-export-for-an-online-store?utm_source=chatgpt.com",
+          "domain": "www.briskrank.example",
+          "title": "8 SEO tools worth a look this year",
+          "description": "Small differences in data export add up over a year, while keyword research depends on an online store …",
+          "breadcrumb": "briskrank.example"
+        },
+        {
+          "type": "chatgpt_search_result",
+          "url": "https://www.briskrank.example/blog/seo-tool-data-export?utm_source=chatgpt.com",
+          "domain": "www.briskrank.example",
+          "title": "A closer look at reporting",
+          "description": "Check site auditing twice if you plan on a small shop…",
+          "breadcrumb": "briskrank.example"
+        }
+      ],
+      "sources": [
+        {
+          "type": "chat_gpt_source",
+          "title": "Rankwell",
+          "snippet": null,
+          "domain": "www.rankwell.example",
+          "url": "https://www.rankwell.example/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Rankwell](https://www.rankwell.example/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "NX Cairn: a closer look at brief writing",
+          "snippet": null,
+          "domain": "nxcairn.example",
+          "url": "https://nxcairn.example/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[NX Cairn](https://nxcairn.example/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Linkora",
+          "snippet": null,
+          "domain": "linkora.example",
+          "url": "https://linkora.example/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Linkora](https://linkora.example/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Keyfinch",
+          "snippet": null,
+          "domain": "keyfinch.example",
+          "url": "https://keyfinch.example/data-export-for-a-first-website/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Keyfinch](https://keyfinch.example/data-export-for-a-first-website/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Serpio: what small teams should know about price",
+          "snippet": null,
+          "domain": "serpio.example",
+          "url": "https://serpio.example/products/choosing-by-data-export",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Serpio](https://serpio.example/products/choosing-by-data-export)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Nearfield",
+          "snippet": null,
+          "domain": "www.nearfield.example",
+          "url": "https://www.nearfield.example/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Nearfield](https://www.nearfield.example/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Crawlbeetle: what small teams should know about reporting",
+          "snippet": null,
+          "domain": "www.crawlbeetle.example",
+          "url": "https://www.crawlbeetle.example/data-export-and-reporting/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Crawlbeetle](https://www.crawlbeetle.example/data-export-and-reporting/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Google Search Console: a closer look at ease of use",
+          "snippet": null,
+          "domain": "search.google.com",
+          "url": "https://search.google.com/sample-1/",
+          "thumbnail": null,
+          "source_name": null,
+          "publication_date": null,
+          "markdown": "[Google Search Console](https://search.google.com/sample-1/)"
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "Price tips for small teams",
+          "snippet": null,
+          "domain": "fernbridge.example",
+          "url": "https://fernbridge.example/best-seo-tools-for-a-lean-team/?utm_source=chatgpt.com",
+          "thumbnail": null,
+          "source_name": "Fern Bridge",
+          "publication_date": "2026-10-14 00:00:00 +00:00",
+          "markdown": null
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "8 SEO tools worth a look this year",
+          "snippet": null,
+          "domain": "www.briskrank.example",
+          "url": "https://www.briskrank.example/blog/data-export-for-an-online-store?utm_source=chatgpt.com",
+          "thumbnail": null,
+          "source_name": "Briskrank",
+          "publication_date": "2026-10-19 00:00:00 +00:00",
+          "markdown": null
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "SEO tools for a local business: our notes",
+          "snippet": null,
+          "domain": "thistlestation.example",
+          "url": "https://thistlestation.example/blog/seo-tools-compared/choosing-by-link-data/?utm_source=chatgpt.com",
+          "thumbnail": null,
+          "source_name": "Thistle Station",
+          "publication_date": "2026-10-21 00:00:00 +00:00",
+          "markdown": null
+        },
+        {
+          "type": "chat_gpt_source",
+          "title": "How to choose an SEO tool for a local business",
+          "snippet": null,
+          "domain": "www.indigoworks.example",
+          "url": "https://www.indigoworks.example/blog/best-seo-tools-for-a-lean-team?utm_source=chatgpt.com",
+          "thumbnail": null,
+          "source_name": "Indigo Works",
+          "publication_date": "2026-10-25 00:00:00 +00:00",
+          "markdown": null
+        }
+      ],
+      "fan_out_queries": [
+        "best SEO tools for small businesses 2026 comparison pricing features Rankwell Linkora Serpio NX Cairn Keyfinch Google Search Console"
+      ],
+      "brand_entities": [
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Rank tracking and ease of use: a short guide",
+          "category": "software",
+          "markdown": "Rankwell",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Ease of use and brief writing: a short guide",
+          "category": "software",
+          "markdown": "NX Cairn",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Is ease of use worth paying for?",
+          "category": "software",
+          "markdown": "Linkora",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Ease of use explained in plain words",
+          "category": "software",
+          "markdown": "Keyfinch",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Keyword research explained in plain words",
+          "category": "software",
+          "markdown": "Serpio",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "Is brief writing worth paying for?",
+          "category": "software",
+          "markdown": "Nearfield",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "10 SEO tools worth a look this year",
+          "category": "software",
+          "markdown": "Crawlbeetle",
+          "urls": null
+        },
+        {
+          "type": "chat_gpt_brand_entity",
+          "title": "The best SEO tools for a first website",
+          "category": "software",
+          "markdown": "Google Search Console",
+          "urls": null
+        }
+      ],
+      "se_results_count": 0,
+      "item_types": [
+        "chat_gpt_text",
+        "chat_gpt_images",
+        "chat_gpt_table"
+      ],
+      "items_count": 19,
+      "items": [
+        {
+          "type": "chat_gpt_text",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "markdown": "# A good SEO tool for a local business needs steady rank tracking and simple link data\n\nFor a first website, **Google Search Console does well on local reach and keeps site auditing simple** is worth a look if link data matters.\n\nTwo SEO tools can look alike and still differ on price…",
+          "sources": null,
+          "brand_entities": null
+        },
+        {
+          "type": "chat_gpt_images",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "markdown": "![Rankwell: how to choose an SEO tool for a lean team](https://images.openai.com/sample-0002.jpg",
+          "items": [
+            {
+              "type": "chat_gpt_images_element",
+              "url": "https://copperorchard.example/post/reporting-for-a-small-shop",
+              "alt": "Rankwell: how to choose an SEO tool for a lean team",
+              "image_url": "https://images.openai.com/sample-0001.jpg",
+              "markdown": "![Rankwell: how to choose an SEO tool for a lean team](https://images.openai.com/sample-0001.jpg)"
+            }
+          ]
+        },
+        {
+          "type": "chat_gpt_text",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "markdown": "\n\n**Rankwell**\n\nBest local reach\n\nmore\\$140/month\n\n- Steady brief writing\n- Link data and data export\n- Reporting basics\n- Good brief writing\n\n[Rankwell](https://www.rankwell.example/)\n\n---\n\n",
+          "sources": [
+            {
+              "type": "chat_gpt_source",
+              "title": "Rankwell",
+              "snippet": null,
+              "domain": "www.rankwell.example",
+              "url": "https://www.rankwell.example/",
+              "thumbnail": null,
+              "source_name": null,
+              "publication_date": null,
+              "markdown": "[Rankwell](https://www.rankwell.example/)"
+            }
+          ],
+          "brand_entities": [
+            {
+              "type": "chat_gpt_brand_entity",
+              "title": "Rank tracking and ease of use: a short guide",
+              "category": "software",
+              "markdown": "Rankwell",
+              "urls": null
+            }
+          ]
+        },
+        {
+          "type": "chat_gpt_images",
+          "rank_group": 2,
+          "rank_absolute": 4,
+          "markdown": "![Price and keyword research: a short guide](https://images.openai.com/sample-0003.jpg\n\nData export and ease of use…",
+          "items": [
+            {
+              "type": "chat_gpt_images_element",
+              "url": "https://sub.cloverharbour.example/product/about-keyword-research/site-auditing-for-a-first-website",
+              "alt": "Price and keyword research: a short guide",
+              "image_url": "https://images.openai.com/sample-0004.jpg",
+              "markdown": "![Price and keyword research: a short guide](https://images.openai.com/sample-0003.jpg\n\nEase of use"
+            }
+          ]
+        },
+        {
+          "type": "chat_gpt_text",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "markdown": "\n\n**NX Cairn**\n\nLocal reach at a glance\n\nmore\\$130/more\n\n- Best keyword research\n- Keyword research and rank tracking\n- Rank tracking\n- Good rank tracking\n\n[NX Cairn](https://nxcairn.example/)\n\n---\n\n",
+          "sources": [
+            {
+              "type": "chat_gpt_source",
+              "title": "NX Cairn: a closer look at brief writing",
+              "snippet": null,
+              "domain": "nxcairn.example",
+              "url": "https://nxcairn.example/",
+              "thumbnail": null,
+              "source_name": null,
+              "publication_date": null,
+              "markdown": "[NX Cairn](https://nxcairn.example/)"
+            }
+          ],
+          "brand_entities": [
+            {
+              "type": "chat_gpt_brand_entity",
+              "title": "Ease of use and brief writing: a short guide",
+              "category": "software",
+              "markdown": "NX Cairn",
+              "urls": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

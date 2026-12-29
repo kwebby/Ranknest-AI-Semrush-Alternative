@@ -1,0 +1,26 @@
+{
+  "name": "ranknestai",
+  "version": "0.8.1",
+  "private": true,
+  "description": "An SEO and AI-search toolkit that runs on your own computer, with your own API keys.",
+  "homepage": "https://github.com/kwebby/Ranknest-AI-Semrush-Alternative#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kwebby/Ranknest-AI-Semrush-Alternative.git"
+  },
+  "bugs": "https://github.com/kwebby/Ranknest-AI-Semrush-Alternative/issues",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/start.mjs",
+    "demo": "node scripts/start.mjs --demo",
+    "crawler": "node scripts/crawler.mjs",
+    "dev": "node scripts/start.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test": "npm --prefix frontend test --"
+  }
+}

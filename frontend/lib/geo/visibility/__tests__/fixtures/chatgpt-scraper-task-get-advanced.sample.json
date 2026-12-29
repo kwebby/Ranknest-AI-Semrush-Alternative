@@ -1,0 +1,501 @@
+{
+  "_fixture": "Made-up sample in the shape of DataForSEO's /ai_optimization/chat_gpt/llm_scraper/task_get/advanced/<task id> answer. No site, brand or sentence in it is real.",
+  "response": {
+    "version": "0.1.20250723",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.1703 sec.",
+    "cost": 0,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "01010000-1535-0000-0000-000000000009",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "0.0672 sec.",
+        "cost": 0,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "chat_gpt",
+          "llm_scraper",
+          "task_get",
+          "advanced",
+          "01010000-1535-0000-0000-000000000009"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "llm_scraper",
+          "se": "chat_gpt",
+          "language_code": "en",
+          "location_code": 2840,
+          "keyword": "pour over coffee",
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "pour over coffee",
+            "location_code": 2840,
+            "language_code": "en",
+            "model": "gpt-4o",
+            "check_url": "https://chatgpt.com/?q=pour%20over%20coffee&hints=search",
+            "datetime": "2025-08-14 09:00:00 +00:00",
+            "markdown": "![en.wikipedia.org/wiki/po...] Made for a slow morning? Bean age and ratio are the two points that change the choice, so keep cleaning in mind!\n\n",
+            "search_results": [
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.openalmanac.example/biography/water-temperature-for-light-roasts?utm_source=chatgpt.com",
+                "domain": "www.openalmanac.example",
+                "title": "Bloom explained in plain words | Open Almanac",
+                "description": "Our notes cover bloom, water temperature and brew time, although filter paper can vary, which is why home brewers ask about cleaning...",
+                "breadcrumb": "openalmanac.example"
+              }
+            ],
+            "sources": [
+              {
+                "type": "chat_gpt_source",
+                "title": "Everyday filter paper",
+                "snippet": null,
+                "domain": "en.wikipedia.org",
+                "url": "https://en.wikipedia.org/wiki/Grind_size_for_a_first_try?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "Wikipedia",
+                "publication_date": "2025-08-13 22:00:00 +00:00",
+                "markdown": null
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Pour-over brews for a slow morning: our notes",
+                "snippet": null,
+                "domain": "www.brewhistory.example",
+                "url": "https://www.brewhistory.example/best-pour-over-brews-for-a-slow-morning/water-temperature-for-light-roasts?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "Brew History",
+                "publication_date": null,
+                "markdown": null
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Pour-over brews for two cups: our notes",
+                "snippet": null,
+                "domain": "en.wikipedia.org",
+                "url": "https://en.wikipedia.org/wiki/Pour_over_coffee_water_temperature?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "Wikipedia",
+                "publication_date": "2025-07-06 19:00:00 +00:00",
+                "markdown": null
+              }
+            ],
+            "fan_out_queries": [
+              "pour over coffee history"
+            ],
+            "brand_entities": [
+              {
+                "type": "chat_gpt_brand_entity",
+                "title": "Rankwell",
+                "category": "software",
+                "markdown": "Rankwell",
+                "urls": null
+              },
+              {
+                "type": "chat_gpt_brand_entity",
+                "title": "Google Analytics",
+                "category": "software",
+                "markdown": "Google Analytics",
+                "urls": null
+              }
+            ],
+            "se_results_count": 0,
+            "item_types": [
+              "chat_gpt_images",
+              "chat_gpt_text",
+              "chat_gpt_table",
+              "chat_gpt_products",
+              "chat_gpt_local_businesses",
+              "chat_gpt_navigation_list"
+            ],
+            "items_count": 5,
+            "items": [
+              {
+                "type": "chat_gpt_images",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "markdown": "![en.wikipedia.org/wiki/po...](https://upload.wikimedia.org/sample-0009.jpg)",
+                "items": [
+                  {
+                    "type": "chat_gpt_images_element",
+                    "url": "https://en.wikipedia.org/wiki/Grind_size_for_a_first_try?utm_source=chatgpt.com",
+                    "alt": "A closer look at grind size ...",
+                    "image_url": "https://upload.wikimedia.org/sample-0009.jpg",
+                    "markdown": "![en.wikipedia.org/wiki/po...](https://upload.wikimedia.org/sample-0009.jpg)"
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "markdown": "\n\nWhen brew time matters most, **Everyday filter paper**, small differences in brew time add up over a year.\n\n",
+                "sources": [
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Everyday filter paper",
+                    "snippet": null,
+                    "domain": "en.wikipedia.org",
+                    "url": "https://en.wikipedia.org/wiki/Grind_size_for_a_first_try?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "Wikipedia",
+                    "publication_date": "2025-08-13 22:00:00 +00:00",
+                    "markdown": null
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Pour-over brews for a slow morning: our notes",
+                    "snippet": null,
+                    "domain": "www.brewhistory.example",
+                    "url": "https://www.brewhistory.example/best-pour-over-brews-for-a-slow-morning/water-temperature-for-light-roasts?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "Brew History",
+                    "publication_date": null,
+                    "markdown": null
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Pour-over brews for two cups: our notes",
+                    "snippet": null,
+                    "domain": "en.wikipedia.org",
+                    "url": "https://en.wikipedia.org/wiki/Pour_over_coffee_water_temperature?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "Wikipedia",
+                    "publication_date": "2025-07-06 19:00:00 +00:00",
+                    "markdown": null
+                  }
+                ],
+                "brand_entities": [
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Rankwell",
+                    "category": "software",
+                    "markdown": "Rankwell",
+                    "urls": null
+                  },
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Google Analytics",
+                    "category": "software",
+                    "markdown": "Google Analytics",
+                    "urls": null
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_table",
+                "rank_group": 1,
+                "rank_absolute": 3,
+                "text": null,
+                "markdown": "| Ratio and kettle shape                    | Water temperature basics                                                                 |\n|----------------------------------|------------------------------------------------------------------------|\n| Best cleaning             | Filter paper matters more than grind size for most home brewers  |\n| Everyday cup size                  | Grind size and cup size                                                |\n| Kettle shape at a glance     | Two pour-over brews can look alike and still differ on brew time                 |\n| Bloom basics                          | Many home brewers say grind size improved this year while brew time stayed the same            |\n| Water temperature at a glance                    | It helps to write down what you need from ratio first  |\n\n",
+                "table": {
+                  "table_header": [
+                    "Ratio and kettle shape",
+                    "Water temperature basics"
+                  ],
+                  "table_content": [
+                    [
+                      "Best cleaning",
+                      "Filter paper matters more than grind size for most home brewers"
+                    ],
+                    [
+                      "Everyday cup size",
+                      "Grind size and cup size"
+                    ],
+                    [
+                      "Kettle shape at a glance",
+                      "Two pour-over brews can look alike and still differ on brew time"
+                    ],
+                    [
+                      "Bloom basics",
+                      "Many home brewers say grind size improved this year while brew time stayed the same"
+                    ],
+                    [
+                      "Water temperature at a glance",
+                      "It helps to write down what you need from ratio first"
+                    ]
+                  ]
+                },
+                "brand_entities": [
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Rankwell",
+                    "category": "software",
+                    "markdown": "Rankwell",
+                    "urls": null
+                  },
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Google Analytics",
+                    "category": "software",
+                    "markdown": "Google Analytics",
+                    "urls": null
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 2,
+                "rank_absolute": 4,
+                "markdown": "\n---\n\nMost home brewers compare bloom and brew time before they brew. For two cups, cleaning is worth a closer look. Made for a slow morning? Bean age and ratio are the two points that change the choice, so keep cleaning in mind!\n\n",
+                "sources": null,
+                "brand_entities": [
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Rankwell",
+                    "category": "software",
+                    "markdown": "Rankwell",
+                    "urls": null
+                  },
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Google Analytics",
+                    "category": "software",
+                    "markdown": "Google Analytics",
+                    "urls": null
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_products",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "items": [
+                  {
+                    "type": "chat_gpt_products_element",
+                    "product_id": "sample-product-id-1",
+                    "merchants": "Larkmart + others",
+                    "id_to_token_map": "sample-id-to-token-map-1",
+                    "title": "A closer look at kettle shape",
+                    "rating": null,
+                    "price": 35.0,
+                    "currency": "USD",
+                    "tag": "Ratio at a glance",
+                    "url": "https://flintharbour.example/products/notes-on-bloom?variant=10000000000025&utm_source=chatgpt.com",
+                    "domain": "flintharbour.example",
+                    "images": [
+                      "https://cdn.shopify.com/sample-0010.jpg"
+                    ],
+                    "product_ids": [
+                      {
+                        "type": "chat_gpt_google_shopping_product",
+                        "ei": "sample-ei-1",
+                        "product_id": null,
+                        "catalog_id": "1000000000000000026",
+                        "gpcid": "1000000000000000027",
+                        "headline_offer_docid": "10000000000000000028",
+                        "image_docid": "1000000000000000029",
+                        "rds": "sample-rds-1",
+                        "query": "pour-over+coffee+filter+paper+and+cup+size",
+                        "mid": null,
+                        "pvt": "hg",
+                        "uule": "sample-uule-1",
+                        "gl": "us",
+                        "hl": "en"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "chat_gpt_products_element",
+                    "product_id": "sample-product-id-2",
+                    "merchants": "Larkmart + others",
+                    "id_to_token_map": "sample-id-to-token-map-1",
+                    "title": "Comparing pour-over brews on cup size",
+                    "rating": null,
+                    "price": 50.0,
+                    "currency": "USD",
+                    "tag": "Best bean age",
+                    "url": "https://www.aspennotes.example/products/best-pour-over-brews-for-light-roasts?variant=10000000000030&utm_source=chatgpt.com",
+                    "domain": "www.aspennotes.example",
+                    "images": [
+                      "https://cdn.shopify.com/sample-0011.jpg"
+                    ],
+                    "product_ids": [
+                      {
+                        "type": "chat_gpt_google_shopping_product",
+                        "ei": "sample-ei-1",
+                        "product_id": null,
+                        "catalog_id": "1000000000000000026",
+                        "gpcid": "1000000000000000027",
+                        "headline_offer_docid": "10000000000000000028",
+                        "image_docid": "1000000000000000029",
+                        "rds": "sample-rds-1",
+                        "query": "pour-over+coffee+filter+paper+and+cup+size",
+                        "mid": null,
+                        "pvt": "hg",
+                        "uule": "sample-uule-1",
+                        "gl": "us",
+                        "hl": "en"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "chat_gpt_products_element",
+                    "product_id": "sample-product-id-3",
+                    "merchants": "Larkmart + others",
+                    "id_to_token_map": "sample-id-to-token-map-1",
+                    "title": "How to choose a pour-over coffee for two cups",
+                    "rating": null,
+                    "price": 60.0,
+                    "currency": "USD",
+                    "tag": "Filter paper and water temperature",
+                    "url": "https://shop.cedardesk.example/products/best-pour-over-brews-for-a-small-kitchen?variant=10000000000031&utm_source=chatgpt.com",
+                    "domain": "shop.cedardesk.example",
+                    "images": [
+                      "https://cdn.shopify.com/sample-0012.jpg"
+                    ],
+                    "product_ids": [
+                      {
+                        "type": "chat_gpt_google_shopping_product",
+                        "ei": "sample-ei-1",
+                        "product_id": null,
+                        "catalog_id": "1000000000000000026",
+                        "gpcid": "1000000000000000027",
+                        "headline_offer_docid": "10000000000000000028",
+                        "image_docid": "1000000000000000029",
+                        "rds": "sample-rds-1",
+                        "query": "pour-over+coffee+filter+paper+and+cup+size",
+                        "mid": null,
+                        "pvt": "hg",
+                        "uule": "sample-uule-1",
+                        "gl": "us",
+                        "hl": "en"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_local_businesses",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "markdown": "**[Casa Brennero](http://www.casabrennero.example?utm_source=chatgpt.com)**  \n**Two cafés can look alike and still differ on plug access**  \nTry one for a quick breakfast before you visit  \nIf price is your main worry, put parking second, although pastry choice can vary, with queue close behind.\n\n**[Blue Door Coffee](http://www.hollisgroup.example/?id=3&utm_source=chatgpt.com)**  \n**The gap in price is small, so parking usually decides it**  \nStart with plug access, then check noise  \nMany regulars say plug access improved this year while price stayed the same, while queue depends on a small meeting.\n\n**[Mabel Kitchen](http://www.mabelkitchen.example?utm_source=chatgpt.com)**  \n**If opening time is your main worry, put price second**  \nSmall differences in opening time add up over a year  \nTwo cafés can look alike and still differ on opening time.\n\n**Night Owl Grind**  \n**Prices moved a little this season, mostly because of queue**  \nQueue is easy to test at home, and it says a lot about pastry choice  \nOlder cafés still hold up well when queue is not a concern.",
+                "items": [
+                  {
+                    "type": "chat_gpt_local_businesses_element",
+                    "title": "Casa Brennero",
+                    "description": "If price is your main worry, put parking second, although pastry choice can vary, with queue close behind.",
+                    "address": "1 Example Street, Sampletown",
+                    "phone": "+15550100001",
+                    "reviews_count": 22,
+                    "url": "http://www.casabrennero.example?utm_source=chatgpt.com",
+                    "domain": "www.casabrennero.example",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 3.9,
+                      "votes_count": 22,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "chat_gpt_local_businesses_element",
+                    "title": "Blue Door Coffee",
+                    "description": "Many regulars say plug access improved this year while price stayed the same, while queue depends on a small meeting.",
+                    "address": "2 Example Street, Sampletown",
+                    "phone": "+15550100002",
+                    "reviews_count": 44,
+                    "url": "http://www.hollisgroup.example/?id=3&utm_source=chatgpt.com",
+                    "domain": "www.hollisgroup.example",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 3.7,
+                      "votes_count": 44,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "chat_gpt_local_businesses_element",
+                    "title": "Mabel Kitchen",
+                    "description": "Two cafés can look alike and still differ on opening time.",
+                    "address": "3 Example Street, Sampletown",
+                    "phone": "+15550100003",
+                    "reviews_count": 27,
+                    "url": "http://www.mabelkitchen.example?utm_source=chatgpt.com",
+                    "domain": "www.mabelkitchen.example",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.4,
+                      "votes_count": 27,
+                      "rating_max": 5
+                    }
+                  },
+                  {
+                    "type": "chat_gpt_local_businesses_element",
+                    "title": "Night Owl Grind",
+                    "description": "Older cafés still hold up well when queue is not a concern.",
+                    "address": "4 Example Street, Sampletown",
+                    "phone": "+15550100004",
+                    "reviews_count": 12,
+                    "url": null,
+                    "domain": null,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 3.9,
+                      "votes_count": 12,
+                      "rating_max": 5
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_navigation_list",
+                "rank_group": 1,
+                "rank_absolute": 5,
+                "title": "Pour-over coffee buying guide: brew time and bean age",
+                "sources": [
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "What home brewers should know about filter paper",
+                    "snippet": null,
+                    "domain": "www.circuitweekly.example",
+                    "url": "https://www.circuitweekly.example/2007/03/kettle-shape-and-ratio?utm_source=chatgpt.com",
+                    "thumbnail": "https://blog.circuitweekly.example/sample-0013.jpg",
+                    "source_name": null,
+                    "publication_date": "2007-03-14 16:00:00 +00:00",
+                    "markdown": null
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Comparing pour-over brews on filter paper",
+                    "snippet": null,
+                    "domain": "www.cityreader.example",
+                    "url": "https://www.cityreader.example/magazine/2007/04/02/pour-over-coffee-bloom?utm_source=chatgpt.com",
+                    "thumbnail": "https://blog.cityreader.example/sample-0014.jpg",
+                    "source_name": null,
+                    "publication_date": "2007-03-26 04:00:00 +00:00",
+                    "markdown": null
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_ad",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "is_rendered": true,
+                "title": "Ratio and kettle shape: a short guide",
+                "snippet": "Better brew time.",
+                "url": "https://www.indigoterrace.example/search?lang=en_US&rootLevelCat=&br=t&q=pour-over+coffee+cup+size&utm_campaign=sample&utm_term=sample",
+                "domain": "www.indigoterrace.example",
+                "image_url": "https://bzrcdn.openai.com/sample-0015.jpg",
+                "advertiser": {
+                  "name": "Sam Rivera",
+                  "url": "https://www.indigoterrace.example/",
+                  "favicon_url": "https://bzrcdn.openai.com/sample-0016.jpg"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
