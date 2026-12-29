@@ -127,7 +127,7 @@ X charges you for what is read: about $0.005 a post, $0.010 a profile or a post'
 The most a run can cost is shown before it starts, and what was really read afterwards. Searches cover the last 7 days.
 `RANKNEST_X_PROVIDER=off` turns it off again.
 
-X's [developer terms](https://developer.x.com/en/developer-terms/agreement-and-policy.html) then apply to you. Among
+X's [developer terms](https://docs.x.com/developer-terms) then apply to you. Among
 other things: use one X app for each use, don't train AI models on what you read, don't pass posts on, and remove here
 what is deleted on X (**X Master → Settings → Remove a post or person**). The costs, the rules and how to add another
 service are in [frontend/lib/x/providers/README.md](frontend/lib/x/providers/README.md).

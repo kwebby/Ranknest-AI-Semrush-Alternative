@@ -471,7 +471,7 @@ export function ApiKeysSection() {
               X&apos;s developer console
             </a>
             . The token can only read. X&apos;s{" "}
-            <a href="https://developer.x.com/en/developer-terms/agreement-and-policy.html" target="_blank" rel="noreferrer" className={LINK}>
+            <a href="https://docs.x.com/developer-terms" target="_blank" rel="noreferrer" className={LINK}>
               developer terms
             </a>{" "}
             then apply to you: what&apos;s deleted on X has to be removed here too, under X Master → Settings.

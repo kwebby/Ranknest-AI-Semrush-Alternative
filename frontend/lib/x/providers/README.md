@@ -43,7 +43,7 @@ A search covers the last 7 days, because that's what this part of X's API covers
 
 ## X's rules are yours to follow
 
-The token is yours, so X's [developer agreement and policy](https://developer.x.com/en/developer-terms/agreement-and-policy.html)
+The token is yours, so X's [developer agreement and policy](https://docs.x.com/developer-terms)
 is between you and X. Read it. The parts that matter most here:
 
 - **One app for each use.** Make an app for this, and don't share one with something else you run.
